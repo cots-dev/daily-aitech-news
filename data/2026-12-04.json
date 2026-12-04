@@ -1388,5 +1388,1570 @@
       "Ignite2026"
     ],
     "classified": true
+  },
+  {
+    "id": "49c353193ce0fd21f60e557c2b8f54f8c31f9458",
+    "title": "「HSPプログラムコンテスト2026」の入賞作品が発表／実用性の高いオーディオビジュアライザーソフトやオープンワールドのフライトゲームなど38作品が受賞",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2162112.html",
+    "source": "窓の杜",
+    "published": "2026-12-04T18:07:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「HSPプログラムコンテスト2026」の入賞作品が発表／実用性の高いオーディオビジュアライザーソフトやオープンワールドのフライトゲームなど38作品が受賞",
+    "hashtags": [
+      "HSP",
+      "コンテスト",
+      "フリーソフト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "79794845cfff8583ab7745ca388d166d6bf0b10d",
+    "title": "375作品から選ばれた11本 ～国際AIクリエイターアワード2026の受賞作を一挙紹介！【生成AIストリーム】",
+    "url": "https://forest.watch.impress.co.jp/docs/serial/aistream/2162078.html",
+    "source": "窓の杜",
+    "published": "2026-12-04T17:04:07+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "375作品から選ばれた11本 ～国際AIクリエイターアワード2026の受賞作を一挙紹介！【生成AIストリーム】",
+    "hashtags": [
+      "生成AI",
+      "アワード",
+      "AIアート"
+    ],
+    "classified": true
+  },
+  {
+    "id": "c57d4df220cd8373aeb7687e7be09b799324b648",
+    "title": "「Autodesk Desktop Connector」で同期ファイルが開けない、Windows 11の2026年11月パッチで／「Revit」などで読み取れないことも、法人向けには軽減策を用意",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2161913.html",
+    "source": "窓の杜",
+    "published": "2026-12-04T16:10:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news",
+      "windows"
+    ],
+    "howto": false,
+    "title_ja": "「Autodesk Desktop Connector」で同期ファイルが開けない、Windows 11の2026年11月パッチで／「Revit」などで読み取れないことも、法人向けには軽減策を用意",
+    "hashtags": [
+      "Windows11",
+      "Autodesk",
+      "不具合"
+    ],
+    "classified": true
+  },
+  {
+    "id": "94a5cf815d471f5618eeb7c2cc8ca67da23eb509",
+    "title": "AIエージェント「Manus」で「MXC」が利用可能に、Windows 11の対応デバイスで／ローカルのコマンドをOSで隔離、サンドボックスの設定に管理者権限は不要",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2161833.html",
+    "source": "窓の杜",
+    "published": "2026-12-04T14:45:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news",
+      "ai",
+      "windows"
+    ],
+    "howto": false,
+    "title_ja": "AIエージェント「Manus」で「MXC」が利用可能に、Windows 11の対応デバイスで／ローカルのコマンドをOSで隔離、サンドボックスの設定に管理者権限は不要",
+    "hashtags": [
+      "Manus",
+      "Windows11",
+      "AIエージェント"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f59e604ebb1e1c8eee90e8a39d9febdcdaf44fa9",
+    "title": "Google、「Gemini 4 Argon」を「Gemini API」で非推奨に ～一般提供からわずか2カ月／12月15日からは「Carbon」へ自動で振り替え",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2161875.html",
+    "source": "窓の杜",
+    "published": "2026-12-04T13:05:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Google、「Gemini 4 Argon」を「Gemini API」で非推奨に ～一般提供からわずか2カ月／12月15日からは「Carbon」へ自動で振り替え",
+    "hashtags": [
+      "Google",
+      "Gemini",
+      "API"
+    ],
+    "classified": true
+  },
+  {
+    "id": "64aac8496bf1de3f9e4cc3a4d6c5e28158f42051",
+    "title": "Microsoft、音声認識モデル「MAI Transcribe 2.5」を発表 ～1時間の音声を6秒未満で書き起こし／対応言語は65に拡大、キーワードは最大1万語まで指定可能",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2161831.html",
+    "source": "窓の杜",
+    "published": "2026-12-04T11:05:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news",
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "Microsoft、音声認識モデル「MAI Transcribe 2.5」を発表 ～1時間の音声を6秒未満で書き起こし／対応言語は65に拡大、キーワードは最大1万語まで指定可能",
+    "hashtags": [
+      "Microsoft",
+      "音声認識",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "6d30a2455c379c5ba8d0008ceb8eafb940f29cd7",
+    "title": "Suica対応のGoogle Fitbitスマートウォッチが16,800円！【Amazonブラックフライデー】【本日みつけたお買い得情報】",
+    "url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2161867.html",
+    "source": "窓の杜",
+    "published": "2026-12-04T10:39:56+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Suica対応のGoogle Fitbitスマートウォッチが16,800円！【Amazonブラックフライデー】【本日みつけたお買い得情報】",
+    "hashtags": [
+      "Fitbit",
+      "スマートウォッチ",
+      "セール"
+    ],
+    "classified": true
+  },
+  {
+    "id": "c744c47cdacc471a254fb398506f708d33f4de9e",
+    "title": "ロジクールのトラックボール「MX ERGO S」が26％OFFの12,980円【Amazonブラックフライデー】【本日みつけたお買い得情報】",
+    "url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2161860.html",
+    "source": "窓の杜",
+    "published": "2026-12-04T10:34:25+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "ロジクールのトラックボール「MX ERGO S」が26％OFFの12,980円【Amazonブラックフライデー】【本日みつけたお買い得情報】",
+    "hashtags": [
+      "ロジクール",
+      "トラックボール",
+      "セール"
+    ],
+    "classified": true
+  },
+  {
+    "id": "d2a3b72bc11004d968d5bcc3cde4305edcd042a8",
+    "title": "ソニーのワイヤレスイヤホンが安い！【Amazonブラックフライデー】【本日みつけたお買い得情報】",
+    "url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2161850.html",
+    "source": "窓の杜",
+    "published": "2026-12-04T10:29:20+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "ソニーのワイヤレスイヤホンが安い！【Amazonブラックフライデー】【本日みつけたお買い得情報】",
+    "hashtags": [
+      "ソニー",
+      "イヤホン",
+      "セール"
+    ],
+    "classified": true
+  },
+  {
+    "id": "fa5da066713aff2a3c82ccc24e540507376b180c",
+    "title": "充電しながらスマホをバックアップできるカードリーダーが5,930円から【Amazonブラックフライデー】【本日みつけたお買い得情報】",
+    "url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2161848.html",
+    "source": "窓の杜",
+    "published": "2026-12-04T10:26:15+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "充電しながらスマホをバックアップできるカードリーダーが5,930円から【Amazonブラックフライデー】【本日みつけたお買い得情報】",
+    "hashtags": [
+      "バックアップ",
+      "カードリーダー",
+      "セール"
+    ],
+    "classified": true
+  },
+  {
+    "id": "4de29e9e0d1886fa0fedffc9a2090c31b8d510b8",
+    "title": "令和8年産の新米が安い！by Amazonでセール実施中【Amazonブラックフライデー】【本日みつけたお買い得情報】",
+    "url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2161846.html",
+    "source": "窓の杜",
+    "published": "2026-12-04T10:18:09+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "令和8年産の新米が安い！by Amazonでセール実施中【Amazonブラックフライデー】【本日みつけたお買い得情報】",
+    "hashtags": [
+      "Amazon",
+      "セール"
+    ],
+    "classified": true
+  },
+  {
+    "id": "2943be48af3b2b9f0ef2b31c9da24a8f0cbe2167",
+    "title": "【窓の杜 30周年記念インタビュー】格安PDFアプリの定番は今、何を見ているか？サブスク全盛の時代に貫く「買い切り」と「低リソース」",
+    "url": "https://forest.watch.impress.co.jp/docs/serial/30thinterview/2156876.html",
+    "source": "窓の杜",
+    "published": "2026-12-04T10:15:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【窓の杜 30周年記念インタビュー】格安PDFアプリの定番は今、何を見ているか？サブスク全盛の時代に貫く「買い切り」と「低リソース」",
+    "hashtags": [
+      "PDF",
+      "インタビュー",
+      "アプリ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "e426542f585ef8a7456e92f6d5b7d80435c80777",
+    "title": "「Docker Desktop」の仮想化基盤「Docker VMM」が一般提供、メモリを自動回収しファイル操作を高速化／新規インストールの既定へ段階的に移行、従来のバックエンドも引き続きサポート",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2161830.html",
+    "source": "窓の杜",
+    "published": "2026-12-04T09:35:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「Docker Desktop」の仮想化基盤「Docker VMM」が一般提供、メモリを自動回収しファイル操作を高速化／新規インストールの既定へ段階的に移行、従来のバックエンドも引き続きサポート",
+    "hashtags": [
+      "Docker",
+      "仮想化",
+      "インフラ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "de6a35507cd1e09d5e6fe90ae4200980ee29aaac",
+    "title": "「Google Antigravity」が「Eclipse」に対応、無料枠でも利用できる拡張機能が登場／「VS Code」、「Visual Studio」、「JetBrains」、「Xcode」、「Zed」に続く公式提供",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2161829.html",
+    "source": "窓の杜",
+    "published": "2026-12-04T08:05:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「Google Antigravity」が「Eclipse」に対応、無料枠でも利用できる拡張機能が登場／「VS Code」、「Visual Studio」、「JetBrains」、「Xcode」、「Zed」に続く公式提供",
+    "hashtags": [
+      "Google",
+      "Eclipse",
+      "開発ツール"
+    ],
+    "classified": true
+  },
+  {
+    "id": "7bf3a4a3844ccedd8517cc32b78375042a719d61",
+    "title": "【アップデート情報】窓の杜収録ソフト　12月4日　～「Wireshark」「Firefox」「Microsoft PowerToys」など",
+    "url": "https://forest.watch.impress.co.jp/docs/update/library/2161801.html",
+    "source": "窓の杜",
+    "published": "2026-12-04T07:30:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "windows"
+    ],
+    "howto": false,
+    "title_ja": "【アップデート情報】窓の杜収録ソフト 12月4日 ～「Wireshark」「Firefox」「Microsoft PowerToys」など",
+    "hashtags": [
+      "PowerToys",
+      "Windows",
+      "アップデート"
+    ],
+    "classified": true
+  },
+  {
+    "id": "5b1e0a26a841ac0e01543c95bdb8e00dd95fc0b0",
+    "title": "「サイバーパンク2077」をクリアできるAIがローカルで動く。汎用ゲームエージェント「Lumine 2」【使ってわかるAI PC】",
+    "url": "https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2161799.html",
+    "source": "窓の杜",
+    "published": "2026-12-04T06:55:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「サイバーパンク2077」をクリアできるAIがローカルで動く。汎用ゲームエージェント「Lumine 2」【使ってわかるAI PC】",
+    "hashtags": [
+      "ゲーム",
+      "AI",
+      "AIPC"
+    ],
+    "classified": true
+  },
+  {
+    "id": "7713e48e06b56cfa5f7a6f56033cd604e8fa7e44",
+    "title": "古い「Photoshop Elements」やディスク書き込みアプリでWindowsが起動不能に、Microsoftが認める／原因は「PxHlpa64.sys」ドライバー、VBS有効時に読み込めず",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2161592.html",
+    "source": "窓の杜",
+    "published": "2026-12-04T06:45:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news",
+      "windows"
+    ],
+    "howto": false,
+    "title_ja": "古い「Photoshop Elements」やディスク書き込みアプリでWindowsが起動不能に、Microsoftが認める／原因は「PxHlpa64.sys」ドライバー、VBS有効時に読み込めず",
+    "hashtags": [
+      "Windows",
+      "不具合",
+      "Microsoft"
+    ],
+    "classified": true
+  },
+  {
+    "id": "5ded9b73bd03124d37e65c6654b46a791d38c493",
+    "title": "隣のコンセントをふさがずノートPCも充電できる薄型充電器「UGREEN Air 100W 急速充電器」がセールで29％オフの5387円に",
+    "url": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news106.html",
+    "source": "ITmedia PC USER",
+    "published": "2026-12-04T18:32:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "隣のコンセントをふさがずノートPCも充電できる薄型充電器「UGREEN Air 100W 急速充電器」がセールで29％オフの5387円に",
+    "hashtags": [
+      "充電器",
+      "UGREEN",
+      "セール"
+    ],
+    "classified": true
+  },
+  {
+    "id": "662fd12c65342123b715b6fe4d9a08356501f391",
+    "title": "コンガテック、Core シリーズ3を備えたエッジAI向けシングルボードPC",
+    "url": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news086.html",
+    "source": "ITmedia PC USER",
+    "published": "2026-12-04T15:22:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "コンガテック、Core シリーズ3を備えたエッジAI向けシングルボードPC",
+    "hashtags": [
+      "ハードウェア",
+      "シングルボードPC",
+      "エッジAI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "489192c39391f1a2c7cf8296fc66ec5dbfa96a54",
+    "title": "MSI、RTX Spark搭載ミニデスクトップ「EdgeMesa N AI+」にメモリ64GB/128GB搭載のバリエーション構成モデルを追加",
+    "url": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news084.html",
+    "source": "ITmedia PC USER",
+    "published": "2026-12-04T14:51:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "MSI、RTX Spark搭載ミニデスクトップ「EdgeMesa N AI+」にメモリ64GB/128GB搭載のバリエーション構成モデルを追加",
+    "hashtags": [
+      "MSI",
+      "デスクトップPC",
+      "ハードウェア"
+    ],
+    "classified": true
+  },
+  {
+    "id": "d6bd13260ec1d1f5b2608db4f923a972623b1ec5",
+    "title": "古いCD/DVD書き込みソフトのドライバでWindows 11が起動不能に",
+    "url": "https://pc.watch.impress.co.jp/docs/news/2162097.html",
+    "source": "PC Watch",
+    "published": "2026-12-04T16:50:45+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news",
+      "windows"
+    ],
+    "howto": false,
+    "title_ja": "古いCD/DVD書き込みソフトのドライバでWindows 11が起動不能に",
+    "hashtags": [
+      "Windows11",
+      "不具合",
+      "ドライバ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f6064e61e78866d29e08817d298eea25cb78fd0b",
+    "title": "NVIDIA RTX Spark搭載のミニPCがMSIから登場",
+    "url": "https://pc.watch.impress.co.jp/docs/news/2162041.html",
+    "source": "PC Watch",
+    "published": "2026-12-04T16:47:21+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "NVIDIA RTX Spark搭載のミニPCがMSIから登場",
+    "hashtags": [
+      "NVIDIA",
+      "MSI",
+      "ミニPC"
+    ],
+    "classified": true
+  },
+  {
+    "id": "394b3713603e132d565ca4bea97fe823eed46b03",
+    "title": "音声モデル「Gemini 4 Live」登場。音声出力も翻訳も待ち時間が短縮",
+    "url": "https://pc.watch.impress.co.jp/docs/news/2162008.html",
+    "source": "PC Watch",
+    "published": "2026-12-04T15:54:06+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news",
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "音声モデル「Gemini 4 Live」登場。音声出力も翻訳も待ち時間が短縮",
+    "hashtags": [
+      "Gemini",
+      "Google",
+      "音声モデル"
+    ],
+    "classified": true
+  },
+  {
+    "id": "faed8932de57aca9b7a768cd3f2d961dcb63e528",
+    "title": "15BでQwen3.6-35B-A3Bより強い!? MiniCPM5-15B-A2.5B無償公開",
+    "url": "https://pc.watch.impress.co.jp/docs/news/2161978.html",
+    "source": "PC Watch",
+    "published": "2026-12-04T13:56:01+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news",
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "15BでQwen3.6-35B-A3Bより強い!? MiniCPM5-15B-A2.5B無償公開",
+    "hashtags": [
+      "AI",
+      "LLM",
+      "オープンソース"
+    ],
+    "classified": true
+  },
+  {
+    "id": "1720b53c4726a6b657550dd6b57e0d655a917a20",
+    "title": "Qwen3.8-27B超え「Qwen4-35B-A3B」無償公開。Qwen3.8-Flash-Nextに匹敵",
+    "url": "https://pc.watch.impress.co.jp/docs/news/2161928.html",
+    "source": "PC Watch",
+    "published": "2026-12-04T12:01:55+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news",
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "Qwen3.8-27B超え「Qwen4-35B-A3B」無償公開。Qwen3.8-Flash-Nextに匹敵",
+    "hashtags": [
+      "Qwen",
+      "AI",
+      "LLM"
+    ],
+    "classified": true
+  },
+  {
+    "id": "9c95dcf35b34df0db9f3f286ad81195418a15988",
+    "title": "【西川和久の不定期コラム】メモリ128GBのミニPC「GEEKOM AI PC A9 Mega」でInkling 2 Miniを動かしてみた",
+    "url": "https://pc.watch.impress.co.jp/docs/column/nishikawa/2161659.html",
+    "source": "PC Watch",
+    "published": "2026-12-04T06:12:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【西川和久の不定期コラム】メモリ128GBのミニPC「GEEKOM AI PC A9 Mega」でInkling 2 Miniを動かしてみた",
+    "hashtags": [
+      "ミニPC",
+      "レビュー",
+      "AIPC"
+    ],
+    "classified": true
+  },
+  {
+    "id": "2d34755617d102a3b65541530d524f2e82ef5ecb",
+    "title": "【やじうまミニレビュー】専属の同時通訳者を持ち歩ける!? SIM対応AIレコーダー「iFLYTEK S6」",
+    "url": "https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2161600.html",
+    "source": "PC Watch",
+    "published": "2026-12-04T06:06:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【やじうまミニレビュー】専属の同時通訳者を持ち歩ける!? SIM対応AIレコーダー「iFLYTEK S6」",
+    "hashtags": [
+      "AIレコーダー",
+      "レビュー",
+      "ガジェット"
+    ],
+    "classified": true
+  },
+  {
+    "id": "ffcd392b32d6ea46f556f81961a0105e3f31ce21",
+    "title": "Excelのテーブル定義書から物理項目名・論理項目名・データ型・桁数を一覧化するVBA",
+    "url": "https://qiita.com/kuuu_A/items/4cd4918eb33da9516e25",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-04T14:13:28+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Excelのテーブル定義書から物理項目名・論理項目名・データ型・桁数を一覧化するVBA",
+    "hashtags": [
+      "Excel",
+      "VBA",
+      "プログラミング"
+    ],
+    "classified": true
+  },
+  {
+    "id": "60f37c6be84f7ff97ae00dae93bb9a1a8df6c895",
+    "title": "【Manifest V3】外部送信ゼロ・サブスクなしで動くAIチャット＆Web表抽出Chrome拡張を2つ個人開発した",
+    "url": "https://qiita.com/MintWorks/items/6d6823810b107fa98410",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-04T14:12:16+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【Manifest V3】外部送信ゼロ・サブスクなしで動くAIチャット＆Web表抽出Chrome拡張を2つ個人開発した",
+    "hashtags": [
+      "Chrome拡張",
+      "個人開発",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "25ee40af1ce25ac2a7958946941a2632facbb22c",
+    "title": "Excel VBAでPDFの文字・表を取得するライブラリを作った（Power Query・BAS1本）",
+    "url": "https://qiita.com/xxxxShinxxxx/items/638de3ae236c0a0635d9",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-04T13:01:05+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Excel VBAでPDFの文字・表を取得するライブラリを作った（Power Query・BAS1本）",
+    "hashtags": [
+      "Excel",
+      "VBA",
+      "PDF"
+    ],
+    "classified": true
+  },
+  {
+    "id": "2c90bc2de9d899e8f21dcea269b523c5e6d43905",
+    "title": "給与計算に回す前の勤怠データチェックをExcelマクロ3本で終わらせる",
+    "url": "https://qiita.com/andie5150/items/f8df74c1441ada7ebfb8",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-04T12:42:04+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "給与計算に回す前の勤怠データチェックをExcelマクロ3本で終わらせる",
+    "hashtags": [
+      "Excel",
+      "マクロ",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "a65b36ed9071473edb15987ac11343f48b1de00f",
+    "title": "テキストファイルへの追記を Teams のグループチャットへ自動転記する方法（Power Automate for desktop 経由）",
+    "url": "https://qiita.com/tarouuchida09/items/b22d4165cbeafca4e456",
+    "source": "Qiita（タグ: powerautomate）",
+    "published": "2026-12-04T10:10:20+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "テキストファイルへの追記を Teams のグループチャットへ自動転記する方法（Power Automate for desktop 経由）",
+    "hashtags": [
+      "PowerAutomate",
+      "Teams",
+      "業務自動化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "53a3906ca1edd713a7ad24138d7f9df1ac857ad6",
+    "title": "メールのリスクを減らしたい！Power AppsとPower Automateで依頼業務を改善してみた",
+    "url": "https://qiita.com/ctc-m-yomo/items/cbff9dc64349aa5186e9",
+    "source": "Qiita（タグ: powerautomate）",
+    "published": "2026-12-04T07:12:37+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "メールのリスクを減らしたい！Power AppsとPower Automateで依頼業務を改善してみた",
+    "hashtags": [
+      "PowerAutomate",
+      "PowerApps",
+      "業務改善"
+    ],
+    "classified": true
+  },
+  {
+    "id": "df80a51170d880543344b7fd69893cb3bf168a82",
+    "title": "DataverseにPower Automateから爆速で複数行を一括追加する",
+    "url": "https://qiita.com/DaddyDaddy/items/c97d6ee0913cd08f012a",
+    "source": "Qiita（タグ: powerautomate）",
+    "published": "2026-12-04T07:04:07+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "DataverseにPower Automateから爆速で複数行を一括追加する",
+    "hashtags": [
+      "PowerAutomate",
+      "Dataverse",
+      "時短"
+    ],
+    "classified": true
+  },
+  {
+    "id": "efaca19999f543af0ebf60d5108bf2150fe3176b",
+    "title": "ChatGPTにどこまで任せる？仕事の線引きを決める3つの質問",
+    "url": "https://note.com/souta_n17/n/n93831d8cb596",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-04T19:00:40+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344672465/rectangle_large_type_2_e8109b54c1b3fa609f77fdd2e3a9e1c7.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "ChatGPTにどこまで任せる？仕事の線引きを決める3つの質問",
+    "hashtags": [
+      "ChatGPT",
+      "AI活用",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "5506198ba3a706a2b20564247629d83b030fd43b",
+    "title": "ChatGPTに仕事を任せる7つのルール｜範囲・途中確認・言い直しの依頼文テンプレ",
+    "url": "https://note.com/souta_n17/n/n88de7525645b",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-04T18:00:47+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344648542/rectangle_large_type_2_f41fffdaa00d3fc9c6ace82b9bd0d160.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "ChatGPTに仕事を任せる7つのルール｜範囲・途中確認・言い直しの依頼文テンプレ",
+    "hashtags": [
+      "ChatGPT",
+      "プロンプト",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f49a154335735b965ebaa613a80848ed093777ef",
+    "title": "株式投資としてのMicrosoft（MSFT）",
+    "url": "https://note.com/joule_yuzu/n/n57a97549ff5e",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-04T18:00:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344388758/rectangle_large_type_2_6fb30d85bd265cf6a7c0f22f652aac14.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "株式投資としてのMicrosoft（MSFT）",
+    "hashtags": [
+      "Microsoft",
+      "株式投資"
+    ],
+    "classified": true
+  },
+  {
+    "id": "927a7d72875564d561a6cc118c44a0fc6ebfc7b2",
+    "title": "【プロンプト】オリキャラで区切り線画像〜箱庭の世界〜",
+    "url": "https://note.com/shiroithigo/n/nc4ee18294a4c",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-04T17:26:05+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344379681/rectangle_large_type_2_66a1f4acee575a41e25aa4ecf2fd2226.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【プロンプト】オリキャラで区切り線画像〜箱庭の世界〜",
+    "hashtags": [
+      "プロンプト",
+      "画像生成",
+      "イラスト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "d3a8bef5c4eb92ae698e27eb783eb678f498b308",
+    "title": "CopilotがMicrosoft 365なしで買えるように。AIを「事務所」とセットで選ぶ時代は終わるかも",
+    "url": "https://note.com/rashinban_ai/n/n853534b29045",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-04T17:16:55+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344617615/rectangle_large_type_2_4720827aca63cef89acc1834b4495548.png?width=800",
+    "excluded": false,
+    "tags": [
+      "news",
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "CopilotがMicrosoft 365なしで買えるように。AIを「事務所」とセットで選ぶ時代は終わるかも",
+    "hashtags": [
+      "Copilot",
+      "Microsoft",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "6359efd40db0e77973713c4e61e8fca233224b30",
+    "title": "管理するだけじゃもったいない！Copilotでデータを有効活用",
+    "url": "https://note.com/oue_dx/n/n27cb09d9c233",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-04T16:36:35+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344579887/rectangle_large_type_2_bb5839b2e60550486e1747f7d14a1d70.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "管理するだけじゃもったいない！Copilotでデータを有効活用",
+    "hashtags": [
+      "Copilot",
+      "AI活用",
+      "データ活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "6f369feb83c2cfb5b965cdec72e7f64a7ca95c08",
+    "title": "2時間半の会議をAIで議事録にした。いちばん役に立ったのは「まだ決まっていないこと」の欄だった",
+    "url": "https://note.com/brave_viola5694/n/n1e548d2f9d20",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-04T15:52:09+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344598133/rectangle_large_type_2_add58ac148b1bc93bf43701052187c26.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "2時間半の会議をAIで議事録にした。いちばん役に立ったのは「まだ決まっていないこと」の欄だった",
+    "hashtags": [
+      "AI",
+      "議事録",
+      "生成AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "db6a3cca5b381108636e6b207a8f25764c6da4bc",
+    "title": "【HABOT村取材記⑦】パーコの前倒し作戦｜週刊コパ",
+    "url": "https://note.com/jiro99/n/n4075504394ac",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-04T14:48:52+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344576291/rectangle_large_type_2_0ca6a5df1b9aef073183a6fcd46a3bcc.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【HABOT村取材記⑦】パーコの前倒し作戦｜週刊コパ",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "0078c8d1148693046306cad29dddefc56486d516",
+    "title": "シンバイオで556万円の含み損を抱えている私が、Copilotで投資失敗を分析してみた",
+    "url": "https://note.com/bold_tern7998/n/nf159e7edfaa5",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-04T14:40:10+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "シンバイオで556万円の含み損を抱えている私が、Copilotで投資失敗を分析してみた",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "c913f9ea1229877232580a12dd2473c220e7922b",
+    "title": "AIへの頼み方は「役割・材料・形」の3つだけ。はじめてでも思いどおりの答えが返ってくるコツ",
+    "url": "https://note.com/rakucho_tp611/n/na1b17bdf6ab5",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-04T19:30:30+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/341543072/rectangle_large_type_2_e01e1b8d20c5faa0491495533fb6752c.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "AIへの頼み方は「役割・材料・形」の3つだけ。はじめてでも思いどおりの答えが返ってくるコツ",
+    "hashtags": [
+      "プロンプト",
+      "生成AI",
+      "ChatGPT"
+    ],
+    "classified": true
+  },
+  {
+    "id": "2e3b65c73973bc157fc54249389440a711294fd6",
+    "title": "RCTFCで頼むと何が変わる？要約の依頼を5要素で書き換えてみた",
+    "url": "https://note.com/like_puma999/n/nd2720a82e8e1",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-04T19:30:01+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/342581378/rectangle_large_type_2_b0fe24059153a82be243fbd3536e2606.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "RCTFCで頼むと何が変わる？要約の依頼を5要素で書き換えてみた",
+    "hashtags": [
+      "プロンプト",
+      "生成AI",
+      "要約"
+    ],
+    "classified": true
+  },
+  {
+    "id": "83d232a999c912770568016bd47837a08b0de3ac",
+    "title": "距離の推定を広げたv14でステイヤーズSを予想【AIに渡す競馬プロンプトを育てる #21】",
+    "url": "https://note.com/kamo123123/n/nceae740bcbda",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-04T19:25:36+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344682478/rectangle_large_type_2_5a141ddf36687a541d41ef845ac4e033.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "距離の推定を広げたv14でステイヤーズSを予想【AIに渡す競馬プロンプトを育てる #21】",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "09d2250950d53968cb60f5ae1d1609018b033605",
+    "title": "Excelのエラーは、スクショをAIに貼るだけ",
+    "url": "https://note.com/elnethtea/n/n54102b2ca863",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-04T19:25:23+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344681557/rectangle_large_type_2_b26ff4352c67fceb39704d1d66f82b8b.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Excelのエラーは、スクショをAIに貼るだけ",
+    "hashtags": [
+      "Excel",
+      "AI",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "8a20a451f660e0f54012f15c5de7feb6b56e96ae",
+    "title": "［＃４］AI副業はもう遅い？データでみる減っている仕事と増えている仕事",
+    "url": "https://note.com/tapi_oka0000/n/n00207a02765f",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-04T19:25:13+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344681951/rectangle_large_type_2_3a656b2bb8df721a47c1d904a801b129.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "［＃４］AI副業はもう遅い？データでみる減っている仕事と増えている仕事",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "cbbce7836339050a8bac36354b3b6a7043daa128",
+    "title": "「生成AIタグ図鑑 完全版」をアップデートしました（収録15,785件）",
+    "url": "https://note.com/ryuusei_works/n/nbd024f6fc549",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-04T19:23:27+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344681101/rectangle_large_type_2_ee52744c8aefc346923338400524cbd3.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「生成AIタグ図鑑 完全版」をアップデートしました（収録15,785件）",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "d65a1540b16825b43888d71d7965fde33bb8b1cc",
+    "title": "副業の経費、どこまで入れていい？迷いやすい3つのポイントと記録のコツ",
+    "url": "https://note.com/nexform_kit/n/nf245997c9ee7",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-04T19:29:11+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344683659/rectangle_large_type_2_38f31e86b0d227bc6041779157b302ce.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "副業の経費、どこまで入れていい？迷いやすい3つのポイントと記録のコツ",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "431975ba686972667043d0a76934b417a85b537b",
+    "title": "はじめまして。デスク最適化ラボです。｜面倒なPC作業を、仕組みでなくす。",
+    "url": "https://note.com/deskopt_lab/n/n889b0a184cd7",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-04T19:21:34+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344680148/rectangle_large_type_2_27918d78c5c27c039a303214a86424ef.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "はじめまして。デスク最適化ラボです。｜面倒なPC作業を、仕組みでなくす。",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "8d53f158c0085065eae4d6dea239ff1611b27e2f",
+    "title": "その集計表、どこを触っていいか分かりますか？【現場の手順書#18】",
+    "url": "https://note.com/kojo_web/n/na5dccf432964",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-04T19:15:12+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "その集計表、どこを触っていいか分かりますか？【現場の手順書#18】",
+    "hashtags": [
+      "Excel",
+      "集計表",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "c76004bfc97ef77ae2524bd3c0ca0adb5d22475b",
+    "title": "Excelの外部リンク（他ファイル参照）を一覧にする方法｜リンク切れを自動でCSVに（PowerShellでコピペ）",
+    "url": "https://note.com/deep_lynx4442/n/n146224176edd",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-04T19:04:52+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office",
+      "windows"
+    ],
+    "howto": true,
+    "title_ja": "Excelの外部リンク（他ファイル参照）を一覧にする方法｜リンク切れを自動でCSVに（PowerShellでコピペ）",
+    "hashtags": [
+      "Excel",
+      "PowerShell",
+      "自動化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "0a48813a8f523bbe426fc3f76bc11fd0fb0003a5",
+    "title": "テンプレート販売、はじめました｜Excel・Wordの実務テンプレート6点をBOOTHに出しました",
+    "url": "https://note.com/aria1008/n/nd717a89747b3",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-04T18:57:14+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344669860/rectangle_large_type_2_d33e4ccf8b4e2472a15fb6a6615b452c.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "テンプレート販売、はじめました｜Excel・Wordの実務テンプレート6点をBOOTHに出しました",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "9f1ee723c77880eca139caa2b9308460917ab212",
+    "title": "「Qwen4-35B-A3B」登場　約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-04T16:36:58+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "「Qwen4-35B-A3B」登場　約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
+    "hashtags": [
+      "AI",
+      "Qwen",
+      "新モデル"
+    ],
+    "classified": true
+  },
+  {
+    "id": "878be91ce04c3a7432c6bb5638c24762f18f6ee0",
+    "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
+    "source": "ITmedia AI+",
+    "published": "2026-12-04T16:00:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "ca940294e6270c21245359c62018138be1fec56b",
+    "title": "2027年は「AI訴訟でCEO退任」も　Forresterが警告する3つのリスク",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
+    "source": "ITmedia AI+",
+    "published": "2026-12-04T15:00:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "2027年は「AI訴訟でCEO退任」も　Forresterが警告する3つのリスク",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "9dae5b1be1e4d606c48d17397d74d572a67725ab",
+    "title": "AWSとOpenAIが協力してFDEを展開へ",
+    "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-04T14:08:28+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AWSとOpenAIが協力してFDEを展開へ",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "b8e96b09229471572b17ed2c8c05563fea5024d3",
+    "title": "始動した「約3兆円」の新データセンター計画　“政府戦略”に基づき展開、建設地は？",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/04/news074.html",
+    "source": "ITmedia AI+",
+    "published": "2026-12-04T13:30:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "始動した「約3兆円」の新データセンター計画　“政府戦略”に基づき展開、建設地は？",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "808a56d61204a1cef79d78d9b96ccce7b4a13551",
+    "title": "富士通が「フルスクラッチ国産モデル」を開発　性能は「Gemma 4 26B A4Bと同等以上」",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-04T12:49:26+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "富士通が「フルスクラッチ国産モデル」を開発　性能は「Gemma 4 26B A4Bと同等以上」",
+    "hashtags": [
+      "富士通",
+      "国産AI",
+      "LLM"
+    ],
+    "classified": true
+  },
+  {
+    "id": "e158428f0bd5eb6328a7ad099d613ae0be226dea",
+    "title": "熟練者の知見とAIで検図効率化へ、神奈川機器工業が専用アプリ導入",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html",
+    "source": "ITmedia AI+",
+    "published": "2026-12-04T11:00:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "熟練者の知見とAIで検図効率化へ、神奈川機器工業が専用アプリ導入",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "3fb1ddc2d8e99caf7c19208053e671654c260928",
+    "title": "OpenAI、AIのアライメントを測る3つの手法を解説　AIがテストを見抜く問題も",
+    "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003714/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-04T10:47:40+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "OpenAI、AIのアライメントを測る3つの手法を解説　AIがテストを見抜く問題も",
+    "hashtags": [
+      "OpenAI",
+      "AI",
+      "アライメント"
+    ],
+    "classified": true
+  },
+  {
+    "id": "167b0f7084feaccc212a7ee83d4e82a055c25144",
+    "title": "自社データセンターでClaudeやChatGPTを運用可能に　「AWS AI Factories」がサービス拡充へ",
+    "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-04T10:41:06+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "自社データセンターでClaudeやChatGPTを運用可能に　「AWS AI Factories」がサービス拡充へ",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "aeaef0dffa9542155f5577987d62cf68d39c764c",
+    "title": "Cloudflare、耐量子暗号への完全移行を2027年に前倒し　政府勧告とAIによる暗号研究の進展受け",
+    "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003711/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-04T09:34:36+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Cloudflare、耐量子暗号への完全移行を2027年に前倒し　政府勧告とAIによる暗号研究の進展受け",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "65c4d842f44ef5fd4f68b8dbf0528724a8985d44",
+    "title": "「AI社員」が作った資料、人の書類よりチェックが甘くなる？　ボストン大・BCGが管理職800人で実験",
+    "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003675/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-04T08:00:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "「AI社員」が作った資料、人の書類よりチェックが甘くなる？　ボストン大・BCGが管理職800人で実験",
+    "hashtags": [
+      "生成AI",
+      "AI活用",
+      "調査結果"
+    ],
+    "classified": true
+  },
+  {
+    "id": "0baa6da84c679c2985da51e7fdce5ac2822254d1",
+    "title": "「無視してはならない」――Cloudflare CEOが警鐘　OpenAI、Googleら8社が「ポスト量子暗号」への早期移行を支持",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003708/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-04T08:00:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「無視してはならない」――Cloudflare CEOが警鐘　OpenAI、Googleら8社が「ポスト量子暗号」への早期移行を支持",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "af83376338ddcf6fda8c1e8481cb7d43e2629a05",
+    "title": "鉄道データをどう守り、AIの変更をどう追う？　Autodesk最高信頼責任者に聞く",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news005.html",
+    "source": "ITmedia AI+",
+    "published": "2026-12-04T08:00:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "鉄道データをどう守り、AIの変更をどう追う？　Autodesk最高信頼責任者に聞く",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "11aefe97e1c8d659b9c7dbcb11f6bf5430d40975",
+    "title": "ChatGPTでSalesforceの業務フローを実行　権限や承認はどうなる？",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/04/2000003693/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-04T07:00:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news",
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "ChatGPTでSalesforceの業務フローを実行　権限や承認はどうなる？",
+    "hashtags": [
+      "ChatGPT",
+      "Salesforce",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "3f9ef9963a755f5d81a828c1c4e9e1ff76b9e3d7",
+    "title": "ロボティクス開発の3要件とは、AMDはフィジカルAIにオープンな開発基盤で対応",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news063.html",
+    "source": "ITmedia AI+",
+    "published": "2026-12-04T07:00:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "ロボティクス開発の3要件とは、AMDはフィジカルAIにオープンな開発基盤で対応",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "c3b0d6db544cbee49b9ae589742a1278aafb5500",
+    "title": "OpenAI次世代モデルは「宇宙で最も賢い存在」に？　サム・アルトマンが予測する“2027年に起きること”",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003709/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-04T07:00:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "OpenAI次世代モデルは「宇宙で最も賢い存在」に？　サム・アルトマンが予測する“2027年に起きること”",
+    "hashtags": [
+      "OpenAI",
+      "サムアルトマン",
+      "新モデル"
+    ],
+    "classified": true
+  },
+  {
+    "id": "4906a57b927602b2882d0479ef1f4b5be735f75e",
+    "title": "雑な指示でもOK　Claude Codeを自分だけの「常駐エージェント」にするには？",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/04/2000003684/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-04T07:00:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "雑な指示でもOK　Claude Codeを自分だけの「常駐エージェント」にするには？",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "214e25f5de35ed6b1e9cd6664306b9859da0aa7e",
+    "title": "経験豊富なアーキテクトほど危ない　設計判断をゆがめる4つの認知バイアス",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news006.html",
+    "source": "ITmedia エンタープライズ",
+    "published": "2026-12-04T13:40:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "経験豊富なアーキテクトほど危ない　設計判断をゆがめる4つの認知バイアス",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "ab7c396d3067140823aa86f9397cf8237c263009",
+    "title": "AIにも\"性格\"がある　使って分かった任せ方のヒント",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news066.html",
+    "source": "ITmedia エンタープライズ",
+    "published": "2026-12-04T13:00:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "AIにも\"性格\"がある　使って分かった任せ方のヒント",
+    "hashtags": [
+      "生成AI",
+      "AI活用",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "4c11e58e533e4389cd8eb07d83bffd3d02b914da",
+    "title": "OpenAIとSalesforceが提携拡大　ChatGPTから商談更新、AIエージェント「dots」にも対応",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news034.html",
+    "source": "ITmedia エンタープライズ",
+    "published": "2026-12-04T07:00:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "OpenAIとSalesforceが提携拡大　ChatGPTから商談更新、AIエージェント「dots」にも対応",
+    "hashtags": [
+      "OpenAI",
+      "Salesforce",
+      "ChatGPT"
+    ],
+    "classified": true
+  },
+  {
+    "id": "481953e34dddd25d723e921c25d7becbf408c820",
+    "title": "モスフードサービスが脱「紙とExcel」　基幹システム刷新に向け、統合マスター基盤導入",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news040.html",
+    "source": "ITmedia エンタープライズ",
+    "published": "2026-12-04T07:00:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "モスフードサービスが脱「紙とExcel」　基幹システム刷新に向け、統合マスター基盤導入",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "bab4d757b88ace8ee85f4f138dcc5dd911ec89a4",
+    "title": "「AI利用率ほぼ100％」はゴールではなかった　DXC Japanが次に「全社員FDE化」を掲げる理由",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news022.html",
+    "source": "ITmedia エンタープライズ",
+    "published": "2026-12-04T07:00:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「AI利用率ほぼ100％」はゴールではなかった　DXC Japanが次に「全社員FDE化」を掲げる理由",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "7f2e811bbf0898e043df031f4b432935fb964a77",
+    "title": "Claudeを自社データセンターで稼働、運用はAWS　顧客とAWSが決める「条件」とは",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news037.html",
+    "source": "ITmedia エンタープライズ",
+    "published": "2026-12-04T07:00:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Claudeを自社データセンターで稼働、運用はAWS　顧客とAWSが決める「条件」とは",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "96bbc21261b3d935589b9cf95d41b2de26943780",
+    "title": "365％って濃すぎでは!? カルビーのポテチ、コンソメ＆バターがすごいことに",
+    "url": "https://ascii.jp/elem/000/004/458/4458123/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-04T18:30:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": "https://ascii.jp/img/2026/12/04/4560819/s/854e27323a6262ca.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "365％って濃すぎでは!? カルビーのポテチ、コンソメ＆バターがすごいことに",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "e39e1c52014fc9d73afb514d960b66816a4182e4",
+    "title": "AIは、覚えていないブランドを検索しない――広報PR担当者向け無料オンラインセミナー「AI時代の広報PR戦略-戦略・スキーム編-」を12月18日に開催",
+    "url": "https://ascii.jp/elem/000/004/458/4458173/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-04T18:04:54+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AIは、覚えていないブランドを検索しない――広報PR担当者向け無料オンラインセミナー「AI時代の広報PR戦略-戦略・スキーム編-」を12月18日に開催",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "c2e1ef7ed29bd22f879c5806fbabcf05c4f7da41",
+    "title": "AIエージェントの限界を決めるのは「頼む側の野心」　Claude Code開発者が説く、10倍の目標と検証の作り方 | テクノエッジ TechnoEdge",
+    "url": "https://www.techno-edge.net/article/2026/12/04/5897.html",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-04T09:54:52+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AIエージェントの限界を決めるのは「頼む側の野心」　Claude Code開発者が説く、10倍の目標と検証の作り方",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "b998c6c63e0972f4d3772227e0273da33a867a41",
+    "title": "世の中の理系学部生は「どれだけ頑張っても月1000円のAIに何もかも負けている」という事実にどう折り合いをつけているのか？→AIによって今後の理系や文系のあり方が議論に",
+    "url": "https://togetter.com/li/2778513",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-04T15:57:40+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "世の中の理系学部生は「どれだけ頑張っても月1000円のAIに何もかも負けている」という事実にどう折り合いをつけているのか？→AIによって今後の理系や文系のあり方が議論に",
+    "hashtags": [
+      "AI",
+      "理系",
+      "キャリア"
+    ],
+    "classified": true
+  },
+  {
+    "id": "25786789a390e504ac9b407150328dc0bd5bee0b",
+    "title": "バスの欠点って輸送力が貧弱なのもそうだけど分かりづらいところ 鉄道やその駅ならまずどんな地図にも載るので、部外者や詳しくない人も行動しやすい→「分かりやすいバスの路線図をネットにあげてくれ」",
+    "url": "https://posfie.com/@petaritape/p/jllUsoZ",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-04T08:40:39+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "バスの欠点って輸送力が貧弱なのもそうだけど分かりづらいところ 鉄道やその駅ならまずどんな地図にも載るので、部外者や詳しくない人も行動しやすい→「分かりやすいバスの路線図をネットにあげてくれ」",
+    "hashtags": [
+      "バス",
+      "交通",
+      "路線図"
+    ],
+    "classified": true
+  },
+  {
+    "id": "acc07b739a63e09d5014bc2af5cbe287233cc37e",
+    "title": "AIの速さにやり方が追いつかなかった失敗から考える、これからのエンジニアの価値 - Speee DEVELOPER BLOG",
+    "url": "https://tech.speee.jp/entry/ai-speed-failures-engineer-value",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-04T11:31:56+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AIの速さにやり方が追いつかなかった失敗から考える、これからのエンジニアの価値",
+    "hashtags": [
+      "AI",
+      "エンジニア",
+      "開発"
+    ],
+    "classified": true
+  },
+  {
+    "id": "14b4114371371b64d37bd2e9479fc6ac96575b7f",
+    "title": "コンビニで低学年くらいの子どもが支払い後に「お金が足りない。キャンセルしたい」と言ったら、店長が「絶対にできない。何としても払え」とのこと→システム上の問題か？",
+    "url": "https://togetter.com/li/2778377",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-04T08:08:02+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "コンビニで低学年くらいの子どもが支払い後に「お金が足りない。キャンセルしたい」と言ったら、店長が「絶対にできない。何としても払え」とのこと→システム上の問題か？",
+    "hashtags": [
+      "コンビニ",
+      "POSシステム",
+      "決済"
+    ],
+    "classified": true
   }
 ]
