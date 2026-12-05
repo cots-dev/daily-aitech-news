@@ -1,0 +1,746 @@
+[
+  {
+    "id": "e95150e765ebee559a4755626bd1f0d7d3a4fefb",
+    "title": "文脈を理解して誤字を自動修正できる無料テキストエディター「CorrectNote」v1.20.0　ほか【ダイジェストニュース】",
+    "url": "https://forest.watch.impress.co.jp/docs/digest/2162215.html",
+    "source": "窓の杜",
+    "published": "2026-12-04T21:24:18+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "windows"
+    ],
+    "howto": false,
+    "title_ja": "文脈を理解して誤字を自動修正できる無料テキストエディター「CorrectNote」v1.20.0　ほか【ダイジェストニュース】",
+    "hashtags": [
+      "CorrectNote",
+      "テキストエディター",
+      "Windows"
+    ],
+    "classified": true
+  },
+  {
+    "id": "ed9cdf28a7a60d694c8be049c1c7052013942e9b",
+    "title": "4枚挿しでも150万円以下！　35万円台の32GBカード「Intel Arc Pro B70」がアキバに登場　品薄のRTX 5090は118万円モデルが再入荷",
+    "url": "https://www.itmedia.co.jp/pcuser/articles/2612/05/news006.html",
+    "source": "ITmedia PC USER",
+    "published": "2026-12-05T06:00:00+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "4枚挿しでも150万円以下！　35万円台の32GBカード「Intel Arc Pro B70」がアキバに登場　品薄のRTX 5090は118万円モデルが再入荷",
+    "hashtags": [
+      "グラフィックボード",
+      "PCパーツ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "416881be12d3a7fad0ca2dfed80c3a48e92fc3fd",
+    "title": "【今すぐ読みたい！人気記事】新機能が少ないのに更新すべき？Windows 11「26H2」の中身を確かめた - PC Watch",
+    "url": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2162224.html",
+    "source": "PC Watch",
+    "published": "2026-12-05T06:09:00+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news",
+      "windows"
+    ],
+    "howto": false,
+    "title_ja": "【今すぐ読みたい！人気記事】新機能が少ないのに更新すべき？Windows 11「26H2」の中身を確かめた",
+    "hashtags": [
+      "Windows11",
+      "アップデート"
+    ],
+    "classified": true
+  },
+  {
+    "id": "11896e67b16cf8fb13740c4f233a5d53c8a6ff51",
+    "title": "【今すぐ読みたい！人気記事】AIに丸投げしたら1日でできた。ミニPCで作る「サブスク不要」のAI監視カメラ - PC Watch",
+    "url": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2162223.html",
+    "source": "PC Watch",
+    "published": "2026-12-05T06:06:00+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【今すぐ読みたい！人気記事】AIに丸投げしたら1日でできた。ミニPCで作る「サブスク不要」のAI監視カメラ",
+    "hashtags": [
+      "ミニPC",
+      "DIY",
+      "AI監視カメラ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "9f72766c097eb1854c41d6e6b05fd015a55e7452",
+    "title": "【Excel VBA】金額計算はどこに書く？データと処理を同じクラスに置く意味",
+    "url": "https://qiita.com/vba-design-lab/items/136c1451aa39e3a16742",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-05T10:03:09+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【Excel VBA】金額計算はどこに書く？データと処理を同じクラスに置く意味",
+    "hashtags": [
+      "VBA",
+      "プログラミング",
+      "Excel"
+    ],
+    "classified": true
+  },
+  {
+    "id": "56f200030c7386d138625de9eda1f0d56628e60d",
+    "title": "Microsoft Office との 15 年(1/4) ー Excel に Python が入るのを、待ちました",
+    "url": "https://qiita.com/yniji/items/52ae52787677bdade045",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-05T06:58:28+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Microsoft Office との 15 年(1/4) ー Excel に Python が入るのを、待ちました",
+    "hashtags": [
+      "Excel",
+      "Python",
+      "コラム"
+    ],
+    "classified": true
+  },
+  {
+    "id": "eb54d97fedd12837b2064fdacfb44b8e49a5669a",
+    "title": "自作MCPサーバー その36",
+    "url": "https://qiita.com/ohisama@github/items/2c32af65bb824a438ecc",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-05T05:55:46+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "自作MCPサーバー その36",
+    "hashtags": [
+      "MCP",
+      "開発",
+      "プログラミング"
+    ],
+    "classified": true
+  },
+  {
+    "id": "95d4866b061e30c1db7b45082dc4dfef453da960",
+    "title": "AIに「資料の構成」を頼むとき、結論を1行で先に渡す",
+    "url": "https://note.com/shoop_chinasho/n/n83de7c8f25dd",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-05T11:39:12+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344968883/rectangle_large_type_2_42615eaa1e31636a0fa898e8e54f1cfd.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "AIに「資料の構成」を頼むとき、結論を1行で先に渡す",
+    "hashtags": [
+      "Copilot",
+      "プロンプト",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "d35d8564a7b1f86630f4a2f81fa19e7dbd0bb1c2",
+    "title": "2026/12/5調べた言葉は、☆白妙等。今日音読した記事は、「一力遼選手の敗北の記事を読むのが辛い」等",
+    "url": "https://note.com/royal_boar4731/n/n35408549adff",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-05T11:18:10+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344952596/rectangle_large_type_2_e643255e62809f0428f02e93385ecb0c.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "2026/12/5調べた言葉は、☆白妙等。今日音読した記事は、「一力遼選手の敗北の記事を読むのが辛い」等",
+    "hashtags": [
+      "日記",
+      "音読"
+    ],
+    "classified": true
+  },
+  {
+    "id": "ea3e9b566b798a0695e7e1183987d5c1ea0f9ca5",
+    "title": "AI社員に共通オフィスを作ったら、社長のコピペが増えました（笑）",
+    "url": "https://note.com/liaison_3588/n/na18651953571",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-05T11:17:24+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344960132/rectangle_large_type_2_006df97280c50d72565223ae94609f39.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AI社員に共通オフィスを作ったら、社長のコピペが増えました（笑）",
+    "hashtags": [
+      "AI",
+      "エッセイ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "3cfc54af1e4a53525c383c85f85af048af5166b8",
+    "title": "AIでも解決できない！ ─ 最後に頼りになったのは人間だった",
+    "url": "https://note.com/hamamotokeiei/n/n3661a74594c3",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-05T11:01:10+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344862195/rectangle_large_type_2_418ebcb29e8b71303cceeae4234017f8.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AIでも解決できない！ ─ 最後に頼りになったのは人間だった",
+    "hashtags": [
+      "AI",
+      "コラム"
+    ],
+    "classified": true
+  },
+  {
+    "id": "7a0d0ee8759526b9a4752850322cfbf4789e075f",
+    "title": "むしろ歓喜。ログインしないとCopilotの履歴が消えるらしい",
+    "url": "https://note.com/maegou55/n/n9b6b0ee06ac2",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-05T10:54:12+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/333844773/rectangle_large_type_2_fb7c48f9ff3c1037afb7293347743cd4.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "news",
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "むしろ歓喜。ログインしないとCopilotの履歴が消えるらしい",
+    "hashtags": [
+      "Copilot",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "a9abdbdd4efe1c8a6c93055a9c910595209559c9",
+    "title": "大勘違い。学校の整備を偉そうに批判したCopilot",
+    "url": "https://note.com/maegou55/n/na3c8fcd2a2c7",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-05T10:53:19+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/333818452/rectangle_large_type_2_2ab4e70fd77b65d3429049b510960611.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "大勘違い。学校の整備を偉そうに批判したCopilot",
+    "hashtags": [
+      "Copilot",
+      "エッセイ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "5d3b8c38bb57931ee1b6627554caf258bdb7bd78",
+    "title": "AI活用時代のコミュニケーション。人間だけでなく、AIにも伝える",
+    "url": "https://note.com/redesign_mylife/n/n9e0ff3a13846",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-05T10:44:49+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/342502589/rectangle_large_type_2_5f4fbbf1b27c81ba39c1b4a65060021a.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "AI活用時代のコミュニケーション。人間だけでなく、AIにも伝える",
+    "hashtags": [
+      "AI活用",
+      "コミュニケーション"
+    ],
+    "classified": true
+  },
+  {
+    "id": "1258fc886e9607145d777cab002807bdc79944af",
+    "title": "部門に出す前に、テストとTeamsで同じ答えが返るか確かめる｜無料で読めるCopilotの頼み方 53",
+    "url": "https://note.com/aishigoto_studio/n/n9fd8604129ec",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-05T10:03:05+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344907079/rectangle_large_type_2_fdf8f9c50ee49a5cc8fedec90b4da643.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "部門に出す前に、テストとTeamsで同じ答えが返るか確かめる｜無料で読めるCopilotの頼み方 53",
+    "hashtags": [
+      "Copilot",
+      "プロンプト",
+      "Teams"
+    ],
+    "classified": true
+  },
+  {
+    "id": "a4df13db075da6dea7c186031ce5253eb79cc11b",
+    "title": "第６５回：AIは懐かしいと感じない。でも人間は懐かしさで笑顔になれる。",
+    "url": "https://note.com/igoshi_walker/n/ne1d8e14bf897",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-05T09:50:04+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344923836/rectangle_large_type_2_c98b1dce3db1813cf77a3ee406388368.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "第６５回：AIは懐かしいと感じない。でも人間は懐かしさで笑顔になれる。",
+    "hashtags": [
+      "AI",
+      "エッセイ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "bc879ecbcb4a075ed2c65b781de7371e6be27fed",
+    "title": "AIへの決まりは足す前に確かめ、長くなったら分ける｜消さずに整理してもらう、貼るだけの依頼文4つ",
+    "url": "https://note.com/ichi_auto_lab/n/nfc33b6dcb3b4",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-05T11:39:13+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344968581/rectangle_large_type_2_2a0f04088d4e2aee32a9181ad4cbd6b6.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "AIへの決まりは足す前に確かめ、長くなったら分ける｜消さずに整理してもらう、貼るだけの依頼文4つ",
+    "hashtags": [
+      "プロンプト",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "69341fe5b613f45a06fd5418499c9c8d963bd2b0",
+    "title": "「会議メモが雑でも大丈夫 — 生成AIで『使える議事録』を作る手順とプロンプト1種",
+    "url": "https://note.com/mild_pansy5608/n/ncb48b9075d45",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-05T11:38:46+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344965137/rectangle_large_type_2_0f7d2f9b0c6c2c0016e88e4dbbff62e2.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "「会議メモが雑でも大丈夫 — 生成AIで『使える議事録』を作る手順とプロンプト1種",
+    "hashtags": [
+      "生成AI",
+      "議事録",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "e436158b26a1ba9bf04b67a5f576bcb9152d5d08",
+    "title": "大人の色っぽさAI美女プロンプト12選｜コピペOK",
+    "url": "https://note.com/serene_deer2302/n/ne5182bfe50ec",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-05T11:38:16+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344966799/rectangle_large_type_2_ca8627174e1731da49c68c290bcb756e.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "大人の色っぽさAI美女プロンプト12選｜コピペOK",
+    "hashtags": [
+      "画像生成",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f846e9f52b561dfc292da015c90667ff8d4b0b56",
+    "title": "閉まるはずの扉が、勝手に開いた。27秒のエレベーターホラー制作記録",
+    "url": "https://note.com/gifted_dog2264/n/n949b3d17c6c2",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-05T11:37:23+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/341403041/rectangle_large_type_2_cc2f50fa746e2c36a63ab45ee229f210.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "閉まるはずの扉が、勝手に開いた。27秒のエレベーターホラー制作記録",
+    "hashtags": [
+      "動画制作",
+      "ホラー"
+    ],
+    "classified": true
+  },
+  {
+    "id": "a50008fb8425be359f9be722613af4d985c55c90",
+    "title": "【コピペ用プロンプトあり】AI画像差分の「リネーム地獄」をスプレッドシート×GASで脱出した話",
+    "url": "https://note.com/clear_rhino1834/n/ne8cb317bde9b",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-05T11:36:28+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344970615/rectangle_large_type_2_7bc41f428c692d995e0f0e702106f70a.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【コピペ用プロンプトあり】AI画像差分の「リネーム地獄」をスプレッドシート×GASで脱出した話",
+    "hashtags": [
+      "GAS",
+      "スプレッドシート",
+      "プログラミング"
+    ],
+    "classified": true
+  },
+  {
+    "id": "b3ea57891ad7baaa7bf08a8832062320f1f2fc2b",
+    "title": "『How to get dangerously good with AI agents』を読んだ",
+    "url": "https://note.com/sdotdevjp/n/n8611d3b026bf",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-05T11:35:37+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344796784/rectangle_large_type_2_5f1e3ff2f6832ff927f5d56f92f8c835.jpg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "『How to get dangerously good with AI agents』を読んだ",
+    "hashtags": [
+      "AIエージェント",
+      "読書メモ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "5081a9a4734ac29fbdc64d2c4077cc9cdfbf2b77",
+    "title": "「上期の評価が消えた」を防ぐために。Excelの人事評価、作り直す前に見直したいこと",
+    "url": "https://note.com/fair_pansy9175/n/ne44d58f14c6c",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-05T11:37:59+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/336018456/rectangle_large_type_2_2e8881f7909697f2a78baf2df2117692.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": false,
+    "title_ja": "「上期の評価が消えた」を防ぐために。Excelの人事評価、作り直す前に見直したいこと",
+    "hashtags": [
+      "Excel",
+      "人事評価"
+    ],
+    "classified": true
+  },
+  {
+    "id": "b6d5b1f3ae616b30983afcdfd090dcb57fe693d7",
+    "title": "入力しにくいフォーマット",
+    "url": "https://note.com/t_s247/n/n2321b976e537",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-05T11:36:03+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "入力しにくいフォーマット",
+    "hashtags": [
+      "Excel",
+      "雑感"
+    ],
+    "classified": true
+  },
+  {
+    "id": "a473b0f70b157e3746b22f6f91a3a9c2363f560c",
+    "title": "「これって経費になる？」と迷ったときに見る、3つのチェック",
+    "url": "https://note.com/hii_templates/n/n6aa15ad00e5b",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-05T11:34:28+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344966836/rectangle_large_type_2_ea8af0989e73e3f4f2fb24f60a267ed8.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「これって経費になる？」と迷ったときに見る、3つのチェック",
+    "hashtags": [
+      "経理",
+      "経費"
+    ],
+    "classified": true
+  },
+  {
+    "id": "ac31e18a099d28ce72b81cbec1a36ee4df46f630",
+    "title": "その定型作業、AIに任せられるかは3つの質問で決まる｜Excel・スプレッドシート業務10件を判定した",
+    "url": "https://note.com/gentle_impala668/n/nb4692fd5f9f3",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-05T11:22:19+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344957455/rectangle_large_type_2_28b28064c4c8f0db69a81c8e2a4816a6.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "その定型作業、AIに任せられるかは3つの質問で決まる｜Excel・スプレッドシート業務10件を判定した",
+    "hashtags": [
+      "AI活用",
+      "Excel",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "e2ecd7decba6d5747d4df2457fa56ad877f6bb81",
+    "title": "副業の売上管理を無料のエクセルで｜貼るだけで月別の表ができる（登録なし）と、無料テンプレの選び方【2026年分・2027年】",
+    "url": "https://note.com/kamendanshi/n/n9693926a867f",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-05T11:15:42+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344959409/rectangle_large_type_2_5de41750db39cca405fb0c6a9c9829fc.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "副業の売上管理を無料のエクセルで｜貼るだけで月別の表ができる（登録なし）と、無料テンプレの選び方【2026年分・2027年】",
+    "hashtags": [
+      "副業",
+      "Excel"
+    ],
+    "classified": true
+  },
+  {
+    "id": "5c88166d9f89f82f504556369fdae04ef0cb9d4b",
+    "title": "QUERY関数入門！抽出・並べ替え・集計を1つの数式で終わらせる方法",
+    "url": "https://note.com/kknc16002/n/n4ccdac940842",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-05T11:00:00+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344558208/rectangle_large_type_2_347e3d0d182aead76b78ead05fc00192.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "QUERY関数入門！抽出・並べ替え・集計を1つの数式で終わらせる方法",
+    "hashtags": [
+      "QUERY関数",
+      "スプレッドシート",
+      "Excel"
+    ],
+    "classified": true
+  },
+  {
+    "id": "d776d41b083199c63c241d1ec558179e625cdce8",
+    "title": "請求書を送るときのメール、3つの文例 — 新規・毎月・修正再送でそのまま使える",
+    "url": "https://note.com/morenashi_jimu/n/na6e7a9b0fc77",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-05T10:58:02+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "請求書を送るときのメール、3つの文例 — 新規・毎月・修正再送でそのまま使える",
+    "hashtags": [
+      "ビジネスメール",
+      "請求書"
+    ],
+    "classified": true
+  },
+  {
+    "id": "d6e3e8daba7cabc22c3104dc2496bfb798faf3aa",
+    "title": "パソコン教室5日目！CAD基礎講座終了。そして次はAI×Excelに挑戦！",
+    "url": "https://note.com/nemunemu_1155/n/n67c346aee0ca",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-05T10:51:59+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344948722/rectangle_large_type_2_ed1e539da0836e55c8c4df1f94a797ad.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "パソコン教室5日目！CAD基礎講座終了。そして次はAI×Excelに挑戦！",
+    "hashtags": [
+      "日記",
+      "パソコン教室"
+    ],
+    "classified": true
+  },
+  {
+    "id": "3d765c69c2ea357ea59084da9d8f4caed13d5d5d",
+    "title": "ローソン「鍋さばきロボ」が調理したラーメン発売　スマホで注文、店内調理　3店舗限定",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-05T08:00:00+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "ローソン「鍋さばきロボ」が調理したラーメン発売　スマホで注文、店内調理　3店舗限定",
+    "hashtags": [
+      "ロボット",
+      "ローソン"
+    ],
+    "classified": true
+  },
+  {
+    "id": "0c7729417815d1de3856e0f31edd29280d27c159",
+    "title": "ClaudeがApple Watchでの音声対話に対応　全プランで利用可",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-05T07:00:00+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news",
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "ClaudeがApple Watchでの音声対話に対応　全プランで利用可",
+    "hashtags": [
+      "Claude",
+      "AppleWatch",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "7aaac881fcd1dc3d0f648ac6585b5bb2938a7ad6",
+    "title": "【今月の自作PCレシピ】約31万円でここまでできる！ 総メモリー80GBのローカルLLM自作レシピ",
+    "url": "https://ascii.jp/elem/000/004/457/4457026/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-05T10:00:00+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": "https://ascii.jp/img/2026/12/02/4559725/s/c70a6f13ec8f3587.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【今月の自作PCレシピ】約31万円でここまでできる！ 総メモリー80GBのローカルLLM自作レシピ",
+    "hashtags": [
+      "自作PC",
+      "ローカルLLM"
+    ],
+    "classified": true
+  },
+  {
+    "id": "fb2537153756882b2ce4c4d8eee9c2eb139e3a27",
+    "title": "Officeまでサブスクにしなくていい。買い切り版「Office Home & Business 2024」がブラックフライデーで3万5623円",
+    "url": "https://ascii.jp/elem/000/004/457/4457395/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-04T20:50:00+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": "https://ascii.jp/img/2026/12/02/4560113/s/36f72df5f95a1063.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Officeまでサブスクにしなくていい。買い切り版「Office Home & Business 2024」がブラックフライデーで3万5623円",
+    "hashtags": [
+      "Office",
+      "セール"
+    ],
+    "classified": true
+  },
+  {
+    "id": "89edfbfc2118746e3e3fde0c713d2d3edab2fc27",
+    "title": "馬喰町の事件でなんとなく佐川くん思い出した件",
+    "url": "https://anond.hatelabo.jp/20261204223732",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-04T22:48:46+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "馬喰町の事件でなんとなく佐川くん思い出した件",
+    "hashtags": [
+      "雑談",
+      "ニュース"
+    ],
+    "classified": true
+  },
+  {
+    "id": "a44573cc612cdbe1d5ac7f1d1925e2f40be7ea10",
+    "title": "数学専攻の大学院生ら「進路変更を検討」8割、AI発展で　 MIT調べ - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOSG034ZR0T01C26A2000000/",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-05T08:26:59+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "数学専攻の大学院生ら「進路変更を検討」8割、AI発展で　 MIT調べ - 日本経済新聞",
+    "hashtags": [
+      "AI",
+      "ニュース",
+      "教育"
+    ],
+    "classified": true
+  },
+  {
+    "id": "9ca163bb684c1ab14f5fcae27fcfe57482873b27",
+    "title": "macOS標準のsshで耐量子暗号が優先されていない件 - hnwの日記",
+    "url": "https://hnw.hatenablog.com/entry/2026/12/04/214758",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-04T23:22:56+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "macOS標準のsshで耐量子暗号が優先されていない件 - hnwの日記",
+    "hashtags": [
+      "macOS",
+      "セキュリティ",
+      "SSH"
+    ],
+    "classified": true
+  },
+  {
+    "id": "3f6860bbf2e0de355a188d94fab3576a73955c4b",
+    "title": "Pullfrog",
+    "url": "https://pullfrog.com/",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2025-12-11T09:21:36+09:00",
+    "published_display": "2025/12/11 Thu",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Pullfrog",
+    "hashtags": [
+      "開発ツール",
+      "エンジニア"
+    ],
+    "classified": true
+  },
+  {
+    "id": "bc1c580ab61da9e9ddc3d2db0f55e07238be6a58",
+    "title": "月刊住職、今月号も煩悩まみれで良い「寺への相談が減ったのはAIのせい」「法事はスライドショーで大成功！」面白すぎる見出しが話題に…「本当の仏教」もいい味出している",
+    "url": "https://togetter.com/li/2778527",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-04T17:05:21+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "月刊住職、今月号も煩悩まみれで良い「寺への相談が減ったのはAIのせい」「法事はスライドショーで大成功！」面白すぎる見出しが話題に…「本当の仏教」もいい味出している",
+    "hashtags": [
+      "エンタメ",
+      "雑談"
+    ],
+    "classified": true
+  }
+]
