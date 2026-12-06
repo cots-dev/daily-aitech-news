@@ -1,0 +1,755 @@
+[
+  {
+    "id": "8b724a48088198dac5f7199da8be3a25e6441ad1",
+    "title": "Amazonがオープンウェイトモデル「Ergo」を公開／Googleが「Gemini 4 Live」と「Gemini 4 Live Translate」を発表",
+    "url": "https://www.itmedia.co.jp/pcuser/articles/2612/06/news003.html",
+    "source": "ITmedia PC USER",
+    "published": "2026-12-06T06:00:00+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "Amazonがオープンウェイトモデル「Ergo」を公開／Googleが「Gemini 4 Live」と「Gemini 4 Live Translate」を発表",
+    "hashtags": [
+      "Amazon",
+      "Gemini",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "12de5e45e91414601db43bc2a9dff3ed8ab4bc34",
+    "title": "AI時代のマウスは「機械式時計」に近づく？　創業45年のロジクールが見据える5年後の仕事風景と製品作りを事業統括者に聞く",
+    "url": "https://www.itmedia.co.jp/pcuser/articles/2612/05/news002.html",
+    "source": "ITmedia PC USER",
+    "published": "2026-12-05T12:00:00+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AI時代のマウスは「機械式時計」に近づく？　創業45年のロジクールが見据える5年後の仕事風景と製品作りを事業統括者に聞く",
+    "hashtags": [
+      "ロジクール",
+      "マウス"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f08a331d73cbbe36ecce9bcf4f761ddc1c68dfbe",
+    "title": "Pandas×SQLiteで二重取り込みを物理的に防ぐ：複数Excel取り込みの冪等化",
+    "url": "https://qiita.com/takumi_engineer/items/5af11cd8195866ccf027",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-06T09:00:12+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Pandas×SQLiteで二重取り込みを物理的に防ぐ：複数Excel取り込みの冪等化",
+    "hashtags": [
+      "Pandas",
+      "SQLite",
+      "Excel"
+    ],
+    "classified": true
+  },
+  {
+    "id": "3586763bfb460114384dafa2fe8c225c258a20c5",
+    "title": "ExcelをAIで安全に自動編集する：openpyxlをやめてOOXML直接編集にしたら、1時間の作業が10分になった",
+    "url": "https://qiita.com/masa-yo-shi/items/5487d8d0544f37324db8",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-05T22:58:26+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "ExcelをAIで安全に自動編集する：openpyxlをやめてOOXML直接編集にしたら、1時間の作業が10分になった",
+    "hashtags": [
+      "Excel",
+      "Python",
+      "OOXML"
+    ],
+    "classified": true
+  },
+  {
+    "id": "418d1361ca846b5d9b157916e3fadef03b806047",
+    "title": "SharePointというバカみたいな史上最低のゴミシステムを導入された時の検索方法",
+    "url": "https://qiita.com/Q11Q/items/91a6a0156dd23f8d6f9a",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-05T19:35:16+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "SharePointというバカみたいな史上最低のゴミシステムを導入された時の検索方法",
+    "hashtags": [
+      "SharePoint",
+      "検索"
+    ],
+    "classified": true
+  },
+  {
+    "id": "71c63010122ca62962d18ed930c50a15b9a26898",
+    "title": "Excel VBAでPDFの文字・表を取得するライブラリを作った（PDF.js・BAS1本）",
+    "url": "https://qiita.com/xxxxShinxxxx/items/7629cf13a4c19d0341e6",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-05T17:44:01+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Excel VBAでPDFの文字・表を取得するライブラリを作った（PDF.js・BAS1本）",
+    "hashtags": [
+      "ExcelVBA",
+      "PDF"
+    ],
+    "classified": true
+  },
+  {
+    "id": "b9d7b6df47d4a61dd4bad06dfd3b3df650ed2fee",
+    "title": "Power Automate（クラウドフロー）で、SharePoint リストの画像列をメールの添付ファイルとして送信したい",
+    "url": "https://qiita.com/eigogakuto/items/37484ea4770f45ce335b",
+    "source": "Qiita（タグ: powerautomate）",
+    "published": "2026-12-06T07:08:44+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Power Automate（クラウドフロー）で、SharePoint リストの画像列をメールの添付ファイルとして送信したい",
+    "hashtags": [
+      "PowerAutomate",
+      "SharePoint"
+    ],
+    "classified": true
+  },
+  {
+    "id": "d4fe11468db235623035e4161913f18643522e51",
+    "title": "【PL-900】Microsoft Power Platformとは？Power Apps・Power Automateの基本を整理する",
+    "url": "https://qiita.com/chihineko/items/37c8a6af224fe4f9c1b2",
+    "source": "Qiita（タグ: powerautomate）",
+    "published": "2026-12-05T16:31:47+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": false,
+    "title_ja": "【PL-900】Microsoft Power Platformとは？Power Apps・Power Automateの基本を整理する",
+    "hashtags": [
+      "PowerPlatform",
+      "PowerAutomate",
+      "PowerApps"
+    ],
+    "classified": true
+  },
+  {
+    "id": "2e15189da437aa7c0ffa15de9480b0405c042121",
+    "title": "週まとめ：影を売って、雪女に会った週",
+    "url": "https://note.com/ai_kedama/n/nb898c6765ee0",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-06T10:46:16+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345434968/rectangle_large_type_2_07b9100b36eac5998a6efee87477b72a.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "週まとめ：影を売って、雪女に会った週",
+    "hashtags": [
+      "日記"
+    ],
+    "classified": true
+  },
+  {
+    "id": "647f1682914c9afb5a7f966fc00cfd0713ed49f4",
+    "title": "AI六人衆 ――続き",
+    "url": "https://note.com/poc3380/n/n6180d529b5d5",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-06T10:43:49+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345434867/rectangle_large_type_2_ba9ba02a080f2b35c34478f46fa1369a.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AI六人衆 ――続き",
+    "hashtags": [
+      "AI",
+      "エッセイ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "b300f99596a42df1d66a83dbc743381b982f8751",
+    "title": "同じAIに設定を渡す・渡さないで文化祭会議を2回やった",
+    "url": "https://note.com/ai_kedama/n/nc27187f5d4f9",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-06T10:42:14+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345424124/rectangle_large_type_2_8dc2f3498ed5914d724e4a4ba8e25a90.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "同じAIに設定を渡す・渡さないで文化祭会議を2回やった",
+    "hashtags": [
+      "AI",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "2a6a29a6fcfb3dcb38df32a6cbbf231a2b7bf48a",
+    "title": "これ1本でCopilotのすべてがわかる！最新版Copilot超大全",
+    "url": "https://note.com/hoshino0614/n/n5cb666f5b8fb",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-06T10:28:46+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345312164/rectangle_large_type_2_bc0014be0e95622169b4faa77a434573.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "これ1本でCopilotのすべてがわかる！最新版Copilot超大全",
+    "hashtags": [
+      "Copilot",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "8fa4e5af56ae24302829d16f9f0dd44b7136e8ba",
+    "title": "PowerPoint×Copilot「9つの鉄則」。手作りより早くなるまでの全記録",
+    "url": "https://note.com/taku_ai_case/n/n9d2674e41e47",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-06T10:27:52+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345310467/rectangle_large_type_2_b9afa1bc39a40b7a38a74f3cdf6b80a7.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "PowerPoint×Copilot「9つの鉄則」。手作りより早くなるまでの全記録",
+    "hashtags": [
+      "PowerPoint",
+      "Copilot",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "b190ac383df63dda5850de90c6d3666c10f3b047",
+    "title": "最新！AIエージェント情報　2026年12月6日号｜Plannerにエージェントのチャット、Copilotが他サービスを書き換え、ChatGPTの次の一言の予測、Meetの記録中の印が1つに、ChatGPTのプラグインを直接編集",
+    "url": "https://note.com/vivid_quince2775/n/n2d86d24185a0",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-06T10:11:13+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345420182/rectangle_large_type_2_e9fc76ad5a32e36b46eee1051006b5e1.png?width=800",
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "最新！AIエージェント情報　2026年12月6日号｜Plannerにエージェントのチャット、Copilotが他サービスを書き換え、ChatGPTの次の一言の予測、Meetの記録中の印が1つに、ChatGPTのプラグインを直接編集",
+    "hashtags": [
+      "AI",
+      "Copilot",
+      "ChatGPT"
+    ],
+    "classified": true
+  },
+  {
+    "id": "53ffc3db40d2fa1c9aa4141af007235c146412ff",
+    "title": "AI 六人衆",
+    "url": "https://note.com/poc3380/n/n3110e2daaa4d",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-06T10:08:24+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345418868/rectangle_large_type_2_085c21dbb111c88a8dbba1aebbb4e784.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AI 六人衆",
+    "hashtags": [
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "c468c92600cce6bac95c4817473990a7adbff6e8",
+    "title": "🔐 OpenAI・Anthropic｜未公開モデルが暗号の弱点を発見、移行を2027年前半へ前倒し ほか",
+    "url": "https://note.com/no_ai_no_life/n/nada40d248c75",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-06T10:07:30+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345418684/rectangle_large_type_2_6f6aea1b374ffac5f524752b2b8d2231.png?width=800",
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "🔐 OpenAI・Anthropic｜未公開モデルが暗号の弱点を発見、移行を2027年前半へ前倒し ほか",
+    "hashtags": [
+      "OpenAI",
+      "Anthropic",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "756032c50d33a7c9823a516c7d27a81a455a06e0",
+    "title": "【PromptBaseとSubstackの提案が社長承認された日】「おすすめ通り進める」の判断だった",
+    "url": "https://note.com/kaishain_ainote/n/na96f64478848",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-06T11:02:51+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345441630/rectangle_large_type_2_66dbadbbba26134f7f934deb506ac96c.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【PromptBaseとSubstackの提案が社長承認された日】「おすすめ通り進める」の判断だった",
+    "hashtags": [
+      "エッセイ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "09a589432499c98c2d533fd1ace4b26927aab796",
+    "title": "仕事が速くなるプロンプトの「型」入門",
+    "url": "https://note.com/right_fennel1479/n/nc09e05bc8c3e",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-06T10:58:13+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345434444/rectangle_large_type_2_6b493e92790fabad936f2928a5625098.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "仕事が速くなるプロンプトの「型」入門",
+    "hashtags": [
+      "プロンプト",
+      "AI",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "2ba81dd119be8f80b2ac1b7a58e02187a47c1c5c",
+    "title": "AI時代に「勉強するだけの人」から抜け出す方法",
+    "url": "https://note.com/glad_dill5081/n/n6046a7fbf625",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-06T10:55:58+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345433177/rectangle_large_type_2_33cb5b1b6e253929b314722bb91afe55.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AI時代に「勉強するだけの人」から抜け出す方法",
+    "hashtags": [
+      "AI",
+      "キャリア"
+    ],
+    "classified": true
+  },
+  {
+    "id": "8b902b2f542bcd26400a80beaac8ae66e4bb1b97",
+    "title": "#93 『AI英語学習法』を読んで　読書記録＃21",
+    "url": "https://note.com/borderless_coach/n/n12e2640269f7",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-06T10:55:14+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345437263/rectangle_large_type_2_e062aace1b892a9c186c35d05f3b1318.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "#93 『AI英語学習法』を読んで　読書記録＃21",
+    "hashtags": [
+      "読書記録",
+      "AI",
+      "英語学習"
+    ],
+    "classified": true
+  },
+  {
+    "id": "bd48eafb88eb544677fe4f5d5dac25318d9b2744",
+    "title": "808生成AIが描く学芸会の背景画に、時代考証はどこまで必要か？",
+    "url": "https://note.com/schoolphoto_1/n/nc8fd764c3671",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-06T10:50:43+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345435925/rectangle_large_type_2_3da334f65fc433c18f9eb621fbd7f155.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "808生成AIが描く学芸会の背景画に、時代考証はどこまで必要か？",
+    "hashtags": [
+      "生成AI",
+      "イラスト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "5d66e25df45db47281190c062db30095e3cb9b82",
+    "title": "【Dr.アビスの実験計画】つなぎ目で画面の大きさが跳ぶのを防げるか実験",
+    "url": "https://note.com/manabi_ai_note/n/n261cb8d8cbca",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-06T10:50:21+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345338318/rectangle_large_type_2_2bb306ff37887f1a9d4e1afcf687a728.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【Dr.アビスの実験計画】つなぎ目で画面の大きさが跳ぶのを防げるか実験",
+    "hashtags": [
+      "実験"
+    ],
+    "classified": true
+  },
+  {
+    "id": "9d4e607048cc1c731e2be1e69f271466b058fe65",
+    "title": "AIとの深い対話を途切れさせない。手動コピペを卒業して「ワンクリック」で引き継ぐ方法",
+    "url": "https://note.com/cyber_note_101/n/n632b35688441",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-06T10:49:27+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345407629/rectangle_large_type_2_0b2388dd263f9b34d7844368f8963b88.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "AIとの深い対話を途切れさせない。手動コピペを卒業して「ワンクリック」で引き継ぐ方法",
+    "hashtags": [
+      "AI",
+      "プロンプト",
+      "時短"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f647411d853a2357f567d0df733b19afbf5d0f67",
+    "title": "338.【顔写真1枚で10本のメガネを試着】AIが教えてくれた意外な自分！",
+    "url": "https://note.com/tender_takanami7/n/nc8fb61ae0c96",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-06T10:48:57+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/338326879/rectangle_large_type_2_94218492013884696ece19ad4f6ee658.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "338.【顔写真1枚で10本のメガネを試着】AIが教えてくれた意外な自分！",
+    "hashtags": [
+      "AI",
+      "画像生成"
+    ],
+    "classified": true
+  },
+  {
+    "id": "5e097d270faed0f05fb48e0e96255b217e0303d8",
+    "title": "Googleフォームの回答を自動集計！スプレッドシート連携でグラフまで一気に作る方法",
+    "url": "https://note.com/kknc16002/n/naf4e7551f551",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-06T10:57:32+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344561026/rectangle_large_type_2_4165f7e3976350121a83d732e3bace09.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Googleフォームの回答を自動集計！スプレッドシート連携でグラフまで一気に作る方法",
+    "hashtags": [
+      "Googleスプレッドシート",
+      "Googleフォーム",
+      "集計"
+    ],
+    "classified": true
+  },
+  {
+    "id": "88a3f03c1116721a0f07d57bf502664736bb30c7",
+    "title": "ExcelでAIを使う方法｜売上集計・関数づくりの時短手順と注意点",
+    "url": "https://note.com/imaichi1997/n/n6d6203a83de5",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-06T10:57:08+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345438782/rectangle_large_type_2_b80e3703a01bed52a51ca8e55fac04e5.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "ExcelでAIを使う方法｜売上集計・関数づくりの時短手順と注意点",
+    "hashtags": [
+      "Excel",
+      "AI",
+      "関数"
+    ],
+    "classified": true
+  },
+  {
+    "id": "e71665e59b3af594fc9b00aa94f15fcb2574ccaf",
+    "title": "VBAエキスパートとは？受けるべきかを試験の仕組みと勉強法から判断する",
+    "url": "https://note.com/ripe_zephyr3978/n/ne7b183eef861",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-06T10:55:12+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345435792/rectangle_large_type_2_fda699affae0bd7dbaa35b2ac40ac78e.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": false,
+    "title_ja": "VBAエキスパートとは？受けるべきかを試験の仕組みと勉強法から判断する",
+    "hashtags": [
+      "Excel",
+      "VBA",
+      "資格"
+    ],
+    "classified": true
+  },
+  {
+    "id": "04ba40d06784e03a3d49821a397114100842f681",
+    "title": "TEXTJOINとSUMIFSで買い物リストを自動作成する方法｜1週間の献立から材料を集計する",
+    "url": "https://note.com/jimuraku_works/n/n879b83b1f2a8",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-06T10:51:20+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345424937/rectangle_large_type_2_5bb59d616bdb5665e58ed25c01f64a59.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "TEXTJOINとSUMIFSで買い物リストを自動作成する方法｜1週間の献立から材料を集計する",
+    "hashtags": [
+      "Excel",
+      "関数",
+      "SUMIFS"
+    ],
+    "classified": true
+  },
+  {
+    "id": "0020a63fffefa0db84ef9d61fc90f4b4cb9c450a",
+    "title": "見積書を送る前に確認する7つのこと — 金額ミスと条件漏れを防ぐチェックリスト",
+    "url": "https://note.com/morenashi_jimu/n/n142185341d01",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-06T10:45:27+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "見積書を送る前に確認する7つのこと — 金額ミスと条件漏れを防ぐチェックリスト",
+    "hashtags": [
+      "見積書",
+      "マナー"
+    ],
+    "classified": true
+  },
+  {
+    "id": "369ecfb09010498c1756442adf6db90dd4b5be55",
+    "title": "Excelの集計や報告書作成に毎週追われている人向け｜Amazonの新AIに学ぶ「資料を作る仕事」から「AIに更新させる仕事」への変え方",
+    "url": "https://note.com/intern_invest/n/nc984c1e9bce9",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-06T10:40:38+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345433572/rectangle_large_type_2_df67eb789d864925cbb9e7540c5789eb.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": false,
+    "title_ja": "Excelの集計や報告書作成に毎週追われている人向け｜Amazonの新AIに学ぶ「資料を作る仕事」から「AIに更新させる仕事」への変え方",
+    "hashtags": [
+      "Excel",
+      "AI",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f17f296687519c83bf7f73b16dcd46c7742a4341",
+    "title": "【連載】最新AIで、昭和を延命する。〜第2回「AIすごい！」〜",
+    "url": "https://note.com/youarebeautiful/n/n60e11c0993e1",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-06T10:37:32+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345432059/rectangle_large_type_2_76f37d4bb1719ff88f9c8e26b5432b3b.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【連載】最新AIで、昭和を延命する。〜第2回「AIすごい！」〜",
+    "hashtags": [
+      "AI",
+      "コラム"
+    ],
+    "classified": true
+  },
+  {
+    "id": "0b800dbb4f1f1396d9ab4e935253963c2e2172d9",
+    "title": "ターナーと私",
+    "url": "https://note.com/natujikan/n/n388400ed2e05",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-06T10:35:40+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345430439/rectangle_large_type_2_ed78c04e902d924796c34180775b479e.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "ターナーと私",
+    "hashtags": [
+      "日記"
+    ],
+    "classified": true
+  },
+  {
+    "id": "1f9356da94f07deb5db75fb1f0903591f2cc9b8a",
+    "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+    "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-06T07:42:25+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+    "hashtags": [
+      "OpenAI",
+      "Anthropic",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "98d455c4c50361c2ff6ca68666af8c4011c9dbee",
+    "title": "駄作とわかっていて観た映画に想像以上にキレて悲しくなってしまった話｜桐山",
+    "url": "https://note.com/kiriyama_lion/n/na358a6ca6c9e",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-06T00:22:07+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "駄作とわかっていて観た映画に想像以上にキレて悲しくなってしまった話｜桐山",
+    "hashtags": [
+      "映画",
+      "感想"
+    ],
+    "classified": true
+  },
+  {
+    "id": "899db74e3cdeaf86e9793dfc2d968d8def8fa66d",
+    "title": "【速報】ユーチューブ、AI生成楽曲を収益対象外に",
+    "url": "https://www.47news.jp/15335759.html",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-06T00:04:19+09:00",
+    "published_display": "2026/12/6 Sun",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "【速報】ユーチューブ、AI生成楽曲を収益対象外に",
+    "hashtags": [
+      "YouTube",
+      "AI",
+      "ニュース"
+    ],
+    "classified": true
+  },
+  {
+    "id": "ea85ecf170a094cefb7a3172d196c750f951c9c3",
+    "title": "AIが進化する速さで、顧客の仕事を変えられるエンジニアになる - 株式会社ヘンリー エンジニアブログ",
+    "url": "https://dev.henry.jp/entry/2026/12/04/232918",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-04T23:40:31+09:00",
+    "published_display": "2026/12/4 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AIが進化する速さで、顧客の仕事を変えられるエンジニアになる - 株式会社ヘンリー エンジニアブログ",
+    "hashtags": [
+      "エンジニア",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "55ebfcda10f1f0d171f815e1e97795646dba5eff",
+    "title": "脆弱性判断AI Agentのおかげで安眠できる",
+    "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-05T05:34:23+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "脆弱性判断AI Agentのおかげで安眠できる",
+    "hashtags": [
+      "AI",
+      "セキュリティ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "75a0b1d82c17c409e13f5d3f8057e2af212e07c3",
+    "title": "AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法",
+    "url": "https://zenn.dev/gamella/articles/4b5cdb7db100fc",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-05T22:14:41+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法",
+    "hashtags": [
+      "DuckDB",
+      "S3",
+      "データ分析"
+    ],
+    "classified": true
+  },
+  {
+    "id": "faf6bff7f611f832b92983ff5252632b081ca1e5",
+    "title": "AIで失敗しがちなHTMLコーディング",
+    "url": "https://speakerdeck.com/clockmaker/261205-ai-slop",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-05T22:17:34+09:00",
+    "published_display": "2026/12/5 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AIで失敗しがちなHTMLコーディング",
+    "hashtags": [
+      "HTML",
+      "AI",
+      "コーディング"
+    ],
+    "classified": true
+  }
+]
