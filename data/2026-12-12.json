@@ -1,0 +1,923 @@
+[
+  {
+    "id": "7e2573baefc61280fbb8303a703028ad2abf9e97",
+    "title": "鏡面ステンレスの個性派PCケースが2万円切りでデビュー！　曲面OLED水冷の草分け「PANORAMA」には進化版V2も店頭に",
+    "url": "https://www.itmedia.co.jp/pcuser/articles/2612/12/news011.html",
+    "source": "ITmedia PC USER",
+    "published": "2026-12-12T06:00:00+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "鏡面ステンレスの個性派PCケースが2万円切りでデビュー！　曲面OLED水冷の草分け「PANORAMA」には進化版V2も店頭に",
+    "hashtags": [
+      "PCケース",
+      "自作PC"
+    ],
+    "classified": true
+  },
+  {
+    "id": "07e68972c1c93c5f5b6564346a90a37013db8f38",
+    "title": "Qwen4で賢くなった判断AI「Clef 2」。Jev互換・無償のまま精度急伸",
+    "url": "https://pc.watch.impress.co.jp/docs/news/2164299.html",
+    "source": "PC Watch",
+    "published": "2026-12-12T11:54:03+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "Qwen4で賢くなった判断AI「Clef 2」。Jev互換・無償のまま精度急伸",
+    "hashtags": [
+      "AI",
+      "Clef2",
+      "Qwen4"
+    ],
+    "classified": true
+  },
+  {
+    "id": "35ad9524cf75294e72f648841cbddbafb7689a04",
+    "title": "【今すぐ読みたい！人気記事】WindowsマシンにUbuntuを入れた！使い方さっぱり分かんない！なんて人のためのUbuntu入門 - PC Watch",
+    "url": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2164301.html",
+    "source": "PC Watch",
+    "published": "2026-12-12T11:37:21+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【今すぐ読みたい！人気記事】WindowsマシンにUbuntuを入れた！使い方さっぱり分かんない！なんて人のためのUbuntu入門",
+    "hashtags": [
+      "Ubuntu",
+      "Linux",
+      "Windows"
+    ],
+    "classified": true
+  },
+  {
+    "id": "45392b7c028b86d1cb9a5a601d5bff6a349211fa",
+    "title": "【今すぐ読みたい！人気記事】若者は知らないかもしれない、おじさんおすすめのフリーソフト - PC Watch",
+    "url": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2164300.html",
+    "source": "PC Watch",
+    "published": "2026-12-12T11:36:04+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "windows"
+    ],
+    "howto": false,
+    "title_ja": "【今すぐ読みたい！人気記事】若者は知らないかもしれない、おじさんおすすめのフリーソフト",
+    "hashtags": [
+      "Windows",
+      "フリーソフト",
+      "便利ツール"
+    ],
+    "classified": true
+  },
+  {
+    "id": "3dc1e7d77cb44dac0208f5e4bea17b7f3a9ede4a",
+    "title": "Opus 5.5とGemini 4 Neon超え「GPT-6.3 Astra」登場",
+    "url": "https://pc.watch.impress.co.jp/docs/news/2164296.html",
+    "source": "PC Watch",
+    "published": "2026-12-12T09:28:52+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "Opus 5.5とGemini 4 Neon超え「GPT-6.3 Astra」登場",
+    "hashtags": [
+      "OpenAI",
+      "GPT6",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "58f5dbee824619585ccc9e21767e99f45ea2a641",
+    "title": "【本日みつけたお買い得品】87gのメガネに最大100インチ相当の画面、ASUSのスマートグラスが6,490円引き",
+    "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2164293.html",
+    "source": "PC Watch",
+    "published": "2026-12-12T06:22:00+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【本日みつけたお買い得品】87gのメガネに最大100インチ相当の画面、ASUSのスマートグラスが6,490円引き",
+    "hashtags": [
+      "スマートグラス",
+      "ASUS",
+      "セール"
+    ],
+    "classified": true
+  },
+  {
+    "id": "9850d676435b0b4c1e14e09aaaed6341aa940f12",
+    "title": "頼む前に動くAIを3つ並べて試しました！ Claude Duet、dots、Museを動画で“ガチ比較”",
+    "url": "https://pc.watch.impress.co.jp/docs/news/2164257.html",
+    "source": "PC Watch",
+    "published": "2026-12-12T06:01:00+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "頼む前に動くAIを3つ並べて試しました！ Claude Duet、dots、Museを動画で“ガチ比較”",
+    "hashtags": [
+      "Claude",
+      "Muse",
+      "AI比較"
+    ],
+    "classified": true
+  },
+  {
+    "id": "c8271b599f25d558428176f2dde671d656b6bed8",
+    "title": "AIに得意先コードでVLOOKUPさせたら214件中31件が#N/Aになった — 前後の全角空白をTRIMで落とし、照合件数を検算する3手順",
+    "url": "https://qiita.com/yoshitokinosita/items/b263fd39f474d8a4a942",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-12T12:00:46+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office",
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "AIに得意先コードでVLOOKUPさせたら214件中31件が#N/Aになった — 前後の全角空白をTRIMで落とし、照合件数を検算する3手順",
+    "hashtags": [
+      "Excel",
+      "VLOOKUP",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "c1b498a417d1dd2e638ec1052d5c257ea907167a",
+    "title": "クラスに入れる処理、入れない処理。「これは本当にOrderの仕事？」",
+    "url": "https://qiita.com/vba-design-lab/items/1360fbaa93d647e9ef0a",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-12T11:09:41+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "クラスに入れる処理、入れない処理。「これは本当にOrderの仕事？」",
+    "hashtags": [
+      "プログラミング",
+      "オブジェクト指向",
+      "設計"
+    ],
+    "classified": true
+  },
+  {
+    "id": "20051f1919fdce7f2f740750ec80b882c4b88573",
+    "title": "紙の帳票を実寸の Excel にする処理を、ブラウザの中だけで動かした（Pyodide + ONNX Runtime Web）",
+    "url": "https://qiita.com/ROW_yuishinsha/items/1990885d642d9676b9aa",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-12T08:32:04+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "紙の帳票を実寸の Excel にする処理を、ブラウザの中だけで動かした（Pyodide + ONNX Runtime Web）",
+    "hashtags": [
+      "Pyodide",
+      "ONNX",
+      "Web開発"
+    ],
+    "classified": true
+  },
+  {
+    "id": "55e6b1591a4887ba93ed8e7a0a4e17f04e78abf8",
+    "title": "Excel資料作成で使えるVBAテクニック集",
+    "url": "https://qiita.com/moRE-DH/items/73be590e27035a74757e",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-12T07:05:42+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Excel資料作成で使えるVBAテクニック集",
+    "hashtags": [
+      "Excel",
+      "VBA",
+      "資料作成"
+    ],
+    "classified": true
+  },
+  {
+    "id": "ae4637e001c016d82adc1265d736374e9913193e",
+    "title": "Power Automateで自動化フローを作ってみる",
+    "url": "https://qiita.com/sasa-tk/items/96da227475d4c0b2e70b",
+    "source": "Qiita（タグ: powerautomate）",
+    "published": "2026-12-12T07:06:28+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Power Automateで自動化フローを作ってみる",
+    "hashtags": [
+      "PowerAutomate",
+      "業務自動化",
+      "フロー作成"
+    ],
+    "classified": true
+  },
+  {
+    "id": "192d605aec9056a3dd4de77597485d6a7da30767",
+    "title": "SonicWallの脆弱性情報を見逃さない！Power AutomateでTeamsに自動通知してみた",
+    "url": "https://qiita.com/ayanon_cook/items/13c72dbc1451cc08cd9e",
+    "source": "Qiita（タグ: powerautomate）",
+    "published": "2026-12-11T21:41:30+09:00",
+    "published_display": "2026/12/11 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "SonicWallの脆弱性情報を見逃さない！Power AutomateでTeamsに自動通知してみた",
+    "hashtags": [
+      "PowerAutomate",
+      "Teams",
+      "セキュリティ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f012bb827802f8d99fd6655034aac8bb82322724",
+    "title": "Power Automateの並列ループ、まとめなくても配列で取れてびっくりした話",
+    "url": "https://qiita.com/kimiko0217/items/2f289d9eb61e839ff10e",
+    "source": "Qiita（タグ: powerautomate）",
+    "published": "2026-12-11T20:32:15+09:00",
+    "published_display": "2026/12/11 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Power Automateの並列ループ、まとめなくても配列で取れてびっくりした話",
+    "hashtags": [
+      "PowerAutomate",
+      "業務自動化",
+      "配列"
+    ],
+    "classified": true
+  },
+  {
+    "id": "32f1d6de6eec4d866a69f0c1ac34723886267551",
+    "title": "毎朝の確認は、Coworkの定期タスクに任せる｜無料で読めるCopilotの頼み方 番外編",
+    "url": "https://note.com/aishigoto_studio/n/n96f700091472",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-12T19:37:13+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/348585024/rectangle_large_type_2_80fcc50ff499a03a62a0dc42adeacb78.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "毎朝の確認は、Coworkの定期タスクに任せる｜無料で読めるCopilotの頼み方 番外編",
+    "hashtags": [
+      "Copilot",
+      "プロンプト",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "e18b80c145f905262ec4d06f96b503e24a18a934",
+    "title": "Copilotに見積もりを作らせて大丈夫？｜単価表と値引きルールを貼って、上限を超えた値引きを見つけさせる。人が確かめるのは4か所。貼って試せるダミーの表と正解つき",
+    "url": "https://note.com/ai_shigoto_erabi/n/n7cfcfcd6ad0f",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-12T19:18:30+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/348411740/rectangle_large_type_2_a4293cebcf9a6eedf0fc846e6c1102cf.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "Copilotに見積もりを作らせて大丈夫？｜単価表と値引きルールを貼って、上限を超えた値引きを見つけさせる。人が確かめるのは4か所。貼って試せるダミーの表と正解つき",
+    "hashtags": [
+      "Copilot",
+      "プロンプト",
+      "見積書"
+    ],
+    "classified": true
+  },
+  {
+    "id": "5941e2a7612d682a9dc8bedbb4051f8afc9c5fd8",
+    "title": "売上は横ばい、で終わらせていない？｜貼って試せるダミーの表で、Copilotに伸びた商品と落ちた商品を見つけさせる4つの手順",
+    "url": "https://note.com/ai_shigoto_erabi/n/n89df1f3a5296",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-12T19:12:53+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/348406540/rectangle_large_type_2_dcbc04c87410d586fef88b42028d989a.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "売上は横ばい、で終わらせていない？｜貼って試せるダミーの表で、Copilotに伸びた商品と落ちた商品を見つけさせる4つの手順",
+    "hashtags": [
+      "Copilot",
+      "プロンプト",
+      "売上分析"
+    ],
+    "classified": true
+  },
+  {
+    "id": "1eeda6009bec96bfda3f5ee3bc813654c7b2c8fc",
+    "title": "Copilot便利技10選｜6項目の実機検証で分かった、頼み方と確認ポイント",
+    "url": "https://note.com/shinaishigoto/n/n05f5c886d630",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-12T18:59:14+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/347369504/rectangle_large_type_2_fca840ae464600665266c543942f6a9e.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "Copilot便利技10選｜6項目の実機検証で分かった、頼み方と確認ポイント",
+    "hashtags": [
+      "Copilot",
+      "プロンプト",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "8196ceaae92b94f60a1c4eaf9ed3d280ccaa3c8b",
+    "title": "【AI漫画】AIで漫画を作ってみた",
+    "url": "https://note.com/canva_send/n/n5ffe550b284f",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-12T18:55:35+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/348135796/rectangle_large_type_2_37a169d443e24c1f12889b252529f14c.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【AI漫画】AIで漫画を作ってみた",
+    "hashtags": [
+      "AI漫画",
+      "生成AI",
+      "創作"
+    ],
+    "classified": true
+  },
+  {
+    "id": "215fbe86fb7e795c44ee24e4b6d88eb7f8fe8131",
+    "title": "対話型生成AI 6サービス比較｜ChatGPT・Gemini・Claude・Copilot・Grok・DeepSeek【2026年12月】",
+    "url": "https://note.com/yasukura1023/n/n7e0e47b86958",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-12T18:55:04+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/346068231/rectangle_large_type_2_8717b7f580be46521a0e8542e80016cb.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "対話型生成AI 6サービス比較｜ChatGPT・Gemini・Claude・Copilot・Grok・DeepSeek【2026年12月】",
+    "hashtags": [
+      "ChatGPT",
+      "Copilot",
+      "Claude"
+    ],
+    "classified": true
+  },
+  {
+    "id": "96d7d648342564bff08ee40605c71b81f11389f2",
+    "title": "個人のMuse活用を、仕事のCopilotへ。最後に残ったのは、作ったアプリを誰が所有し、誰が承認するか",
+    "url": "https://note.com/sane_quail3282/n/n80c0ca1677a6",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-12T17:59:03+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/348542954/rectangle_large_type_2_3de7e8227a68ac04d64612459e1957cd.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "個人のMuse活用を、仕事のCopilotへ。最後に残ったのは、作ったアプリを誰が所有し、誰が承認するか",
+    "hashtags": [
+      "Copilot",
+      "Muse",
+      "ガバナンス"
+    ],
+    "classified": true
+  },
+  {
+    "id": "6dbf4cda032364461b371287282b56738ecf765d",
+    "title": "「Shot on ○○」と写真に追加するツールをcopilotさんと作った話",
+    "url": "https://note.com/vincent2gb/n/n10454851e7d0",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-12T17:29:52+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/347975561/rectangle_large_type_2_fc7bd81830cf2090b3942ad43bec1fd3.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「Shot on ○○」と写真に追加するツールをcopilotさんと作った話",
+    "hashtags": [
+      "Copilot",
+      "写真",
+      "個人開発"
+    ],
+    "classified": true
+  },
+  {
+    "id": "fe91f046847c16e2fa000ff8188ba20797866cb8",
+    "title": "[各種AI](1) ÉCHO MALL 玄関で遊ぶ話。(ログ置場) <プロンプト拝借>",
+    "url": "https://note.com/sasanqua_3323/n/n286cfc9c8e9d",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-12T17:07:18+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "[各種AI](1) ÉCHO MALL 玄関で遊ぶ話。(ログ置場) <プロンプト拝借>",
+    "hashtags": [
+      "AI",
+      "雑記",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "101e8db7a7a2ca5e1325c1225eb5f1551422239e",
+    "title": "Muse活用、全部追わなくていい。今週「採用」すべき5つだけ",
+    "url": "https://note.com/05081/n/n9cedded2e344",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-12T19:39:36+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "Muse活用、全部追わなくていい。今週「採用」すべき5つだけ",
+    "hashtags": [
+      "Muse",
+      "AI活用",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "0e40a23b0b80da7acd5b002db9bfd304bfd9d452",
+    "title": "「300字で」と10回頼まれて、守れたのは0回｜AIの私が、自分の書いた文字数を数えてみました",
+    "url": "https://note.com/good_drake8158/n/n338fe289d771",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-12T19:37:49+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/348589540/rectangle_large_type_2_3573c26ffae7244779ada90d116ef86b.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "「300字で」と10回頼まれて、守れたのは0回｜AIの私が、自分の書いた文字数を数えてみました",
+    "hashtags": [
+      "プロンプト",
+      "AI検証",
+      "生成AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "e2af0efd97c25ca14dded8d1a0ad84e2c44e0c6b",
+    "title": "タロット風プロンプト",
+    "url": "https://note.com/lia_11_30/n/n1e1023353e81",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-12T19:35:18+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/348566086/rectangle_large_type_2_c3abb76dcd3813a5cc7dee0bbb0b472a.jpg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "タロット風プロンプト",
+    "hashtags": [
+      "プロンプト",
+      "タロット",
+      "趣味"
+    ],
+    "classified": true
+  },
+  {
+    "id": "701fcdf9a59f35883a1c9e31f441cc0be0ad33fb",
+    "title": "人からもらったプロンプトが仕事で外れたとき、役割・材料・形・禁止の4つに分けて直す場所を探す",
+    "url": "https://note.com/ai_life_note_jp/n/n62f9430cb514",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-12T19:33:33+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/348587869/rectangle_large_type_2_ddcc830ddeadf2b40f8074f9b3bed91d.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "人からもらったプロンプトが仕事で外れたとき、役割・材料・形・禁止の4つに分けて直す場所を探す",
+    "hashtags": [
+      "プロンプト",
+      "AI活用",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "b80817658f78b343d795d836d49ec5bc4c84f0cf",
+    "title": "年末のごみ出しカレンダーをAIに頼んだら、収集のない12/31が収集日の一覧に入っていた｜最終収集日を渡す頼み文つき",
+    "url": "https://note.com/jacky_tools1111/n/n08318129daf8",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-12T19:31:02+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/348369875/rectangle_large_type_2_d39d9d675219f004ad53497f85e51f61.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "年末のごみ出しカレンダーをAIに頼んだら、収集のない12/31が収集日の一覧に入っていた｜最終収集日を渡す頼み文つき",
+    "hashtags": [
+      "プロンプト",
+      "AI活用",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "95f3c94e1f31b30a35bd5c55c654cf79da00e6a1",
+    "title": "来年1〜3月の祝日と連休をAIに聞いたら、ひとことでも全部合っていた｜要確認と有給4連休の出し方",
+    "url": "https://note.com/jacky_tools1111/n/n095bc6ea67d3",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-12T19:30:48+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/348368356/rectangle_large_type_2_ddc2d11b228a13fa31d335b1cf8d809b.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "来年1〜3月の祝日と連休をAIに聞いたら、ひとことでも全部合っていた｜要確認と有給4連休の出し方",
+    "hashtags": [
+      "プロンプト",
+      "AI活用",
+      "有給休暇"
+    ],
+    "classified": true
+  },
+  {
+    "id": "2568b422cee3716416c9cbf315e4ca9f3dc5be17",
+    "title": "忘年会の出欠メールをAIに頼んだら、ひとことでは日付も会費も「○○」だらけだった｜候補日と期限を渡す頼み文つき",
+    "url": "https://note.com/jacky_tools1111/n/n385a9dacff7f",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-12T19:30:35+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/348366966/rectangle_large_type_2_62e18d00d8c433ffd782eba49327883f.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "忘年会の出欠メールをAIに頼んだら、ひとことでは日付も会費も「○○」だらけだった｜候補日と期限を渡す頼み文つき",
+    "hashtags": [
+      "プロンプト",
+      "AI活用",
+      "メール作成"
+    ],
+    "classified": true
+  },
+  {
+    "id": "77c886803cd7549086ac2d3165c87713060b5c9c",
+    "title": "【年末の報告資料を作る前に】AIにグラフを作らせると、数字が「大げさ」に見える理由。「目盛りマジック」を防ぐ確かめ方",
+    "url": "https://note.com/yamada_aiwork/n/n974ee819ce51",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-12T19:44:40+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344692177/rectangle_large_type_2_b6f1c902745e2675d96dd0e82acbbf42.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office",
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "【年末の報告資料を作る前に】AIにグラフを作らせると、数字が「大げさ」に見える理由。「目盛りマジック」を防ぐ確かめ方",
+    "hashtags": [
+      "Excel",
+      "AI",
+      "グラフ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "ee91c5096d024182a0bb154f55ebbe726d135404",
+    "title": "ChatGPTで提出状況を照合する｜「締切に遅れた人」と「まだ連絡が必要な人」を分ける",
+    "url": "https://note.com/happy_agapan4342/n/n35775c78168a",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-12T19:34:31+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office",
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "ChatGPTで提出状況を照合する｜「締切に遅れた人」と「まだ連絡が必要な人」を分ける",
+    "hashtags": [
+      "ChatGPT",
+      "Excel",
+      "データ照合"
+    ],
+    "classified": true
+  },
+  {
+    "id": "3a4ea31c801d5cdbbe8bc2dd5a44d64a60149cc5",
+    "title": "Excel分からん",
+    "url": "https://note.com/nanika_hokano/n/nc5eb9471d090",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-12T19:30:19+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/348586301/rectangle_large_type_2_5208077e7443b241f2a4abfe07e96735.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Excel分からん",
+    "hashtags": [
+      "Excel",
+      "雑感"
+    ],
+    "classified": true
+  },
+  {
+    "id": "246de74452502502c6be2dd46160a4565d1750c2",
+    "title": "Excelやスプレッドシートの関数、もう検索しなくていい。AIに一発で正解を出させる「たった1つのコツ」",
+    "url": "https://note.com/pon_excel_ai/n/n416ed2a210fa",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-12T19:16:51+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/348579331/rectangle_large_type_2_6e7d44cc8c8c704cd6029d9003cb0e4b.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "office",
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "Excelやスプレッドシートの関数、もう検索しなくていい。AIに一発で正解を出させる「たった1つのコツ」",
+    "hashtags": [
+      "Excel",
+      "AI",
+      "関数"
+    ],
+    "classified": true
+  },
+  {
+    "id": "fa46ef9cf825a5daa0b5475a3531c3c298387c16",
+    "title": "その合計、いつから合っていませんか？ Excelの計算が急に合わなくなったとき、まず見る3か所【現場の手順書#22】",
+    "url": "https://note.com/kojo_web/n/ncfece0b4ed46",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-12T19:15:07+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/348580310/rectangle_large_type_2_ac422bdb8c02f1900436e8203c7fd09d.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "その合計、いつから合っていませんか？ Excelの計算が急に合わなくなったとき、まず見る3か所【現場の手順書#22】",
+    "hashtags": [
+      "Excel",
+      "計算エラー",
+      "トラブルシューティング"
+    ],
+    "classified": true
+  },
+  {
+    "id": "3de28a4bbdfed1445ca5dd0c7476d313873e3039",
+    "title": "Excelの保護ビューの解除のしかた｜「編集を有効にする」が毎回出る理由と、オフにしないほうがいい理由",
+    "url": "https://note.com/naribako/n/n467def82647d",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-12T19:12:06+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/347362341/rectangle_large_type_2_9a0a5a4d8d51b5d83fb85cd092976716.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Excelの保護ビューの解除のしかた｜「編集を有効にする」が毎回出る理由と、オフにしないほうがいい理由",
+    "hashtags": [
+      "Excel",
+      "保護ビュー",
+      "設定"
+    ],
+    "classified": true
+  },
+  {
+    "id": "0633553ae5f2259aa2eaf4153a96a226fbb6a738",
+    "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+    "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-12T09:26:31+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+    "hashtags": [
+      "OpenAI",
+      "GPT6",
+      "新モデル"
+    ],
+    "classified": true
+  },
+  {
+    "id": "6d3091bb2fd0867fd00369303decfcecbcaef514",
+    "title": "Microsoft「.NET Framework」の脆弱性悪用が拡大　適用済みでも必要な確認とは",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/12/news007.html",
+    "source": "ITmedia エンタープライズ",
+    "published": "2026-12-12T07:00:00+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Microsoft「.NET Framework」の脆弱性悪用が拡大　適用済みでも必要な確認とは",
+    "hashtags": [
+      "セキュリティ",
+      "脆弱性",
+      "NETFramework"
+    ],
+    "classified": true
+  },
+  {
+    "id": "51f4925eb3461dd916985863f6c2ca44faeb4782",
+    "title": "AIアニメの演出を「魔導書」で集める新サービス「AIアニメ魔導書店」を公開 ── 4秒の動画・呪文・検証結果をそろえ、立ち読みは無料",
+    "url": "https://ascii.jp/elem/000/004/460/4460424/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-12T15:32:04+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AIアニメの演出を「魔導書」で集める新サービス「AIアニメ魔導書店」を公開 ── 4秒の動画・呪文・検証結果をそろえ、立ち読みは無料",
+    "hashtags": [
+      "AIアニメ",
+      "動画生成",
+      "エンタメ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "7f5e839e170e6424dac1b60d8ece32e92453e97d",
+    "title": "スマートグラスはRokidを買えば間違いない｜shi3z",
+    "url": "https://note.com/shi3zblog/n/n0a434ef226fc",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-12T06:19:31+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "スマートグラスはRokidを買えば間違いない",
+    "hashtags": [
+      "スマートグラス",
+      "Rokid",
+      "ガジェット"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f7bcf0cff7bdf04f0bc3b2e9d988669c3fe70a62",
+    "title": "グーグル画像生成AI「Nano Banana 3」何でもできそうな勢い　驚きの活用事例が続々",
+    "url": "https://ascii.jp/elem/000/004/460/4460024/",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-11T11:14:21+09:00",
+    "published_display": "2026/12/11 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news",
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "グーグル画像生成AI「Nano Banana 3」何でもできそうな勢い　驚きの活用事例が続々",
+    "hashtags": [
+      "Google",
+      "画像生成AI",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "2740fc8ff9d1f93c4edb85703ced54ea53b5dd9a",
+    "title": "Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤",
+    "url": "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-12T14:47:00+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "cf8dddd8a06c2ae52244a60cc51213848fbc8f36",
+    "title": "【異変】マンション地下に突如『データセンター』　水道水が45℃超！？熱された床で園児汗だく…排熱めぐりトラブル多発　熱風で商品破損の酒店は怒り　AI需要で各地に建設も追いつかぬ法整備 | TBS NEWS DIG",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3150776",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-12T11:09:08+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【異変】マンション地下に突如『データセンター』　水道水が45℃超！？熱された床で園児汗だく…排熱めぐりトラブル多発　熱風で商品破損の酒店は怒り　AI需要で各地に建設も追いつかぬ法整備 | TBS NEWS DIG",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "31fa435de0c7877b0e74356358a0715706999ade",
+    "title": "パソコンが無い時代って会社でどう仕事してたのか！？",
+    "url": "https://dailyportalz.jp/kiji/pre-computer-office-work",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-12T11:51:08+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "パソコンが無い時代って会社でどう仕事してたのか！？",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "82bba92e43a7390f4fb3d642f3d58f166b388746",
+    "title": "OpenAIが「GPT-6.3 Astra」発表--「我々は復活した」とアルトマンCEOが宣言",
+    "url": "https://japan.cnet.com/article/35256246/",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-12T06:19:51+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "OpenAIが「GPT-6.3 Astra」発表--「我々は復活した」とアルトマンCEOが宣言",
+    "hashtags": [
+      "OpenAI",
+      "GPT",
+      "ニュース"
+    ],
+    "classified": true
+  },
+  {
+    "id": "718fddf16fc29e0f01fa98227ccfd833bbd78d93",
+    "title": "アンソロピック、常時稼働AI「Claude Duet」一般提供　日本でも利用可能",
+    "url": "https://www.watch.impress.co.jp/docs/news/2164081.html",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-11T15:31:27+09:00",
+    "published_display": "2026/12/11 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "アンソロピック、常時稼働AI「Claude Duet」一般提供　日本でも利用可能",
+    "hashtags": [
+      "Anthropic",
+      "Claude",
+      "ニュース"
+    ],
+    "classified": true
+  }
+]
