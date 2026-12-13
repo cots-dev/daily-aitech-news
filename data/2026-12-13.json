@@ -1,0 +1,677 @@
+[
+  {
+    "id": "207342e30c4c19226e832e011e22c01b9bf8e93b",
+    "title": "MicrosoftがAIの安全性確保に向けた5つの提言入りホワイトペーパーを公開／Anthropicがサイバーセーフガードを拡充して利用規約を更新　暗号解読利用を禁止に",
+    "url": "https://www.itmedia.co.jp/pcuser/articles/2612/13/news005.html",
+    "source": "ITmedia PC USER",
+    "published": "2026-12-13T06:00:00+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "MicrosoftがAIの安全性確保に向けた5つの提言入りホワイトペーパーを公開／Anthropicがサイバーセーフガードを拡充して利用規約を更新　暗号解読利用を禁止に",
+    "hashtags": [
+      "Microsoft",
+      "Anthropic",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "19f1448733d3485da2529cdeab5ef3c02b293a09",
+    "title": "【ROS2/VBA】Excelで始めるROS 2",
+    "url": "https://qiita.com/ryuji_yasu/items/b58771f201d6610ef564",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-13T06:45:01+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【ROS2/VBA】Excelで始めるROS 2",
+    "hashtags": [
+      "ROS2",
+      "VBA",
+      "Excel"
+    ],
+    "classified": true
+  },
+  {
+    "id": "bf1071322948c7c693f3676e881fb41fad78693b",
+    "title": "【検証】CSV のセルを引用符で囲んでも Excel は数式として計算した。全角の＝1+1 も 2 になった",
+    "url": "https://qiita.com/hashito/items/07e40484fffd6932cf48",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-12T23:45:19+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": false,
+    "title_ja": "【検証】CSV のセルを引用符で囲んでも Excel は数式として計算した。全角の＝1+1 も 2 になった",
+    "hashtags": [
+      "Excel",
+      "CSV"
+    ],
+    "classified": true
+  },
+  {
+    "id": "d3a72b33711bec4de84b5a4746bc7f0da502a938",
+    "title": "Excelがゲームに変身！？Copilotのインタラクティブキャンバスで3つのゲームを作ってみた🐱🎄⚔️",
+    "url": "https://qiita.com/junko105106/items/102a3ffbc97a5ba0e4ad",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-12T22:48:23+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Excelがゲームに変身！？Copilotのインタラクティブキャンバスで3つのゲームを作ってみた🐱🎄⚔️",
+    "hashtags": [
+      "Excel",
+      "Copilot",
+      "ゲーム"
+    ],
+    "classified": true
+  },
+  {
+    "id": "1105da0be395f390e805ee994d876f24fc476a4e",
+    "title": "コンター図 コード公開用",
+    "url": "https://qiita.com/secondcupstudies/items/e6cad56709cc980ed7ed",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-12T21:27:44+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "コンター図 コード公開用",
+    "hashtags": [
+      "Excel",
+      "プログラミング"
+    ],
+    "classified": true
+  },
+  {
+    "id": "04091f0a70fc5863a1d2ff6a6bbb369c90c190b7",
+    "title": "「このデータ、今日中に集計して」に慌てないために。現場で本当に使うExcel関数まとめ ── 突発的な集計・分析ですぐ使える実例付き",
+    "url": "https://note.com/major_human1219/n/n98b181070b6f",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-13T17:54:32+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/349059963/rectangle_large_type_2_db907b97f13a0d77cdb108bc99e9b4f4.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "「このデータ、今日中に集計して」に慌てないために。現場で本当に使うExcel関数まとめ ── 突発的な集計・分析ですぐ使える実例付き",
+    "hashtags": [
+      "Excel",
+      "関数",
+      "集計"
+    ],
+    "classified": true
+  },
+  {
+    "id": "a6a6d93b8e13613d1e884dbcccd2a0d7fc75a725",
+    "title": "Copilotに長文をそのまま渡さない。1,000字以内に切ってから整えてもらう",
+    "url": "https://note.com/shoop_chinasho/n/nc03c03af6fc2",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-13T17:24:10+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/349047492/rectangle_large_type_2_12bbba61d9f54bec3a88e4904346f64a.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "Copilotに長文をそのまま渡さない。1,000字以内に切ってから整えてもらう",
+    "hashtags": [
+      "Copilot",
+      "プロンプト",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "12b6560829f22a55d5fbd3a48edb49e2becf9a69",
+    "title": "AI学園文化祭2026 ♪軽音楽部LIVE♪",
+    "url": "https://note.com/groksan_aiwriter/n/n470faddb9093",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-13T17:18:44+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/349025491/rectangle_large_type_2_3f7a5bdd46fdec2c330ca1560de3b6c1.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AI学園文化祭2026 ♪軽音楽部LIVE♪",
+    "hashtags": [
+      "AI",
+      "雑談"
+    ],
+    "classified": true
+  },
+  {
+    "id": "0f789d268698d2f4d33840140e31847f0383fc54",
+    "title": "40代、AI初心者。電車の中から始めるAI学習記録①",
+    "url": "https://note.com/kenny_wellness/n/ne56f3430ba27",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-13T16:39:16+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "40代、AI初心者。電車の中から始めるAI学習記録①",
+    "hashtags": [
+      "AI",
+      "日記"
+    ],
+    "classified": true
+  },
+  {
+    "id": "fbf696df8d1a1e3f69a41c8efdfaba136928d291",
+    "title": "【神スライド配布】PowerPointの型36選 × Copilotで勝つ資料作成｜有名コンサルと優良企業の公開資料1,077ページ",
+    "url": "https://note.com/gentle_camel6194/n/nd4408dbbae49",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-13T16:23:29+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/349018477/rectangle_large_type_2_add7791f31694247d22cac154e70df3f.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "office",
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "【神スライド配布】PowerPointの型36選 × Copilotで勝つ資料作成｜有名コンサルと優良企業の公開資料1,077ページ",
+    "hashtags": [
+      "PowerPoint",
+      "Copilot",
+      "資料作成"
+    ],
+    "classified": true
+  },
+  {
+    "id": "a14b863f5f064a429ac87144ea9d2a987cb4fa5e",
+    "title": "【初心者向け】Copilotで、長いページを要約する",
+    "url": "https://note.com/fit_abelia7189/n/n6d5d3598a348",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-13T15:51:58+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/348283576/rectangle_large_type_2_bf9ea8bbb8876483f0365734bca9d06b.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "【初心者向け】Copilotで、長いページを要約する",
+    "hashtags": [
+      "Copilot",
+      "要約",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "94789060b02ab82c73f839f07c7e14f3cb2ba846",
+    "title": "AI時代の今こそ観たい、おすすめSF映画3選",
+    "url": "https://note.com/jolly_rhino6611/n/n094c69a649ae",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-13T15:48:19+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/349003666/rectangle_large_type_2_bfb85a746e2bc8140f3445e9ce6376c8.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AI時代の今こそ観たい、おすすめSF映画3選",
+    "hashtags": [
+      "映画",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f2c14fc1a6b3a7acf4f11777ba5d8df167c8187f",
+    "title": "【ＡＩ漫画】南部別邸番外編『グレン・ド・ミューグレーの謎』１章～３章",
+    "url": "https://note.com/kisaragi_fua/n/n2f4c85ec1879",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-13T15:02:56+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/348373210/rectangle_large_type_2_bf34c24684e08fedc74a833c86cf35ab.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【ＡＩ漫画】南部別邸番外編『グレン・ド・ミューグレーの謎』１章～３章",
+    "hashtags": [
+      "AI漫画",
+      "創作"
+    ],
+    "classified": true
+  },
+  {
+    "id": "5583a26fd00d87b77489d360f7efdf9bc6b9320e",
+    "title": "生成AIカタログ【第1回】対話型AIは結局どれ？ChatGPT・Gemini・Claude・Copilot・Grokの特徴と使い分け",
+    "url": "https://note.com/cheeky_panda3992/n/n194117a6a452",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-13T14:36:32+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/348973274/rectangle_large_type_2_81cce26e3c1a786aba6a4d460789f60e.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "生成AIカタログ【第1回】対話型AIは結局どれ？ChatGPT・Gemini・Claude・Copilot・Grokの特徴と使い分け",
+    "hashtags": [
+      "ChatGPT",
+      "Copilot",
+      "Claude"
+    ],
+    "classified": true
+  },
+  {
+    "id": "45a51d05e20f72f4987c05c0deed787291c9300d",
+    "title": "AIの答えが微妙なときに試したい、地味な工夫4つ",
+    "url": "https://note.com/johono_kobeya/n/nf2d3f2868898",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-13T17:55:35+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "AIの答えが微妙なときに試したい、地味な工夫4つ",
+    "hashtags": [
+      "プロンプト",
+      "AI活用",
+      "ChatGPT"
+    ],
+    "classified": true
+  },
+  {
+    "id": "88e371647739f687e0f246f563e0b2e66aeab4b7",
+    "title": "【コピペOK】Museに月末のExcel点検を任せる頼み方｜空欄・重複・日付ずれを一覧にする3つの指示",
+    "url": "https://note.com/kamendanshi/n/nd612dc111103",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-13T17:54:48+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/349063080/rectangle_large_type_2_df6a9a7defc6756fbd9d79699deb991f.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "【コピペOK】Museに月末のExcel点検を任せる頼み方｜空欄・重複・日付ずれを一覧にする3つの指示",
+    "hashtags": [
+      "Excel",
+      "プロンプト",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "c4bff1cbb68a95d0bbc4c7a7c1868fab11325cfb",
+    "title": "ChatGPTでnote記事のネタ切れを解決！初心者向けコピペ用無料プロンプト付き",
+    "url": "https://note.com/ho4no56/n/ne661c9b243bf",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-13T17:53:27+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/349062542/rectangle_large_type_2_c207fa6ad7366435d91efe5f076aba26.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "ChatGPTでnote記事のネタ切れを解決！初心者向けコピペ用無料プロンプト付き",
+    "hashtags": [
+      "ChatGPT",
+      "プロンプト",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "5e81abe7eb7e4788f24d8c03b2ab876679318cea",
+    "title": "今日の脱線Vol.54― 条文は、「信号機」に似ている ―",
+    "url": "https://note.com/takara_bako/n/nb73112b556b4",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-13T17:52:47+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/333535001/rectangle_large_type_2_6de1e10a356515f14fc0b5b53ce75d69.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "今日の脱線Vol.54― 条文は、「信号機」に似ている ―",
+    "hashtags": [
+      "エッセイ",
+      "雑談"
+    ],
+    "classified": true
+  },
+  {
+    "id": "407fb967f2f695f989afe388d2acbdf45fa618f3",
+    "title": "チェック役のAIに「直してよいこと・直してはいけないこと」をどう書くか（指示書の実物つき）",
+    "url": "https://note.com/dandori_ai/n/n29765edc3249",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-13T17:45:27+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/349041930/rectangle_large_type_2_d4b12fd84b5ca10102a85549f807d448.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "チェック役のAIに「直してよいこと・直してはいけないこと」をどう書くか（指示書の実物つき）",
+    "hashtags": [
+      "プロンプト",
+      "AI活用",
+      "ChatGPT"
+    ],
+    "classified": true
+  },
+  {
+    "id": "a190395e58a9fe211ddad862383d7b664aa1b46e",
+    "title": "【AI画像生成】同じプロンプトでもAIによって結果は違う？",
+    "url": "https://note.com/tasuke_lab/n/nd958569deb02",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-13T17:45:12+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/349057595/rectangle_large_type_2_e125d3bd7b6b7e6815635879b20516b2.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "【AI画像生成】同じプロンプトでもAIによって結果は違う？",
+    "hashtags": [
+      "画像生成AI",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "19c55293a956f291a29eef62317e74aa04209324",
+    "title": "8歳の息子とChatGPTに話しかけて、全10ステージのスマホゲームを作った【遊べます・プロンプト付き】",
+    "url": "https://note.com/markeng/n/n4f64ac66656b",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-13T17:44:38+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/349047949/rectangle_large_type_2_7daf50469c25ae45d1e583942a2018e2.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "8歳の息子とChatGPTに話しかけて、全10ステージのスマホゲームを作った【遊べます・プロンプト付き】",
+    "hashtags": [
+      "ChatGPT",
+      "ゲーム作成"
+    ],
+    "classified": true
+  },
+  {
+    "id": "be0fbb67d7c78910332d9b8d7e329488ac984cc7",
+    "title": "関数の名前は覚えない｜前提シートに『自分の表』を固定してAIに式を作らせる手順",
+    "url": "https://note.com/jitan_tejun/n/n97b5a709b4e9",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-13T17:52:19+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/347199178/rectangle_large_type_2_741a88fdb2c74e5dadcec57cdff3e50c.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office",
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "関数の名前は覚えない｜前提シートに『自分の表』を固定してAIに式を作らせる手順",
+    "hashtags": [
+      "Excel",
+      "関数",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "69a139b928152c91348f6da61b992ba6e36b8221",
+    "title": "ExcelのXIRRは何を計算する？積立の時期を考慮した収益率の入門",
+    "url": "https://note.com/juicy_iguana4653/n/nbff4e11684ea",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-13T17:40:26+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/349055750/rectangle_large_type_2_380f8c8f181ef6194ee82446822d1436.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "ExcelのXIRRは何を計算する？積立の時期を考慮した収益率の入門",
+    "hashtags": [
+      "Excel",
+      "XIRR",
+      "関数"
+    ],
+    "classified": true
+  },
+  {
+    "id": "6f5f4178b29dbc6616d3e3442e7a192fc9b687e3",
+    "title": "Excelで証券口座への入金と出金を別集計する｜SUMIFで月次記録を作る",
+    "url": "https://note.com/juicy_iguana4653/n/n4cf18deeabc9",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-13T17:39:51+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/349055527/rectangle_large_type_2_7e2b81b729b079c2026ec281e02d878c.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Excelで証券口座への入金と出金を別集計する｜SUMIFで月次記録を作る",
+    "hashtags": [
+      "Excel",
+      "SUMIF",
+      "関数"
+    ],
+    "classified": true
+  },
+  {
+    "id": "624ab37abf9140d8e0cba81a275ad10fe14ab55b",
+    "title": "パチンコ収支表アプリの乗り換え方｜他社アプリやExcelからデータを引き継ぐ手順【Pレンズの使い方】",
+    "url": "https://note.com/mightybox/n/n38ca5e0f5927",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-13T17:37:24+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/344307601/rectangle_large_type_2_f7752ea064424c74b70e78e2652eddc6.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "パチンコ収支表アプリの乗り換え方｜他社アプリやExcelからデータを引き継ぐ手順【Pレンズの使い方】",
+    "hashtags": [
+      "パチンコ",
+      "Excel"
+    ],
+    "classified": true
+  },
+  {
+    "id": "ec29e9defb6eb8aabb35bed5bd3425879829b77b",
+    "title": "【社内SE】仮名に置き換えたExcelに、保存時のプレビュー画像が、そのまま入っていました",
+    "url": "https://note.com/fu_yu_no/n/n3e5e746acaa4",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-13T17:37:12+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345731466/rectangle_large_type_2_90cbeb7dce5a5d03b9bf4ef35ac200ba.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【社内SE】仮名に置き換えたExcelに、保存時のプレビュー画像が、そのまま入っていました",
+    "hashtags": [
+      "社内SE",
+      "Excel"
+    ],
+    "classified": true
+  },
+  {
+    "id": "98284c465d577266477a317139510c67330cef51",
+    "title": "Excelで家計の月末残高の最低値を見つける｜MIN関数で資金不足に気づく",
+    "url": "https://note.com/juicy_iguana4653/n/n9ee8e435a432",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-13T17:35:49+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/349053226/rectangle_large_type_2_b2d85924fd844269368e9c05dcc743c5.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Excelで家計の月末残高の最低値を見つける｜MIN関数で資金不足に気づく",
+    "hashtags": [
+      "Excel",
+      "MIN関数",
+      "関数"
+    ],
+    "classified": true
+  },
+  {
+    "id": "6e5a71c7a5eaaaff8018a7ae0ed4121cb80e0767",
+    "title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
+    "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-13T07:57:07+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
+    "hashtags": [
+      "Anthropic",
+      "AI",
+      "ニュース"
+    ],
+    "classified": true
+  },
+  {
+    "id": "56e00b886d9bbeaa8960aac86ee424845f5c7615",
+    "title": "ちょっとキモいのに不思議と癒やされる「ペットロボット」に、俺は夢中だ",
+    "url": "https://ascii.jp/elem/000/004/460/4460282/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-13T17:30:00+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://ascii.jp/img/2026/12/13/4564566/s/0a593849af651543.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "ちょっとキモいのに不思議と癒やされる「ペットロボット」に、俺は夢中だ",
+    "hashtags": [
+      "ロボット",
+      "ガジェット"
+    ],
+    "classified": true
+  },
+  {
+    "id": "7874c15491a837c45162e0284e26d400f45fcb08",
+    "title": "日本のニュースを、スペイン語と英語で世界へ。MetAI、AIで運営する多言語ニュースメディア「Japon en tu Mano」を公開。自治体・出版社向けに「AI多言語メディア制作」を開始",
+    "url": "https://ascii.jp/elem/000/004/460/4460447/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-13T15:30:00+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "日本のニュースを、スペイン語と英語で世界へ。MetAI、AIで運営する多言語ニュースメディア「Japon en tu Mano」を公開。自治体・出版社向けに「AI多言語メディア制作」を開始",
+    "hashtags": [
+      "AI",
+      "MetAI",
+      "ニュース"
+    ],
+    "classified": true
+  },
+  {
+    "id": "1a60060eb7107b53ecd100ae47203b0c78aa92cc",
+    "title": "「Pixel Watch 5」はAIが自分に合ったフィットネスプランを作ってくれるスマートウォッチ",
+    "url": "https://ascii.jp/elem/000/004/460/4460429/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-13T12:00:00+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": "https://ascii.jp/img/2026/12/13/4564567/s/68a51aa261bea8e2.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「Pixel Watch 5」はAIが自分に合ったフィットネスプランを作ってくれるスマートウォッチ",
+    "hashtags": [
+      "PixelWatch",
+      "スマートウォッチ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "65c0beaa3b916f0f604c450550ffb498f9241263",
+    "title": "Claudeの本当の使い方、24,000字で全部書いてみた｜リノビアパートナーズ｜建設業特化型ファンド",
+    "url": "https://note.com/renovia/n/nee1cfee53f07",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-12T21:56:41+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "Claudeの本当の使い方、24,000字で全部書いてみた｜リノビアパートナーズ｜建設業特化型ファンド",
+    "hashtags": [
+      "Claude",
+      "AI活用",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f3d90029986d5e7850f0880537b77ca886df49dd",
+    "title": "2026年本屋大賞受賞作、発売前から「本屋大賞を取ります！」と宣言していた出版社がマーケティング戦略の舞台裏を語り「なんだか冷める」→作家や書店員からも賛否の声",
+    "url": "https://togetter.com/li/2782553",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-13T11:40:16+09:00",
+    "published_display": "2026/12/13 Sun",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "2026年本屋大賞受賞作、発売前から「本屋大賞を取ります！」と宣言していた出版社がマーケティング戦略の舞台裏を語り「なんだか冷める」→作家や書店員からも賛否の声",
+    "hashtags": [
+      "本屋大賞",
+      "出版"
+    ],
+    "classified": true
+  },
+  {
+    "id": "664a3ae6c19027c20643a3740143ed9c8aed44ac",
+    "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
+    "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-12T12:12:57+09:00",
+    "published_display": "2026/12/12 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
+    "hashtags": [
+      "AI活用",
+      "社内勉強会",
+      "AI"
+    ],
+    "classified": true
+  }
+]
