@@ -578,6 +578,16 @@ a.source-name { color: var(--text); }
   text-align: center;
 }
 
+/* スマホ：右側を縦並びにし、☆を上・サムネイルをその下に置く */
+@media (max-width: 719px) {
+  .article-side {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+  }
+  .article-side .bookmark-btn { order: -1; margin-right: -4px; }
+}
+
 @media (min-width: 720px) {
   .site-header { padding: 40px 40px 20px; }
   .site-title { font-size: 2.25rem; }
