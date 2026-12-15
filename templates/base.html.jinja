@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-title" content="AI/Tech News">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 <script>
   // 描画前に保存済みのテーマを反映し、読み込み時の色のちらつきを防ぐ
@@ -23,16 +23,18 @@
 </script>
 </head>
 <body>
-{#- 背景のブロブ（Fresh Green）。記事カードの間とカード越しに透けて見せる -#}
+{#- 背景の宇宙（星空・右上の星座・天の川のもや・画面下の地球）。記事カード越しに透けて見せる -#}
 <div class="backdrop" aria-hidden="true">
-  <span class="blob blob-tl"></span>
-  <span class="blob blob-ml"></span>
-  <span class="blob blob-mr"></span>
-  <span class="blob blob-br"></span>
+  <span class="sky-stars"></span>
+  <span class="sky-milky"></span>
+  <span class="sky-constellation"></span>
+  <span class="sky-earth"></span>
 </div>
 <header class="site-header">
   <div class="header-top">
-    <h1 class="site-title"><a href="index.html">Daily AI/Tech News</a></h1>
+    <h1 class="site-title"><a href="index.html">
+      <svg class="title-mark" viewBox="0 0 48 32" aria-hidden="true"><path d="M3 27 L12 15 L20 18 L29 6 L42 25 L20 18 M12 15 L17 10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" opacity="0.7"/><circle cx="3" cy="27" r="1.8"/><circle cx="12" cy="15" r="2"/><circle cx="17" cy="10" r="1.6"/><circle cx="20" cy="18" r="1.8"/><circle cx="29" cy="6" r="2.8"/><circle cx="42" cy="25" r="2.2"/></svg>
+      <span>Daily AI/Tech News</span></a></h1>
     <div class="header-actions">
     <button type="button" class="icon-button theme-toggle" aria-label="ライト／ダーク表示を切り替える">
       <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" fill="none"/></svg>
