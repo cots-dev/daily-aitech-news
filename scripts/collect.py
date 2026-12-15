@@ -131,6 +131,27 @@ def format_published(entry) -> tuple[str, str]:
     return raw, raw
 
 
+FEED_RETRIES = 2  # 一時的な接続エラーに備えて、失敗したフィードは少し待って取り直す
+FEED_RETRY_WAIT = 5  # 秒
+
+
+def fetch_feed(src: dict):
+    """フィードを取得する。取り直しても失敗したら None を返し、そのサイトだけ飛ばす。
+
+    1サイトの不調（接続を切られる・タイムアウトなど）で収集全体が止まり、
+    その日の更新が丸ごと失われるのを防ぐ。
+    """
+    for attempt in range(1, FEED_RETRIES + 1):
+        try:
+            return feedparser.parse(src["url"])
+        except Exception as e:  # noqa: BLE001 - どんな例外でも他のサイトの収集は続ける
+            print(f"[WARN] フィード取得失敗（{attempt}/{FEED_RETRIES}回目）: {src['name']} ({src['url']}) - {e!r}")
+            if attempt < FEED_RETRIES:
+                time.sleep(FEED_RETRY_WAIT)
+    print(f"[WARN] このサイトは今回スキップします: {src['name']}")
+    return None
+
+
 def collect() -> tuple[list, set]:
     sources = load_yaml("sources.yaml")["sources"]
     keywords = load_yaml("keywords.yaml")["keywords"]
@@ -142,7 +163,9 @@ def collect() -> tuple[list, set]:
         if not src.get("enabled", True) or not src.get("url"):
             continue
 
-        feed = feedparser.parse(src["url"])
+        feed = fetch_feed(src)
+        if feed is None:
+            continue
         if getattr(feed, "bozo", 0):
             print(
                 f"[WARN] フィード取得に問題がある可能性: {src['name']} "
