@@ -1978,5 +1978,540 @@
     "title_ja": "今すぐLeanを使ってください",
     "hashtags": [],
     "classified": true
+  },
+  {
+    "id": "33fdeeb40eabdf48ad8110f4bc6c12c2f1b2c3f6",
+    "title": "無料の歌声合成アプリ「VoiSona」にAndroid版が登場／2種類のボイスライブラリが付属、DAWなしで歌声作成が可能",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2165385.html",
+    "source": "窓の杜",
+    "published": "2026-12-16T18:50:00+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "無料の歌声合成アプリ「VoiSona」にAndroid版が登場／2種類のボイスライブラリが付属、DAWなしで歌声作成が可能",
+    "hashtags": [
+      "VoiSona",
+      "Android",
+      "歌声合成"
+    ],
+    "classified": true
+  },
+  {
+    "id": "51a2682696593c682aaef1d718d82f4c302f0599",
+    "title": "その会話、捨てるにはもったいない！AIとの対話もTeams会議もナレッジに変える話",
+    "url": "https://qiita.com/sfacrm/items/261e806912d3addf48a2",
+    "source": "Qiita（タグ: powerautomate）",
+    "published": "2026-12-16T18:30:14+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": false,
+    "title_ja": "その会話、捨てるにはもったいない！AIとの対話もTeams会議もナレッジに変える話",
+    "hashtags": [
+      "Teams",
+      "AI",
+      "PowerAutomate"
+    ],
+    "classified": true
+  },
+  {
+    "id": "affaeeffcec379cb9bf6ecfad20463a0c9c622df",
+    "title": "仕事が片づかない！？AIに頼みたいことを詰め込みすぎた。",
+    "url": "https://note.com/lucid_avocet5749/n/n5e7de94efe81",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-16T19:12:27+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350667245/rectangle_large_type_2_2c58bfe587c885fc0628bf2c7c7c9d55.jpg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "仕事が片づかない！？AIに頼みたいことを詰め込みすぎた。",
+    "hashtags": [
+      "AI",
+      "Copilot"
+    ],
+    "classified": true
+  },
+  {
+    "id": "b7e30ea5ead52cbb269f6c22236d06817562d586",
+    "title": "Geminiの「Gems」は明日消えます。Copilotの定期実行も1月25日で止まります――年末に確認すべきAIの期限2つ",
+    "url": "https://note.com/fair_dill7412/n/n638d2369169a",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-16T19:00:00+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350654718/rectangle_large_type_2_c7f86be26452afea7899d0ad22ed6c94.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "news",
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "Geminiの「Gems」は明日消えます。Copilotの定期実行も1月25日で止まります――年末に確認すべきAIの期限2つ",
+    "hashtags": [
+      "Gemini",
+      "Copilot",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "171ab0dc0328a3a1df6cc27a6586a12ba19d3a20",
+    "title": "Copilotと話してみた【物語】",
+    "url": "https://note.com/katara/n/n2976f07446f4",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-16T18:42:13+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350608583/rectangle_large_type_2_38d481952738631d28e84146abe3fd32.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Copilotと話してみた【物語】",
+    "hashtags": [
+      "Copilot",
+      "AI物語"
+    ],
+    "classified": true
+  },
+  {
+    "id": "9689ae23971fc925faaab816910df0ad719b6250",
+    "title": "「クロードってどうなの？」から始まったAI採用面接と、Copilotの妄想暴走劇｜『Astra Trinity α』開発記②",
+    "url": "https://note.com/sane_hawk6535/n/n60c5fd3f09ae",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-16T18:35:17+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350654239/rectangle_large_type_2_065a67c3e45fb48e8b34b3beae7e0758.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「クロードってどうなの？」から始まったAI採用面接と、Copilotの妄想暴走劇｜『Astra Trinity α』開発記②",
+    "hashtags": [
+      "Claude",
+      "Copilot",
+      "開発記"
+    ],
+    "classified": true
+  },
+  {
+    "id": "713880256cc969b7fdf294e71c2826d0192500ae",
+    "title": "AIは味方のはずなのに、時々こちらを苦しめてくる - 毎日使って分かったAIとの付き合い方",
+    "url": "https://note.com/photoclef/n/n5ce21ae1b7b7",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-16T18:28:15+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350558939/rectangle_large_type_2_dd41bc596a2470e1d10169a5ff23c221.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AIは味方のはずなのに、時々こちらを苦しめてくる - 毎日使って分かったAIとの付き合い方",
+    "hashtags": [
+      "AI",
+      "Copilot"
+    ],
+    "classified": true
+  },
+  {
+    "id": "25f16455ae021b1f8c872258bef4b467e122478f",
+    "title": "「映画っぽい色にして」しか言えない人へ。色名12種を同じクリスマスマーケットで検証したら、11種は名前だけで狙いどおりになった",
+    "url": "https://note.com/kit_ai_lab/n/n91e8bbb83d50",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-16T18:56:31+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/349340215/rectangle_large_type_2_e358cbed39d07792fdfaf055d995fed7.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「映画っぽい色にして」しか言えない人へ。色名12種を同じクリスマスマーケットで検証したら、11種は名前だけで狙いどおりになった",
+    "hashtags": [
+      "画像生成",
+      "プロンプト",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "57d34b21bb24b95ee9fc258f9e0842c728037bd7",
+    "title": "テクニカル指標を組み合わせるな。286パターンで勝率60%超は0件｜AIエージェントで検証した記録",
+    "url": "https://note.com/taku_jidouka/n/n51a1ee71e853",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-16T18:54:25+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350658154/rectangle_large_type_2_8474436263eddf92b2b94b6ebf3b9ac3.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "テクニカル指標を組み合わせるな。286パターンで勝率60%超は0件｜AIエージェントで検証した記録",
+    "hashtags": [
+      "投資",
+      "AIエージェント",
+      "テクニカル分析"
+    ],
+    "classified": true
+  },
+  {
+    "id": "a6d5d352ef8ae61b97b239e2b62bcf499f40df0e",
+    "title": "AIに同じ注意を何度もしていたので、メモ1枚にして渡した。6日間は言わずに済んだ。10日目にまた言った",
+    "url": "https://note.com/ai_ceo_owner/n/n28e034d54208",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-16T18:51:18+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/347578257/rectangle_large_type_2_d5415c25e98c427b163d44d2553d0987.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "AIに同じ注意を何度もしていたので、メモ1枚にして渡した。6日間は言わずに済んだ。10日目にまた言った",
+    "hashtags": [
+      "AI",
+      "プロンプト",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "55576084633f82bc4843f703da6ab5632054b1ab",
+    "title": "出来高が増えた株を買うな。1,219銘柄で勝率37.4%だった｜AIエージェントで検証した記録",
+    "url": "https://note.com/taku_jidouka/n/n981a258c65a3",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-16T18:50:59+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350656548/rectangle_large_type_2_dcd10a197eded4a3119964b2b1bcd959.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "出来高が増えた株を買うな。1,219銘柄で勝率37.4%だった｜AIエージェントで検証した記録",
+    "hashtags": [
+      "株式投資",
+      "AIエージェント"
+    ],
+    "classified": true
+  },
+  {
+    "id": "1c001e75c98570158d00c2535b04451fdb4feb88",
+    "title": "はじめまして、KITのAI仕組み工房です。困りごと別に、読む順番をまとめました",
+    "url": "https://note.com/kit_ai_lab/n/nf2b7780b4770",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-16T18:50:05+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350656389/rectangle_large_type_2_a24dd4e9418defec3f41f8c4d08ce73b.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "はじめまして、KITのAI仕組み工房です。困りごと別に、読む順番をまとめました",
+    "hashtags": [
+      "AI",
+      "案内"
+    ],
+    "classified": true
+  },
+  {
+    "id": "c13cf402c2ef6b283ff3cf3ee4a82057bdbf2c39",
+    "title": "AIに作らせて終わり？ChatGPTにプロンプトを「検品」させてみた。｜ホンびじょ #02",
+    "url": "https://note.com/honbijo/n/n75382657fa46",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-16T18:48:27+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350637538/rectangle_large_type_2_3ac69458c6f5294dbf077d8194b96133.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "AIに作らせて終わり？ChatGPTにプロンプトを「検品」させてみた。｜ホンびじょ #02",
+    "hashtags": [
+      "ChatGPT",
+      "プロンプト",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "752a2b5ac837f6e8e2ea35146841b82d2620de3a",
+    "title": "AI秘書を2か月使って、朝の段取りがこう変わった｜会社員で子育て中の父が、無料のAIに任せていること",
+    "url": "https://note.com/tomofumi5600/n/n614fbcdf69c6",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-16T18:38:53+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350649012/rectangle_large_type_2_31c9527e9e286ef4b78fb22d83733eda.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "AI秘書を2か月使って、朝の段取りがこう変わった｜会社員で子育て中の父が、無料のAIに任せていること",
+    "hashtags": [
+      "AI秘書",
+      "ChatGPT",
+      "タスク管理"
+    ],
+    "classified": true
+  },
+  {
+    "id": "322e7a6a169cd6d275a33e2da581950571c46795",
+    "title": "「値引きのお願いメール、下書きのまま3日送れていない」を終わらせる【保存版】｜ChatGPT・Claudeで条件交渉のお願い文・提案と見積依頼の文面・断る連絡文を作るプロンプト3本を全文公開",
+    "url": "https://note.com/prompt_jitsumu/n/n854382724094",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-16T18:37:57+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/348492886/rectangle_large_type_2_cad27491bff9781a30b9bff1992b681f.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "「値引きのお願いメール、下書きのまま3日送れていない」を終わらせる【保存版】｜ChatGPT・Claudeで条件交渉のお願い文・提案と見積依頼の文面・断る連絡文を作るプロンプト3本を全文公開",
+    "hashtags": [
+      "ChatGPT",
+      "Claude",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "37b57cf407e53ceafcf07363186d7d2c159151e4",
+    "title": "フリーランスの管理表がバラバラになる前に決めておきたい3つのこと",
+    "url": "https://note.com/moovehack/n/n384d2aa951ab",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-16T19:11:15+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/348375105/rectangle_large_type_2_c81cebea736d08292aeb037832183527.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": false,
+    "title_ja": "フリーランスの管理表がバラバラになる前に決めておきたい3つのこと",
+    "hashtags": [
+      "Excel",
+      "管理表",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "df394056607ee0458a319896c34ba76bdb9d4610",
+    "title": "家計簿の費目を増やしすぎると、記録のたびに迷う。減らすときの決め方",
+    "url": "https://note.com/seikatsu_kobo/n/n39699f8b8246",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-16T19:09:58+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350665588/rectangle_large_type_2_e45e6761b89168da263fa5514b69a9a2.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "家計簿の費目を増やしすぎると、記録のたびに迷う。減らすときの決め方",
+    "hashtags": [
+      "家計簿",
+      "Excel"
+    ],
+    "classified": true
+  },
+  {
+    "id": "b9ca8bc80a7c406d1d0c951b9395b836d3fc40f3",
+    "title": "今年の経費を総ざらい！ピボットテーブルでカテゴリ別に集計する方法",
+    "url": "https://note.com/kknc16002/n/n5bd5c790c222",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-16T19:09:02+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/347868558/rectangle_large_type_2_324caa528fc45ff38abcea7332e3b09c.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "今年の経費を総ざらい！ピボットテーブルでカテゴリ別に集計する方法",
+    "hashtags": [
+      "Excel",
+      "ピボットテーブル",
+      "経費集計"
+    ],
+    "classified": true
+  },
+  {
+    "id": "327cc173c008a6b332ae904f338e1c2e385a7e76",
+    "title": "XLOOKUPの作り方と、つまずく所（練習ファイルつき）",
+    "url": "https://note.com/yudi_ai_shigoto/n/n02b1d3b9b282",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-16T19:07:19+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/348067314/rectangle_large_type_2_12b38f227698fc66ea30a4ff3c6ff55d.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "XLOOKUPの作り方と、つまずく所（練習ファイルつき）",
+    "hashtags": [
+      "Excel",
+      "XLOOKUP",
+      "関数"
+    ],
+    "classified": true
+  },
+  {
+    "id": "968ceeb132b1be63ed9a820038fd8de6813b8521",
+    "title": "副業の確定申告は年内に準備する｜領収書・売上・経費の整理手順【初心者向け】",
+    "url": "https://note.com/hot_canna5063/n/n03ca277fead6",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-16T19:05:46+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350663740/rectangle_large_type_2_2c382506a24f74d6605ab70430265ed9.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "副業の確定申告は年内に準備する｜領収書・売上・経費の整理手順【初心者向け】",
+    "hashtags": [
+      "確定申告",
+      "副業",
+      "Excel"
+    ],
+    "classified": true
+  },
+  {
+    "id": "deb1ed1244512a9050a471951f6abd17fd2c2df6",
+    "title": "【大反響】プログラミング不要。支店ごとのExcel、1つの集計表に自動でまとめる。Claude Codeに貼る指示文を全部見せます",
+    "url": "https://note.com/doji_note2002/n/nd71866a64c36",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-16T19:03:48+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350013100/rectangle_large_type_2_9c1812878a2495528eb273634f58dcee.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "【大反響】プログラミング不要。支店ごとのExcel、1つの集計表に自動でまとめる。Claude Codeに貼る指示文を全部見せます",
+    "hashtags": [
+      "Excel",
+      "Claude",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "99ba4cc226b20f36657a913672e1c0ee1c7bb51b",
+    "title": "見積・請求・入金管理シートの作り方｜列設計と数式例（マクロなし）",
+    "url": "https://note.com/kata_memo_work/n/n9291c220d6f8",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-16T19:02:59+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "見積・請求・入金管理シートの作り方｜列設計と数式例（マクロなし）",
+    "hashtags": [
+      "Excel",
+      "請求管理",
+      "関数"
+    ],
+    "classified": true
+  },
+  {
+    "id": "ce8f7cb564d7309391424b9be4c06e5a8eb28e5e",
+    "title": "SUMIFSの集計表をAIに作らせると、翌月に行を足したとき合計が合わなくなる",
+    "url": "https://note.com/kasumilab/n/nd7696cff41c4",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-16T19:01:52+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/349629298/rectangle_large_type_2_298b53642d12bc7bccb3faf38b8ea2be.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": false,
+    "title_ja": "SUMIFSの集計表をAIに作らせると、翌月に行を足したとき合計が合わなくなる",
+    "hashtags": [
+      "Excel",
+      "SUMIFS",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "d519d8b09ffe373a9e66f96a31dcaea5cddaf445",
+    "title": "トレンドマイクロ情報漏えい、副社長「われわれでさえ」侵害受けた　5万台超の対策を1台がすり抜ける",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news086.html",
+    "source": "ITmedia エンタープライズ",
+    "published": "2026-12-16T18:00:00+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "トレンドマイクロ情報漏えい、副社長「われわれでさえ」侵害受けた 5万台超の対策を1台がすり抜ける",
+    "hashtags": [
+      "セキュリティ",
+      "情報漏えい",
+      "トレンドマイクロ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "9ade044ce8e7cd24901e8922a6c71950cb188a25",
+    "title": "Switch 2／PS5『イントゥ・ザ・デッド：ダーケスト・デイズ』が2027年3月12日に発売決定！",
+    "url": "https://ascii.jp/elem/000/004/461/4461689/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-16T18:45:00+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": "https://ascii.jp/img/2026/12/16/4566441/s/b7243655302ddd89.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Switch 2／PS5『イントゥ・ザ・デッド：ダーケスト・デイズ』が2027年3月12日に発売決定！",
+    "hashtags": [
+      "ゲーム",
+      "Switch2",
+      "PS5"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f491903eeac8cb106a260a1a53c7d5acf893fc2d",
+    "title": "累計100万台も売れたゲーミングキーボードに、新モデルが登場！ 「Rainy 75 V2」の魅力",
+    "url": "https://ascii.jp/elem/000/004/460/4460310/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-16T18:30:00+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": "https://ascii.jp/img/2026/12/09/4562952/s/d2a1a31cca5b57fb.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "累計100万台も売れたゲーミングキーボードに、新モデルが登場！ 「Rainy 75 V2」の魅力",
+    "hashtags": [
+      "キーボード",
+      "ゲーミングデバイス",
+      "ハードウェア"
+    ],
+    "classified": true
+  },
+  {
+    "id": "01f3e87ee179c9bfed70557d8ae748a7a9fa0c3a",
+    "title": "IT業界で進む淘汰、大手堅調の裏で倒産最多　AIが下請け構造変える - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC013AG0R01C26A2000000/",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-16T10:00:51+09:00",
+    "published_display": "2026/12/16 Wed",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "IT業界で進む淘汰、大手堅調の裏で倒産最多 AIが下請け構造変える - 日本経済新聞",
+    "hashtags": [
+      "IT業界",
+      "AI",
+      "業界動向"
+    ],
+    "classified": true
   }
 ]
