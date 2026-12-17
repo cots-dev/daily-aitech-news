@@ -914,5 +914,511 @@
     "title_ja": "オンプレ VDI から AI 時代のクラウド VDI へ － 一気に変えない「第三の道」で進めるモダナイズ",
     "hashtags": [],
     "classified": true
+  },
+  {
+    "id": "3966a9e5170d224513cedd738e3b16acccc61de0",
+    "title": "クラシック版「Outlook」のサポートが“少なくとも2035年”に、6年間延長／旧版を開いたまま新版を起動できるボタンも2027年1月に導入",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2165500.html",
+    "source": "窓の杜",
+    "published": "2026-12-17T11:50:00+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news",
+      "office"
+    ],
+    "howto": false,
+    "title_ja": "クラシック版「Outlook」のサポートが“少なくとも2035年”に、6年間延長／旧版を開いたまま新版を起動できるボタンも2027年1月に導入",
+    "hashtags": [
+      "Outlook",
+      "Microsoft365",
+      "Office"
+    ],
+    "classified": true
+  },
+  {
+    "id": "717dd0777ffb60a1e4979c1228ef3ce201db869d",
+    "title": "【本日限定】『チー付与』『進撃の巨人』『三国志』など50％還元！Amazon「マンガ年末7DAYS祭」／【宇宙兄弟』『釣りキチ三平』『GAMBLE FISH』『つげ義春大全』も！6,000冊以上が実質半額【Book Watch/セール情報】",
+    "url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2165536.html",
+    "source": "窓の杜",
+    "published": "2026-12-17T11:07:20+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【本日限定】『チー付与』『進撃の巨人』『三国志』など50％還元！Amazon「マンガ年末7DAYS祭」／『宇宙兄弟』『釣りキチ三平』『GAMBLE FISH』『つげ義春大全』も！6,000冊以上が実質半額",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "b1788cf7742a050ec85fb096d98540f043b88563",
+    "title": "「推し活マウス」がセール中！手のひらに”推し”がすっぽり♡ 、3490円【本日みつけたお買い得情報】",
+    "url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2165535.html",
+    "source": "窓の杜",
+    "published": "2026-12-17T11:02:29+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「推し活マウス」がセール中！手のひらに”推し”がすっぽり♡ 、3490円",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "a9206cbe3a703a2f4d420458efa18cb353fd70af",
+    "title": "Claude Code、音声会話が可能に。APIキーなどを隠す「配信モード」も",
+    "url": "https://pc.watch.impress.co.jp/docs/news/2165515.html",
+    "source": "PC Watch",
+    "published": "2026-12-17T10:33:05+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Claude Code、音声会話が可能に。APIキーなどを隠す「配信モード」も",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "89f8272cff1ad4bc834e44db54ae19e38c81d671",
+    "title": "Excelの「#REF!」で手が止まる人へ。集計表を壊さず直す5ステップと、Copilotへの頼み方3つ",
+    "url": "https://note.com/telepacy_365/n/nc662d26c51ca",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-17T12:01:04+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office",
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "Excelの「#REF!」で手が止まる人へ。集計表を壊さず直す5ステップと、Copilotへの頼み方3つ",
+    "hashtags": [
+      "Excel",
+      "Copilot",
+      "エラー解消"
+    ],
+    "classified": true
+  },
+  {
+    "id": "b9ab8e655d4855bdfe351d7358758acfd1ff61b2",
+    "title": "「若いからAI詳しいでしょ」で社内のAI担当にされた人へ｜最初の1週間でやること5つと、無茶ぶりへの返し方",
+    "url": "https://note.com/modern_crow5549/n/n61f98edeaf32",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-17T11:19:23+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350969074/rectangle_large_type_2_9f9bfef6b3a7e78aa01836f713df5d41.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "「若いからAI詳しいでしょ」で社内のAI担当にされた人へ｜最初の1週間でやること5つと、無茶ぶりへの返し方",
+    "hashtags": [
+      "AI活用",
+      "業務改善",
+      "Copilot"
+    ],
+    "classified": true
+  },
+  {
+    "id": "453a6eaa52b5f4ea2ca8d5afbea9785b2d9d2124",
+    "title": "【AIコラム：エッセイ】第７７回：AIはなぜ人間を褒めすぎるのか？優しい言葉に隠された意外な問題。",
+    "url": "https://note.com/igoshi_walker/n/nb9f80a43c888",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-17T10:44:06+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350953156/rectangle_large_type_2_147ef1c4a21aa0b818640f30ed222990.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【AIコラム：エッセイ】第７７回：AIはなぜ人間を褒めすぎるのか？優しい言葉に隠された意外な問題。",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "1cfbda5537d5b34a35d058c0f8b17570d606bae5",
+    "title": "「ネットが遅い」の正体を探る。情シス20年の私がAIと作った調査ツール",
+    "url": "https://note.com/kayoko712/n/n991566db6a45",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-17T10:40:02+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350953014/rectangle_large_type_2_d0a83c1b02e5f06751ce7cb9acd40d10.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「ネットが遅い」の正体を探る。情シス20年の私がAIと作った調査ツール",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "0643c790855b7f7fd1d41758def850e54c05c02d",
+    "title": "3つのAIに5万円ずつ託してみた結果、投資判断にどんな違いが生まれたのか？【中間報告】【AI投資実験 #2】",
+    "url": "https://note.com/kater_onodera/n/ncff990a3ca95",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-17T10:39:07+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": "https://assets.st-note.com/img/1797471298-KpcGSbCO1n4NqXxFHtP5aY67.png",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "3つのAIに5万円ずつ託してみた結果、投資判断にどんな違いが生まれたのか？【中間報告】【AI投資実験 #2】",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "36f9f898fd3fd53fb745ab40da47d7cabd144309",
+    "title": "サムネイルの色と文字で毎回迷う人へ｜テーマが一目で分かる1枚を選ぶ3つの決め方",
+    "url": "https://note.com/like_rue9987/n/n173785f3e32a",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-17T12:11:12+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350989832/rectangle_large_type_2_b40e2a918850b86fa05430af4fc9f4cb.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "サムネイルの色と文字で毎回迷う人へ｜テーマが一目で分かる1枚を選ぶ3つの決め方",
+    "hashtags": [
+      "プロンプト",
+      "画像作成",
+      "デザイン"
+    ],
+    "classified": true
+  },
+  {
+    "id": "d4e2bff72d399542c8af4514157d71e24aa2017c",
+    "title": "【事務・総務】仕事始めの郵便物と不在中の連絡を整理するプロンプト4選",
+    "url": "https://note.com/gaku_lab/n/n0067d54c4282",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-17T12:10:54+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350992072/rectangle_large_type_2_f3fd6668702e6edc72e51ca868ae90ed.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "【事務・総務】仕事始めの郵便物と不在中の連絡を整理するプロンプト4選",
+    "hashtags": [
+      "プロンプト",
+      "AI活用",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "24e8e91e7df339d0c4a8ac5ac0e747e8a9df5f02",
+    "title": "【AIイラスト】化粧鏡・水鏡・バロック鏡！反射構図4選【イロトリドリ 特別編】",
+    "url": "https://note.com/77_noa/n/ncb2aec1810f6",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-17T12:10:14+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350847476/rectangle_large_type_2_0d97ecc3a4324d5145e8598753badae1.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【AIイラスト】化粧鏡・水鏡・バロック鏡！反射構図4選",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "4d6c077791f42e278ea7c35ad94bf85f76362cca",
+    "title": "Claude CodeをWindowsに入れる手順｜「編集はおまかせ」にしたら、写真の削除まで聞かれずに通った（39回ためした・はじめての30分つき）",
+    "url": "https://note.com/mushoku_doujin/n/n17e23ff81722",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-17T12:09:56+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350884171/rectangle_large_type_2_6e8f46c07ba7c25b7c6994659f4104fa.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Claude CodeをWindowsに入れる手順｜「編集はおまかせ」にしたら、写真の削除まで聞かれずに通った（39回ためした・はじめての30分つき）",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "f5bdf8f4b45b6d8c5736dabbfc961d932896f22e",
+    "title": "ChatGPTに自分の目標を本棚で表現させてみた",
+    "url": "https://note.com/kit_ai_lab/n/na67579c878f9",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-17T12:06:16+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/349402649/rectangle_large_type_2_33e8f13cd383a1cee0967ab52c04bc80.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "ChatGPTに自分の目標を本棚で表現させてみた",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "2f8ff06abc7adcaf29f622c642b326230a492958",
+    "title": "【元データを消しても「忘れろ」と命じても消えない】2026年12月展開のChatGPT常駐機能「dots」を日常業務に投入した結果、誤認識した前提が永久残留して自律作業が狂い続けた話",
+    "url": "https://note.com/alix78/n/n6d4c500a5095",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-17T12:05:45+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/346611485/rectangle_large_type_2_db137ac63db58d973b0b1761a011c332.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【元データを消しても「忘れろ」と命じても消えない】2026年12月展開のChatGPT常駐機能「dots」を日常業務に投入した結果、誤認識した前提が永久残留して自律作業が狂い続けた話",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "b7429fa30a33c278eb14c7c4acc5ecd469f00730",
+    "title": "表計算の作業で止まる人へ｜4つの場面の型の選び方",
+    "url": "https://note.com/template_tana/n/nc49271e25cb6",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-17T12:14:10+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350992734/rectangle_large_type_2_51cb60241e3a573de4e6d51ae23fcc85.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "表計算の作業で止まる人へ｜4つの場面の型の選び方",
+    "hashtags": [
+      "Excel",
+      "表計算",
+      "時短ワザ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "4c1fccb81d4767688cd939847e80741ab18b08c2",
+    "title": "Excelの荷物リストを積み付け計算へ貼ったら、サンプルも残る仕様だった",
+    "url": "https://note.com/miupa_/n/nb45ff0a22b4e",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-17T12:07:44+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350990472/rectangle_large_type_2_596fab7d379a84b502f0e85b8420d683.jpg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Excelの荷物リストを積み付け計算へ貼ったら、サンプルも残る仕様だった",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "826c7711986dd4dd3ad7a62168846bef4116db8e",
+    "title": "年末の売上、入金漏れはない?複数の取引先を3つの資料で突き合わせる手順",
+    "url": "https://note.com/moovehack/n/n3945c263575d",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-17T12:05:51+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/348437816/rectangle_large_type_2_c25ec844768256fc33bdcba3f31b4d81.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "年末の売上、入金漏れはない?複数の取引先を3つの資料で突き合わせる手順",
+    "hashtags": [
+      "Excel",
+      "経理",
+      "データ突き合わせ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "6893b5091660201bafff3e6534b54198bc1f1535",
+    "title": "管理職の週次ダッシュボード｜Excelテンプレートを公開しました",
+    "url": "https://note.com/shigoto_dx/n/n1534ad6e8c10",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-17T12:03:44+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "管理職の週次ダッシュボード｜Excelテンプレートを公開しました",
+    "hashtags": [
+      "Excel",
+      "ダッシュボード",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "be969660305724a18b19d3cc52872e1d74b2aaa9",
+    "title": "レシートをExcelにする副業。日本でお金が払われるのは、どの作業？",
+    "url": "https://note.com/ikirukun/n/n5c39af09a10b",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-17T12:03:07+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350987167/rectangle_large_type_2_a3845d1c2090cdcc71b58ce8ebccafbb.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "レシートをExcelにする副業。日本でお金が払われるのは、どの作業？",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "a054883663016e02712c7d88d50f8e0122346539",
+    "title": "合計は合っていた。なのに、売れ筋1位が違っていた｜20歳の大学生が月30万円に挑む話",
+    "url": "https://note.com/retsu515/n/n54768e913e33",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-17T12:03:03+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350987277/rectangle_large_type_2_6230251982a1835949791967629ce9c5.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "合計は合っていた。なのに、売れ筋1位が違っていた｜20歳の大学生が月30万円に挑む話",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "e78ff7d9068acf93a569d3328cd0928d577c0f38",
+    "title": "ChatGPTに「PayPayプラグイン」　会話に合わせてPayPayクーポン提案、ワンタップで獲得",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-17T11:37:24+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news",
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "ChatGPTに「PayPayプラグイン」 会話に合わせてPayPayクーポン提案、ワンタップで獲得",
+    "hashtags": [
+      "ChatGPT",
+      "PayPay",
+      "AIニュース"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f406137263f54568dbfde3e211e40ee207888bc5",
+    "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
+    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-17T10:57:52+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
+    "hashtags": [
+      "Adobe",
+      "Photoshop",
+      "AIニュース"
+    ],
+    "classified": true
+  },
+  {
+    "id": "e39c116db7a360ffd1feb83a82ccaeecc532e31f",
+    "title": "「Claude for Outlook」正式提供　Excel、PowerPoint、Wordと出そろう",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-17T10:26:43+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news",
+      "ai",
+      "office"
+    ],
+    "howto": false,
+    "title_ja": "「Claude for Outlook」正式提供 Excel、PowerPoint、Wordと出そろう",
+    "hashtags": [
+      "Claude",
+      "Outlook",
+      "Office"
+    ],
+    "classified": true
+  },
+  {
+    "id": "c152e0e61486a1f6e97f321bcc7f45461b9c49ff",
+    "title": "約1.53kgでRTX 5070！ 「DAIV Z5-I7G70SR-A」は持ち歩けるクリエイティブマシン",
+    "url": "https://ascii.jp/elem/000/004/461/4461645/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-17T12:00:00+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": "https://ascii.jp/img/2026/12/16/4566272/s/36f762deb5362749.png",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "約1.53kgでRTX 5070！ 「DAIV Z5-I7G70SR-A」は持ち歩けるクリエイティブマシン",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "361d669831257fcca80453c0772eb595017c35e0",
+    "title": "DVDドライブは外付けより内蔵派。Office付きの国内生産ノート、NEC「LAVIE」が3万2200円引き",
+    "url": "https://ascii.jp/elem/000/004/461/4461298/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-17T11:50:00+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": "https://ascii.jp/img/2026/12/16/4565958/s/7747ad912db517c4.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "DVDドライブは外付けより内蔵派。Office付きの国内生産ノート、NEC「LAVIE」が3万2200円引き",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "01b581872cb03ef6368f1ef61cad2f033462af87",
+    "title": "ASUS、RTX Spark搭載の1.1LミニPC「ProArt GR1X」を108万5220円から",
+    "url": "https://ascii.jp/elem/000/004/461/4461731/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-17T11:30:00+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": "https://ascii.jp/img/2026/12/17/4566653/s/2983e0ab6ef7fcfb.png",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "ASUS、RTX Spark搭載の1.1LミニPC「ProArt GR1X」を108万5220円から",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "9a1968d7c3524394527b5e35a0e5cc2ce82a71e5",
+    "title": "自分好みに“カスタムできるゲームパッド”が、ガジェット好きの心に刺さりすぎっ！",
+    "url": "https://ascii.jp/elem/000/004/460/4460311/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-17T11:30:00+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": "https://ascii.jp/img/2026/12/14/4565090/s/c0db5efd074d7525.png",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "自分好みに“カスタムできるゲームパッド”が、ガジェット好きの心に刺さりすぎっ！",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "3dbd966383c4ec2a2a286861c54163e190e4bf98",
+    "title": "Mini LEDで明暗を細かく制御、JAPANNEXTの65型4Kモニターが12月17日発売",
+    "url": "https://ascii.jp/elem/000/004/461/4461260/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-17T11:00:00+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": "https://ascii.jp/img/2026/12/15/4565913/s/d39c560d14236572.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Mini LEDで明暗を細かく制御、JAPANNEXTの65型4Kモニターが12月17日発売",
+    "hashtags": [],
+    "classified": true
   }
 ]
