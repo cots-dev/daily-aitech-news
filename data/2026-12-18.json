@@ -1224,5 +1224,834 @@
       "学術"
     ],
     "classified": true
+  },
+  {
+    "id": "c094165ec7a4017ddc541a07bcbef23d2ea6791d",
+    "title": "「Node.js 26」系統に緊急のアップデート、リモートコード実行のおそれ／週末前・休暇前にもかかわらず定例外でリリース、v26.15.1への更新を",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2165882.html",
+    "source": "窓の杜",
+    "published": "2026-12-18T10:24:33+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「Node.js 26」系統に緊急のアップデート、リモートコード実行のおそれ／週末前・休暇前にもかかわらず定例外でリリース、v26.15.1への更新を",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "2116c68588639012e070bbe94fe4ce922006a5f5",
+    "title": "【本日限定】『北斗の拳』『花の慶次』『乙嫁語り』など50％還元！Amazon「マンガ年末7DAYS祭」／『メダリスト』『幼女戦記』『包丁人味平』など5,000冊以上のKindleマンガが実質半額【Book Watch/セール情報】",
+    "url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2165889.html",
+    "source": "窓の杜",
+    "published": "2026-12-18T10:15:50+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【本日限定】『北斗の拳』『花の慶次』『乙嫁語り』など50％還元！Amazon「マンガ年末7DAYS祭」／『メダリスト』『幼女戦記』『包丁人味平』など5,000冊以上のKindleマンガが実質半額",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "2e32a1937396afaa2c3a5c1baeb5f1d33f9e0986",
+    "title": "ゲームや動画の制作、CG本がセール中！「Kindle本クリスマスセール」は24日まで！／ゲーム制作入門書『Unityの教科書 Unity 6完全対応版』が55％OFFの1,485円など【Book Watch/セール情報】",
+    "url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2165884.html",
+    "source": "窓の杜",
+    "published": "2026-12-18T10:05:57+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "ゲームや動画の制作、CG本がセール中！「Kindle本クリスマスセール」は24日まで！／ゲーム制作入門書『Unityの教科書 Unity 6完全対応版』が55％OFFの1,485円など",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "7c0bea7755fe0dbd8c9e0c4e816cfaed39d01bee",
+    "title": "「Google Chrome」に今週2回目のセキュリティ更新、致命的な脆弱性を含む16件に対処／Windows環境にはv159.0.8154.112/.113が順次展開",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2165877.html",
+    "source": "窓の杜",
+    "published": "2026-12-18T09:45:00+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "「Google Chrome」に今週2回目のセキュリティ更新、致命的な脆弱性を含む16件に対処／Windows環境にはv159.0.8154.112/.113が順次展開",
+    "hashtags": [
+      "Chrome",
+      "セキュリティ",
+      "アップデート"
+    ],
+    "classified": true
+  },
+  {
+    "id": "fe52b70f12db0a3f20b473cc5b0e70f09e380155",
+    "title": "「黒塗りしたから大丈夫」は間違い!? AI時代にPDFの機密情報の漏洩を防ぐひと手間【教えて！助けて!! Adobe先生】",
+    "url": "https://forest.watch.impress.co.jp/docs/serial/adobetech/2164943.html",
+    "source": "窓の杜",
+    "published": "2026-12-18T09:00:00+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office",
+      "windows"
+    ],
+    "howto": true,
+    "title_ja": "「黒塗りしたから大丈夫」は間違い!? AI時代にPDFの機密情報の漏洩を防ぐひと手間",
+    "hashtags": [
+      "PDF",
+      "セキュリティ",
+      "Acrobat"
+    ],
+    "classified": true
+  },
+  {
+    "id": "cb39b1add496eb7099a0ba56340eed9c535e334f",
+    "title": "【本日みつけたお買い得品】Office付き14型OLEDノートが約3万円引き！AmazonクリスマスSale",
+    "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165905.html",
+    "source": "PC Watch",
+    "published": "2026-12-18T10:51:50+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【本日みつけたお買い得品】Office付き14型OLEDノートが約3万円引き！AmazonクリスマスSale",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "37d1be688cc064ba77b68e16d3550e19fb6b899b",
+    "title": "NVIDIAと組んだ「Mistral 5」、Nanoでも95Bで594B級を上回る",
+    "url": "https://pc.watch.impress.co.jp/docs/news/2165899.html",
+    "source": "PC Watch",
+    "published": "2026-12-18T10:44:22+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "NVIDIAと組んだ「Mistral 5」、Nanoでも95Bで594B級を上回る",
+    "hashtags": [
+      "NVIDIA",
+      "Mistral",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "34472055f3b36cc68812ee6375daffc02e17c6e8",
+    "title": "SSDは1年後に半額になる？筆者は「そこまでは落ちない」に賭ける。メモリは高止まり",
+    "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2165856.html",
+    "source": "PC Watch",
+    "published": "2026-12-18T09:35:39+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "SSDは1年後に半額になる？筆者は「そこまでは落ちない」に賭ける。メモリは高止まり",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "25da6b4ba36e4650c8a34e603804ea9748b006b4",
+    "title": "Excelの工程表をガントチャートへ移行するときにWBS階層を崩さない方法：XLSXテンプレートで取り込み、最新状態を書き出す手順",
+    "url": "https://qiita.com/spina1/items/5d971bc3daa350b761e7",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-18T10:44:49+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Excelの工程表をガントチャートへ移行するときにWBS階層を崩さない方法：XLSXテンプレートで取り込み、最新状態を書き出す手順",
+    "hashtags": [
+      "Excel",
+      "ガントチャート",
+      "WBS"
+    ],
+    "classified": true
+  },
+  {
+    "id": "534be96c68125fe114fa515c75e2469eb0913107",
+    "title": "Power AppsのSharePointリスト閲覧制限と自動権限付与の要点",
+    "url": "https://qiita.com/horiken1005/items/5337ad8ea1ae1377ebde",
+    "source": "Qiita（タグ: powerautomate）",
+    "published": "2026-12-18T09:15:38+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Power AppsのSharePointリスト閲覧制限と自動権限付与の要点",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "5d8983dc44eba46a4f48ab2fead1f3d6b6d8a7d9",
+    "title": "その「2営業日で」と「2営業日以内に」、どちらが正しい？｜問い合わせの履歴からFAQの下書きをCopilotで作る【練習データつき・実践ガイド⑩】",
+    "url": "https://note.com/firm_gerbil2689/n/n34bb377fa175",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-18T11:13:02+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351464236/rectangle_large_type_2_64af1d57d434b9a61d729b6835aec8c7.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "その「2営業日で」と「2営業日以内に」、どちらが正しい？｜問い合わせの履歴からFAQの下書きをCopilotで作る",
+    "hashtags": [
+      "Copilot",
+      "プロンプト",
+      "FAQ作成"
+    ],
+    "classified": true
+  },
+  {
+    "id": "5d440ec30954db44aca405a642a1c4b1583cb422",
+    "title": "その改定、どこが変わったのか書いてありますか。｜取引条件書の旧版と新版をCopilotで比べる【練習データつき・実践ガイド⑨】",
+    "url": "https://note.com/firm_gerbil2689/n/n9fcdb6113bbd",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-18T11:10:40+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351463271/rectangle_large_type_2_a6937527e244afd0d1e6cfce2663b260.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "その改定、どこが変わったのか書いてありますか。｜取引条件書の旧版と新版をCopilotで比べる",
+    "hashtags": [
+      "Copilot",
+      "文書比較",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "d351762a94335e47de44a115adf9fd681b1891a2",
+    "title": "【ＡＩと雑談】双極Ⅱ型が要介１の親と同居するということ",
+    "url": "https://note.com/kisaragi_fua/n/na4afeed8e665",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-18T11:05:39+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351459333/rectangle_large_type_2_4c4e0c40427c6583eec87706a84fb342.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【ＡＩと雑談】双極Ⅱ型が要介１の親と同居するということ",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "f2e9ba3a32ddb80d717775f2c3d3b01d70414a36",
+    "title": "日本のAI議事録、平均80分が30分になった使い方｜今週使えるAI作業#1",
+    "url": "https://note.com/daily_deruhani/n/ned71bb7063b3",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-18T10:46:13+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351452159/rectangle_large_type_2_38a8c3c8278f0a6c0ce85df5a2a093bc.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "日本のAI議事録、平均80分が30分になった使い方｜今週使えるAI作業#1",
+    "hashtags": [
+      "AI",
+      "議事録",
+      "時短"
+    ],
+    "classified": true
+  },
+  {
+    "id": "832aafd1e070182abd0c024ce33fe57a91450223",
+    "title": "マージョ様の映画　解禁ヴィジュアル",
+    "url": "https://note.com/teacup_poodle24/n/n5e778fa13771",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-18T10:30:54+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351398817/rectangle_large_type_2_e6f1c7c665cbcb397db3302da7192225.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "マージョ様の映画　解禁ヴィジュアル",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "573cb36970a3eac63ff874fd6679256048cb79bc",
+    "title": "小さな会社のIT担当は、AIツールをどれ使う？ ChatGPT・Gemini・Claude・Copilotを無料で比べる",
+    "url": "https://note.com/kaoru_it_soudan/n/nb2eafb32bbe6",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-18T09:33:31+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351421519/rectangle_large_type_2_78df54536ff47581c05079bcb6041c6f.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "小さな会社のIT担当は、AIツールをどれ使う？ ChatGPT・Gemini・Claude・Copilotを無料で比べる",
+    "hashtags": [
+      "ChatGPT",
+      "Copilot",
+      "Gemini"
+    ],
+    "classified": true
+  },
+  {
+    "id": "05772f89917b53c4aeaafc1ea9c407d089305446",
+    "title": "【AIコラム：エッセイ】第７８回：その写真、本当に撮影されたもの？AI画像が変えるインターネットの常識。",
+    "url": "https://note.com/igoshi_walker/n/n03ef2dc028bb",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-18T09:05:44+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351410424/rectangle_large_type_2_95f1168f5f6ed21d6fb5a4bd1c25ea09.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【AIコラム：エッセイ】第７８回：その写真、本当に撮影されたもの？AI画像が変えるインターネットの常識。",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "fe59f70b205ebcc47b49e20d1d67f62ed1771ffc",
+    "title": "【プロンプト第5弾】(中華ファンタジー版)お花や樹木のボタニカルドレスジェネレーター&花言葉のメッセージを添えて｜― ORIENTAL FANTASY EDITION 1.4 ―",
+    "url": "https://note.com/daybreak358/n/n374175d0a078",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-18T11:08:04+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351460421/rectangle_large_type_2_893d16137cd9eb68fb9d120d8f7ee140.jpg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【プロンプト第5弾】(中華ファンタジー版)お花や樹木のボタニカルドレスジェネレーター&花言葉のメッセージを添えて｜― ORIENTAL FANTASY EDITION 1.4 ―",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "b9e3cab07ebac0ccf33a308c615ae8e8c5723fe5",
+    "title": "『補習のあとで、海に行く』",
+    "url": "https://note.com/prime_walrus9789/n/n775c6bb3525b",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-18T11:07:53+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350905982/rectangle_large_type_2_e4f651e8499bbe46fca5f249a76e2545.jpg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "『補習のあとで、海に行く』",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "a2606c783036dc71e0668e7b07a5e00ceb207801",
+    "title": "AIに逆質問させる頼み方｜条件を引き出してズレを減らす",
+    "url": "https://note.com/nekozukkyun/n/n0a5fde8338b1",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-18T11:07:46+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351445758/rectangle_large_type_2_d3daffdb1184fe7905eb9f44747daec6.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "AIに逆質問させる頼み方｜条件を引き出してズレを減らす",
+    "hashtags": [
+      "プロンプト",
+      "ChatGPT",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "bcfe5280feeef6234d242d66ca88c040a58a8e34",
+    "title": "AIとの会話がつまらないなら、AIとの関係を育て直してみる。｜プロンプトは、対話を重ねるほど短くなった",
+    "url": "https://note.com/rules_of_life/n/n99ff57f65ba5",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-18T11:06:44+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351459713/rectangle_large_type_2_a133087a873199d6f9c53442ea23c503.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "AIとの会話がつまらないなら、AIとの関係を育て直してみる。｜プロンプトは、対話を重ねるほど短くなった",
+    "hashtags": [
+      "AI",
+      "プロンプト",
+      "対話"
+    ],
+    "classified": true
+  },
+  {
+    "id": "6786c82ec9a0aa2c4adceb2fa9601010865beacf",
+    "title": "【特別編】AI美女レナはどこまで同じ顔で作れる？基準画像1枚から7パターンを比較する検証ノート🤍",
+    "url": "https://note.com/rena__dayon/n/n65a10cc87da7",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-18T11:03:49+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351460217/rectangle_large_type_2_c283196ea62dbc04ad8f27d4c27f2930.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【特別編】AI美女レナはどこまで同じ顔で作れる？基準画像1枚から7パターンを比較する検証ノート🤍",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "deca74f4e015147b82d32f9262c01bc95d2123f3",
+    "title": "ショート動画タイトルを15字に削るChatGPTプロンプト3つ",
+    "url": "https://note.com/macria/n/n2d43abbd34d0",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-18T11:02:48+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351458967/rectangle_large_type_2_f80fc1bf8d3236e29c5fa0f557ad82bd.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "ショート動画タイトルを15字に削るChatGPTプロンプト3つ",
+    "hashtags": [
+      "ChatGPT",
+      "プロンプト",
+      "動画作成"
+    ],
+    "classified": true
+  },
+  {
+    "id": "fec7778cbc36a818f830c1c30862702523cc676e",
+    "title": "アイデア出しの壁打ちに使うプロンプトの型",
+    "url": "https://note.com/komasa_ai/n/nb34e597327d9",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-18T11:00:53+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351458341/rectangle_large_type_2_6fc390ef674eb24ae83dbd5a3b30f638.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "アイデア出しの壁打ちに使うプロンプトの型",
+    "hashtags": [
+      "プロンプト",
+      "壁打ち",
+      "アイデア出し"
+    ],
+    "classified": true
+  },
+  {
+    "id": "03c9c56e04c4f33950048a1a53f4bf9c6d219138",
+    "title": "ChatGPTでAI美女を作りたい初心者さんへ。最初に読む無料記事7本｜迷わないスタートガイド🤍",
+    "url": "https://note.com/rena__dayon/n/n5f5d6b08230d",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-18T11:00:07+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351458157/rectangle_large_type_2_b6501f61556d800e3820e0edea13f26c.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "ChatGPTでAI美女を作りたい初心者さんへ。最初に読む無料記事7本｜迷わないスタートガイド🤍",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "2c28682f02581011469578da3c90c318420cde45",
+    "title": "営業Excelの数字入力ミスを防ぐ｜見積を送る前の3つのチェック",
+    "url": "https://note.com/eigyo_ai_memo/n/n8b4f2918d400",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-18T11:12:29+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351463583/rectangle_large_type_2_5b43f9d342d3b5e301056f4f3a7b231a.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "営業Excelの数字入力ミスを防ぐ｜見積を送る前の3つのチェック",
+    "hashtags": [
+      "Excel",
+      "入力ミス防止",
+      "時短"
+    ],
+    "classified": true
+  },
+  {
+    "id": "731962fd568b305d553192bfc1860356cd2a6efa",
+    "title": "条件付き書式の色付けルール、後から直す順番",
+    "url": "https://note.com/sane_alpaca7246/n/n5925a82ce12e",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-18T11:10:25+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351462272/rectangle_large_type_2_8fa0fd0149bcbfd46be2993d1be5f044.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "条件付き書式の色付けルール、後から直す順番",
+    "hashtags": [
+      "Excel",
+      "条件付き書式"
+    ],
+    "classified": true
+  },
+  {
+    "id": "d824257c8c221f852e686f631503a02e21985f65",
+    "title": "農家の領収書整理、ネット購入の明細はどう残す？ 現役農家が作ったExcel表の話",
+    "url": "https://note.com/honest_orchid421/n/n4adfb13769eb",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-18T11:09:59+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": false,
+    "title_ja": "農家の領収書整理、ネット購入の明細はどう残す？ 現役農家が作ったExcel表の話",
+    "hashtags": [
+      "Excel",
+      "領収書整理",
+      "経理"
+    ],
+    "classified": true
+  },
+  {
+    "id": "79001fd03b3a532310c4af2dd4d01f2691bdd63b",
+    "title": "XLOOKUPで#N/Aが出たときの確認順だけ",
+    "url": "https://note.com/sane_alpaca7246/n/n206abe0492f6",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-18T11:07:00+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351460772/rectangle_large_type_2_e7a30f13bcc52978eae4e7f61c213a75.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "XLOOKUPで#N/Aが出たときの確認順だけ",
+    "hashtags": [
+      "Excel",
+      "XLOOKUP",
+      "関数"
+    ],
+    "classified": true
+  },
+  {
+    "id": "875fc5285a0c43b498e03c714100c60e096ca16d",
+    "title": "AIリサーチをExcelに。出典URLと図解が残る奥義",
+    "url": "https://note.com/ifjuku/n/nce6e85610862",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-18T11:04:48+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351460293/rectangle_large_type_2_595baf61f62bfae1edaac9b8b366fdd9.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "AIリサーチをExcelに。出典URLと図解が残る奥義",
+    "hashtags": [
+      "Excel",
+      "AI活用",
+      "リサーチ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f32b6e895f44f4220aa9957043419eb442006ce0",
+    "title": "介護施設のシフト、夜勤が特定の人に偏って不満が出る管理者へ ― 無料サンプルシート付き",
+    "url": "https://note.com/tiokaito/n/n23dd65d979aa",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-18T10:59:40+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351456648/rectangle_large_type_2_ff6ea7730f58f8fe2102491bbe286246.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "介護施設のシフト、夜勤が特定の人に偏って不満が出る管理者へ ― 無料サンプルシート付き",
+    "hashtags": [
+      "Excel",
+      "シフト作成",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "146ed6e10d329fb8326b13d44f78c49124fe9713",
+    "title": "日付計算の基本関数3選！DATEDIF・EDATE・WORKDAYを使いこなす",
+    "url": "https://note.com/kknc16002/n/n25b5f082f4b9",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-18T10:57:55+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/347872235/rectangle_large_type_2_d1e6b0e12f5d6980eb22c43af8046a1f.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "日付計算の基本関数3選！DATEDIF・EDATE・WORKDAYを使いこなす",
+    "hashtags": [
+      "Excel",
+      "関数",
+      "日付計算"
+    ],
+    "classified": true
+  },
+  {
+    "id": "378b23d2868dda5e8342f8bd1ab5dbeed4883d4d",
+    "title": "Excelの重複チェックで数が合わない4つの原因｜COUNTIFの数式と確かめ方",
+    "url": "https://note.com/ring_ringo_1111/n/n74871e340be2",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-18T10:55:18+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Excelの重複チェックで数が合わない4つの原因｜COUNTIFの数式と確かめ方",
+    "hashtags": [
+      "Excel",
+      "COUNTIF",
+      "関数"
+    ],
+    "classified": true
+  },
+  {
+    "id": "9ae0bf51ac41dc24672a0ad59cbc673070de943e",
+    "title": "Museと“ビデオ通話”できる「ボイスモード」日本で開始　「爽やかな自転車」など21種の声が選べる",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004175/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-18T10:45:13+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "Museと“ビデオ通話”できる「ボイスモード」日本で開始　「爽やかな自転車」など21種の声が選べる",
+    "hashtags": [
+      "AI",
+      "Muse",
+      "ボイスモード"
+    ],
+    "classified": true
+  },
+  {
+    "id": "d08ce1fd2caa0257ae5b755a601b28daaa6e9f03",
+    "title": "GitHub、プルリクエストに画像・図・グラフなど添付できる「Pull request artifacts」パブリックプレビュー公開",
+    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004172/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-18T10:36:44+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "GitHub、プルリクエストに画像・図・グラフなど添付できる「Pull request artifacts」パブリックプレビュー公開",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "4171b26b7b9374e52068a3754868b9fcc12aca20",
+    "title": "11月の大規模障害、結局何が原因なのか？　5割のIT責任者が「拙速なパッチ」を選ぶ",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news049.html",
+    "source": "ITmedia AI+",
+    "published": "2026-12-18T10:35:00+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "11月の大規模障害、結局何が原因なのか？　5割のIT責任者が「拙速なパッチ」を選ぶ",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "419dbe5041588d7674aad9e210998b864e2466fe",
+    "title": "Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
+    "source": "ITmedia AI+",
+    "published": "2026-12-18T09:00:00+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手",
+    "hashtags": [
+      "Google",
+      "AI",
+      "Markdown"
+    ],
+    "classified": true
+  },
+  {
+    "id": "730813dbaae171015add6b59dd729341a23d03d5",
+    "title": "JEITA、2030年デジタル市場12.1兆ドル予測も　AI投資は「5年スパンで注視」",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html",
+    "source": "ITmedia AI+",
+    "published": "2026-12-18T08:30:00+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "JEITA、2030年デジタル市場12.1兆ドル予測も　AI投資は「5年スパンで注視」",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "a6aaa5984a2e170df6b0ae4a7b04b336b775f249",
+    "title": "なぜ、8割超の非IT部門が技術人材を増やしたのか　Gartnerが分析",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news046.html",
+    "source": "ITmedia エンタープライズ",
+    "published": "2026-12-18T10:35:00+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "なぜ、8割超の非IT部門が技術人材を増やしたのか　Gartnerが分析",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "d93c8aef68cbb445d54c1db9a29ba791b5063d4e",
+    "title": "AI悪用で電気や水道が止まる可能性　「今後60日以内にも」とマイクロソフト社長",
+    "url": "https://ascii.jp/elem/000/004/461/4461350/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-18T10:35:00+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://ascii.jp/img/2026/12/18/4567299/s/cecae606c22bd208.png",
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "AI悪用で電気や水道が止まる可能性　「今後60日以内にも」とマイクロソフト社長",
+    "hashtags": [
+      "Microsoft",
+      "AI",
+      "セキュリティ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "89c66d1dc9a2e3c817bd5ad26f8b279a31f52e3f",
+    "title": "量子ドット有機EL、500Hz駆動、AI映像処理の“盛り盛りモニター”を触ってみたくはないか？",
+    "url": "https://ascii.jp/elem/000/004/460/4460782/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-18T10:30:00+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://ascii.jp/img/2026/12/14/4565374/s/9990d60b56665ce2.png",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "量子ドット有機EL、500Hz駆動、AI映像処理の“盛り盛りモニター”を触ってみたくはないか？",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "12b569f230e0023ec20664cc39a48efef6695aaf",
+    "title": "DVDも再生できる最先端AI内蔵の16型自宅用ノートパソコン＝「FMV A77-L3W」実機レビュー～スペック、使い勝手解説編～",
+    "url": "https://ascii.jp/elem/000/004/461/4461710/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-18T10:00:00+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://ascii.jp/img/2026/12/17/4566559/s/bff2d1a477af6a7b.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "DVDも再生できる最先端AI内蔵の16型自宅用ノートパソコン＝「FMV A77-L3W」実機レビュー～スペック、使い勝手解説編～",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "7e65622af612f1ec7edff59408328bd9e0219f80",
+    "title": "障害福祉現場向けDXアプリ「AI支援さん」、販売代理店（営業パートナー）の募集を開始！【先着5社まで加盟料優遇あり】",
+    "url": "https://ascii.jp/elem/000/004/462/4462140/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-18T09:00:00+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "障害福祉現場向けDXアプリ「AI支援さん」、販売代理店（営業パートナー）の募集を開始！【先着5社まで加盟料優遇あり】",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "fcebc480ef7c9a84fba5d7b6b85af1ef38b206f7",
+    "title": "「薬屋のひとりごと」に批判の声高まる〜「遊郭を批判する視点が無い」「中国からの文化盗用」（日本語限定収録）",
+    "url": "https://posfie.com/@OOEDO4/p/ZvGzl0Y",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-18T00:07:25+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「薬屋のひとりごと」に批判の声高まる〜「遊郭を批判する視点が無い」「中国からの文化盗用」（日本語限定収録）",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "277c3acc4d9d343f2922183e861ea73ceac496c7",
+    "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
+    "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-18T01:29:41+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "34b522b6e5e53141135a85a5ca10abbc4a0ae145",
+    "title": "e2e を選ぶ理由 ── 成り立ち・コンセプト・Playwright との違いから整理する｜Hideaki Isono",
+    "url": "https://note.com/hideaki_isono/n/n1ac7f7496349",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-17T12:29:04+09:00",
+    "published_display": "2026/12/17 Thu",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "e2e を選ぶ理由 ── 成り立ち・コンセプト・Playwright との違いから整理する｜Hideaki Isono",
+    "hashtags": [],
+    "classified": true
   }
 ]
