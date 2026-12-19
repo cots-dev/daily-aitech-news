@@ -1114,5 +1114,549 @@
       "AI"
     ],
     "classified": true
+  },
+  {
+    "id": "d728cdad861c62fc1d30b8f3f46a95261e9a3813",
+    "title": "「ChatGPT」がスマホのカメラ越しに周りを見て助言 ～「GPT-Live-1.2」が登場／“聞く・話す”だけでなく“見る”まで同時にこなす全二重の音声モデル",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2166279.html",
+    "source": "窓の杜",
+    "published": "2026-12-19T10:10:00+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "「ChatGPT」がスマホのカメラ越しに周りを見て助言 ～「GPT-Live-1.2」が登場／“聞く・話す”だけでなく“見る”まで同時にこなす全二重の音声モデル",
+    "hashtags": [
+      "ChatGPT",
+      "OpenAI",
+      "GPTLive"
+    ],
+    "classified": true
+  },
+  {
+    "id": "7cdbe54c8c343bf7d5f1efe20d539722843db81a",
+    "title": "【本日限定】『ヴィンランド・サガ』『生徒会にも穴はある！』など50％還元！Amazon「マンガ年末7DAYS祭」／『火の鳥』『スキップとローファー』『ダンジョン飯』『ワンダンス』など1,000冊以上が実質半額【Book Watch/セール情報】",
+    "url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2166284.html",
+    "source": "窓の杜",
+    "published": "2026-12-19T09:42:52+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【本日限定】『ヴィンランド・サガ』『生徒会にも穴はある！』など50％還元！Amazon「マンガ年末7DAYS祭」／『火の鳥』『スキップとローファー』『ダンジョン飯』『ワンダンス』など1,000冊以上が実質半額【Book Watch/セール情報】",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "9eac09fc5e67e32a042e63d4c5834cce356d751b",
+    "title": "【本日みつけたお買い得品】5万5千円値下がり。ASUSの16型Arm版Windowsノートが10万4,800円",
+    "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166283.html",
+    "source": "PC Watch",
+    "published": "2026-12-19T09:37:22+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【本日みつけたお買い得品】5万5千円値下がり。ASUSの16型Arm版Windowsノートが10万4,800円",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "a28e43aea4f51a25821f91bda8c896f4139b92e2",
+    "title": "pandasとSQLiteで複数Excelの二重集計を防ぐ取り込み設計と実装例",
+    "url": "https://qiita.com/takumi_engineer/items/11df1f80ea044f936ae4",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-19T09:00:17+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "pandasとSQLiteで複数Excelの二重集計を防ぐ取り込み設計と実装例",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "9d78e6973b341807b62c2054889cd01ec61b4779",
+    "title": "2026/12/19、調べた言葉は、☆パーソントリップ調査等。音読した記事を読んで、「過去問…」等。",
+    "url": "https://note.com/royal_boar4731/n/n5b518f297910",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-19T10:48:08+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351974879/rectangle_large_type_2_9fb6a0d37b97a5f9844b36849ee9bda7.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "2026/12/19、調べた言葉は、☆パーソントリップ調査等。音読した記事を読んで、「過去問…」等。",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "167c11cd1f3e6ee918dd7edac1ec33992c3a0ef8",
+    "title": "【AIコラム：エッセイ】第７９回：AIがインターネットにだまされる時代？便利なAIエージェントに潜む新たな危険。",
+    "url": "https://note.com/igoshi_walker/n/ne2a21377b60a",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-19T10:37:44+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351979491/rectangle_large_type_2_7bc9b69e756780b2b1fbddb4de60c6ab.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【AIコラム：エッセイ】第７９回：AIがインターネットにだまされる時代？便利なAIエージェントに潜む新たな危険。",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "b4dcae50491884fcd7fac4e453a92f220b6af4ca",
+    "title": "【AI】AICPA（米国公認会計士協会）の公開誌が教えるAI実務効率化",
+    "url": "https://note.com/dsdean/n/n0e78b5d685b9",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-19T10:31:49+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351976244/rectangle_large_type_2_d9104f859842ff6f4c66b6dcb723ca3f.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "【AI】AICPA（米国公認会計士協会）の公開誌が教えるAI実務効率化",
+    "hashtags": [
+      "生成AI",
+      "業務効率化",
+      "Copilot"
+    ],
+    "classified": true
+  },
+  {
+    "id": "13f73eaa4995417cc096683b65e4235fc51978c9",
+    "title": "AI六人衆 第17話｜物差しは、一つに固定する",
+    "url": "https://note.com/poc3380/n/nc5a61f100979",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-19T10:24:15+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351975534/rectangle_large_type_2_0ecaddf228b97099ee8c5a5079ede44f.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AI六人衆 第17話｜物差しは、一つに固定する",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "008542edf044b85d40e6c7062fac421fc699dd8e",
+    "title": "催促メールを角を立てずに書く、Copilotの型",
+    "url": "https://note.com/saeki_takumi/n/n9d9a0a40b966",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-19T10:22:58+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351974742/rectangle_large_type_2_8185783a7d84604ba06dcf2eeba6d716.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "催促メールを角を立てずに書く、Copilotの型",
+    "hashtags": [
+      "Copilot",
+      "プロンプト",
+      "メール"
+    ],
+    "classified": true
+  },
+  {
+    "id": "ef46ed97e656fb3d028149849bcda19a0d8b83ff",
+    "title": "AI六人衆 第16話｜小さな数字を、軽く見ない",
+    "url": "https://note.com/poc3380/n/nf47bd8903e06",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-19T10:21:13+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351974066/rectangle_large_type_2_ad9a61deed2c2ea73e68ec36aab00589.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AI六人衆 第16話｜小さな数字を、軽く見ない",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "da925974a1e7337ec4fcee7e53eb4140b5d38dba",
+    "title": "はじめまして、冴木 巧です｜著書とテンプレート集のご案内",
+    "url": "https://note.com/saeki_takumi/n/n04a21745f11c",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-19T10:20:45+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351972192/rectangle_large_type_2_d8224b71f699786083c91611ff0844d5.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "はじめまして、冴木 巧です｜著書とテンプレート集のご案内",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "2801db74037d23e3dff118b78169eab0fc030409",
+    "title": "AI六人衆 第15話｜言い換えでは、仕事にならない",
+    "url": "https://note.com/poc3380/n/n414d07ff95dc",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-19T10:18:25+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351972828/rectangle_large_type_2_b21459263d6de2ad071a2509966b6431.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AI六人衆 第15話｜言い換えでは、仕事にならない",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "fe94cc3a1b182d6568f2b44aaf856d31b88338c5",
+    "title": "Copilotに「数字の見直し」を任せてみたら、予実算管理の手間が減った話",
+    "url": "https://note.com/rich_marten7076/n/nfa8694d303a7",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-19T09:33:25+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/345496296/rectangle_large_type_2_c6eed06c27dc21ec633a180d613151ab.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "Copilotに「数字の見直し」を任せてみたら、予実算管理の手間が減った話",
+    "hashtags": [
+      "Copilot",
+      "予実管理",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "6fb68ed2e98521fa28ade6ecbcb96d61af2af326",
+    "title": "【第37話】鏡の中の欲望！薫の本音があらわに！？",
+    "url": "https://note.com/nakamin_sosui/n/neb053b7700d8",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-19T09:18:35+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351908796/rectangle_large_type_2_7f17d9e79729328f948cefd45f75c84f.jpg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【第37話】鏡の中の欲望！薫の本音があらわに！？",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "67d2b50af96885e9f20f40b613a1863c3e78e946",
+    "title": "家計の見直しをAIと一緒にやる｜金額の合計だけ入れて、ムダを見つける手順",
+    "url": "https://note.com/brisk_spirea382/n/ncbb8c5484e03",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-19T11:06:18+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "家計の見直しをAIと一緒にやる｜金額の合計だけ入れて、ムダを見つける手順",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "0a3b74650965ea71a6a7468c1e65f5097bb01bd1",
+    "title": "就業規則、AI下読みで当たりをつける裏技【テンプレ付】",
+    "url": "https://note.com/bold_oxalis9933/n/n02aa785064f7",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-19T11:05:56+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351991102/rectangle_large_type_2_0c7077bf3ba5970c7b991ac2acaae48b.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "就業規則、AI下読みで当たりをつける裏技【テンプレ付】",
+    "hashtags": [
+      "プロンプト",
+      "就業規則",
+      "生成AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "d262dfc4b994f78c4f072350273f00849381db11",
+    "title": "104_【AI自動化の動画で時間とトークンを溶かす人へ】AI20体・8ツールの入出力と「誰が線をつないでいるか」を丸ごと解剖して残った、0円の2本線",
+    "url": "https://note.com/nyandaka/n/nd15f691fc032",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-19T11:01:39+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351895566/rectangle_large_type_2_be98cdac058881a0bfe56922e538f00c.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "104_【AI自動化の動画で時間とトークンを溶かす人へ】AI20体・8ツールの入出力と「誰が線をつないでいるか」を丸ごと解剖して残った、0円の2本線",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "5526ee7789009675305e0a83c4f47a518afc1c32",
+    "title": "プレゼン資料の構成、AIにどう頼む？そのまま使える頼み方5つと、見せる前のチェック4つ",
+    "url": "https://note.com/nika_56/n/nb679bbc64206",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-19T11:00:46+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351991665/rectangle_large_type_2_d9f899cfc6bdfdb227c20c01a887fcb6.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "プレゼン資料の構成、AIにどう頼む？そのまま使える頼み方5つと、見せる前のチェック4つ",
+    "hashtags": [
+      "プロンプト",
+      "プレゼン",
+      "生成AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "ce2367a41f77ad223432f186167dc6ee25cec525",
+    "title": "生成AIスクールの料金、総額だけで比べると見誤る理由",
+    "url": "https://note.com/sukimania_skill/n/n0b4d392ff0dd",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-19T11:00:32+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351991885/rectangle_large_type_2_dcbf8cb789fac086a4d55bf353701f1c.jpg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "生成AIスクールの料金、総額だけで比べると見誤る理由",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "f517d0b2275e1e0d6ef079ccfc4a3cac99932514",
+    "title": "「ご検討状況はいかがでしょうか」だけの催促は返事が来ない｜相手が答えやすい一文を足すChatGPTプロンプトの型",
+    "url": "https://note.com/yamamoto_aiwork/n/n38a6ce27fc30",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-19T10:59:20+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "「ご検討状況はいかがでしょうか」だけの催促は返事が来ない｜相手が答えやすい一文を足すChatGPTプロンプトの型",
+    "hashtags": [
+      "ChatGPT",
+      "プロンプト",
+      "メール"
+    ],
+    "classified": true
+  },
+  {
+    "id": "0ecb637eb932c41f0fbf51f2e2aef0da71698b54",
+    "title": "【完全保存版】仕事が速くなるAIへの頼み方の型｜条件3つを添えるだけで返ってくるものが変わる",
+    "url": "https://note.com/adviser_suke/n/n79ead9dac0ac",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-19T10:56:31+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351989939/rectangle_large_type_2_a5d28cecbb5b36cee8c7135da41d4b38.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "【完全保存版】仕事が速くなるAIへの頼み方の型｜条件3つを添えるだけで返ってくるものが変わる",
+    "hashtags": [
+      "プロンプト",
+      "生成AI",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "be3091a074d51ad7e40f5d8ecfa7e2fe886b125f",
+    "title": "複数のAIで作業すると記憶が引き継がれない。共有フォルダを1つ置いてみる",
+    "url": "https://note.com/johono_kobeya/n/n34ff816514ea",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-19T10:53:45+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351988050/rectangle_large_type_2_1b42e887a43e592b0c844c253b3ecb71.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "複数のAIで作業すると記憶が引き継がれない。共有フォルダを1つ置いてみる",
+    "hashtags": [
+      "生成AI",
+      "AI活用",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "22f7d8574b6f0aa86310330104462314fde3bae3",
+    "title": "【自動化】請求書を送ったあと、宛名が気になって開き直さない月末｜見直しを増やす話ではありません",
+    "url": "https://note.com/snsshuekilab/n/n8c0790c4978c",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-19T11:02:42+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351992301/rectangle_large_type_2_fd34f6f0acc5636ae11e7bc261b3f876.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【自動化】請求書を送ったあと、宛名が気になって開き直さない月末｜見直しを増やす話ではありません",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "299dbb79b2df446effeec99cea35f90bb5a02603",
+    "title": "2027年の振替休日は3月22日の1日だけ｜Excelで自動判定する式と5月6日の勘違い",
+    "url": "https://note.com/ring_ringo_1111/n/n50b7bbc985f3",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-19T11:02:20+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "2027年の振替休日は3月22日の1日だけ｜Excelで自動判定する式と5月6日の勘違い",
+    "hashtags": [
+      "Excel",
+      "Excel関数",
+      "振替休日"
+    ],
+    "classified": true
+  },
+  {
+    "id": "9bb12aef20d0974ee3550b338b4e770d98a1c0dc",
+    "title": "練習用Excel付き】関数を覚えなくてもOK！ChatGPTにExcelの数式を作ってもらう方法5選",
+    "url": "https://note.com/shigoto_jitan/n/nc858217ba421",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-19T11:00:45+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351990645/rectangle_large_type_2_d11531124c0985fa73aa180cb2f2bf4d.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "練習用Excel付き】関数を覚えなくてもOK！ChatGPTにExcelの数式を作ってもらう方法5選",
+    "hashtags": [
+      "Excel",
+      "ChatGPT",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "552f9dc70722cba96ef0bb76d74d7906d991274d",
+    "title": "Excel関数を組み合わせる最初の一歩、IFの置き場所",
+    "url": "https://note.com/sane_alpaca7246/n/n75b820c07745",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-19T11:00:11+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351991064/rectangle_large_type_2_366352f8c16cac49684243664342099b.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Excel関数を組み合わせる最初の一歩、IFの置き場所",
+    "hashtags": [
+      "Excel",
+      "IF関数",
+      "Excel関数"
+    ],
+    "classified": true
+  },
+  {
+    "id": "301e3b4bcdd952d79789b6a88fe9b35857a0bcf7",
+    "title": "複数シートの合計を一発で出す「3D集計（串刺し集計）」の方法",
+    "url": "https://note.com/kknc16002/n/nc4394e3bc350",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-19T10:58:42+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/347875365/rectangle_large_type_2_18983c3f0dd3e15d8c0198f654764f75.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "複数シートの合計を一発で出す「3D集計（串刺し集計）」の方法",
+    "hashtags": [
+      "Excel",
+      "3D集計",
+      "串刺し集計"
+    ],
+    "classified": true
+  },
+  {
+    "id": "e783eb23045f18be4dce4c8bf4d350f79a0941fc",
+    "title": "飲食店の原価率は税込・税抜どっち？ 売価1,100円で30％の目標を見誤る例",
+    "url": "https://note.com/digiforme/n/n470ec8985f34",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-19T10:56:25+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "飲食店の原価率は税込・税抜どっち？ 売価1,100円で30％の目標を見誤る例",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "3dd95871ff02bdc5de5060c1cf08726bc152c2ac",
+    "title": "出荷予測Basic お試し版。サンプルデータで予測結果の見え方を確認できます",
+    "url": "https://note.com/demand_works/n/n830bca2f9773",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-19T10:49:29+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351983335/rectangle_large_type_2_ac8d1199e54f1454eb290198d2b25f69.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "出荷予測Basic お試し版。サンプルデータで予測結果の見え方を確認できます",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "12a4d89582f05f1c3f262de747bca267d68f52ea",
+    "title": "AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、管理ツール「エアトレ.tool」の画面を刷新。予約一覧からカルテへの音声吹き込み、役割別ホーム、AI分析「MAI」に対応",
+    "url": "https://ascii.jp/elem/000/004/462/4462520/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-18T22:54:25+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、管理ツール「エアトレ.tool」の画面を刷新。予約一覧からカルテへの音声吹き込み、役割別ホーム、AI分析「MAI」に対応",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "d68b7ad1f4c1d1dc7785814ab1cc9c7ee38bbee0",
+    "title": "AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、写真を送るだけでアドバイスが届く「写真相談」と最大60秒の自動文字起こし「音声メモ」を搭載",
+    "url": "https://ascii.jp/elem/000/004/462/4462521/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-18T22:20:51+09:00",
+    "published_display": "2026/12/18 Fri",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、写真を送るだけでアドバイスが届く「写真相談」と最大60秒の自動文字起こし「音声メモ」を搭載",
+    "hashtags": [],
+    "classified": true
   }
 ]
