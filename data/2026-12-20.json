@@ -806,5 +806,498 @@
     "title_ja": "SEKAI NO OWARI Fukase×オモコロ永田　緊急対談 | オモコロ",
     "hashtags": [],
     "classified": true
+  },
+  {
+    "id": "3ecbf5e9b93cddddce498f87b1e19e45e3417761",
+    "title": "Google、ローカルAI向け推論ランタイムを強化、NPUによる大幅な省電力化、GPUによる1.6倍の高速化など／「Gemma 4」で利用可能、NVIDIAのGPU、Apple/Intelの内蔵NPUに対応",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2166280.html",
+    "source": "窓の杜",
+    "published": "2026-12-20T09:30:00+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "Google、ローカルAI向け推論ランタイムを強化、NPUによる大幅な省電力化、GPUによる1.6倍の高速化など／「Gemma 4」で利用可能、NVIDIAのGPU、Apple/Intelの内蔵NPUに対応",
+    "hashtags": [
+      "Google",
+      "Gemma",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "b75144d3894932e39a16de6f1d4410b4784e971f",
+    "title": "AIを使いこなしたい父。すべては業務効率化から始まった。",
+    "url": "https://note.com/witty_clam3417/n/n8409486f8108",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-20T10:41:06+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/352512864/rectangle_large_type_2_10c0fae58b689a256122d013835f3777.jpg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AIを使いこなしたい父。すべては業務効率化から始まった。",
+    "hashtags": [
+      "Copilot",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "87fe6c609c932229f2a22cfba6dca26a3a8792c6",
+    "title": "自分用エージェントを作ったら、まず「自分のメール」を読ませるな——相棒育成、最初の実験",
+    "url": "https://note.com/azarashi_studio/n/n8ff7f64556f4",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-20T10:28:42+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "自分用エージェントを作ったら、まず「自分のメール」を読ませるな——相棒育成、最初の実験",
+    "hashtags": [
+      "AIエージェント",
+      "メール",
+      "Copilot"
+    ],
+    "classified": true
+  },
+  {
+    "id": "7bdb00c2ae230688c1ec987d2c8899da390bb42f",
+    "title": "島津家久の旅日記に登場する生の明智光秀",
+    "url": "https://note.com/novel_fowl7142/n/ndbba78252f72",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-20T10:09:55+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/352414902/rectangle_large_type_2_09d91c761f3c900c1353b402112fa893.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "島津家久の旅日記に登場する生の明智光秀",
+    "hashtags": [
+      "歴史",
+      "明智光秀"
+    ],
+    "classified": true
+  },
+  {
+    "id": "b1fb23098d1ba1a5277cdbf49f4d37cabc576797",
+    "title": "【AIコラム：エッセイ】第８０回：AIの同時通訳が進化中！外国語を話せなくても世界と会話できる時代へ。",
+    "url": "https://note.com/igoshi_walker/n/nbe45600ccc50",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-20T10:00:55+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/352491500/rectangle_large_type_2_e213cddefe855059a587374ee5dba568.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【AIコラム：エッセイ】第８０回：AIの同時通訳が進化中！外国語を話せなくても世界と会話できる時代へ。",
+    "hashtags": [
+      "AI",
+      "同時通訳"
+    ],
+    "classified": true
+  },
+  {
+    "id": "1219b449cbcc92e12c8e957e87a517d544490409",
+    "title": "GitHub Copilotアプリの『MCP Apps』で、チャートやPRフォームを会話の中で触れるようになった｜仕事で変わる確認の場面と、外部UIを承認する前の注意点",
+    "url": "https://note.com/rich_beetle2354/n/n532093fc1f97",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-20T09:54:14+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/352484422/rectangle_large_type_2_eb1035c2aedcee35e52720a146d5e730.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "GitHub Copilotアプリの『MCP Apps』で、チャートやPRフォームを会話の中で触れるようになった｜仕事で変わる確認の場面と、外部UIを承認する前の注意点",
+    "hashtags": [
+      "GitHubCopilot",
+      "開発"
+    ],
+    "classified": true
+  },
+  {
+    "id": "0452540f317c0876295bb46911c3ceaa111c191d",
+    "title": "【Copilot×Outlook】朝の未読メールを片づける5つのプロンプト｜要約から返信の下書きまでコピペで",
+    "url": "https://note.com/masa_ai_work/n/nd0d92d8f64c0",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-20T09:27:39+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/352466460/rectangle_large_type_2_8c2b70d1bf4af5f0d60b2c1d9a657436.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "【Copilot×Outlook】朝の未読メールを片づける5つのプロンプト｜要約から返信の下書きまでコピペで",
+    "hashtags": [
+      "Copilot",
+      "Outlook",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "9bd20f7df73222b82ebfeadd1daa8da0f3a5202e",
+    "title": "チビと学ぶCopilot創作教室 第22回4コマ漫画のキャラクターを同じ顔で描き続ける方法",
+    "url": "https://note.com/yukio_ohba/n/nbf8f20be53d1",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-20T09:27:08+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/352475709/rectangle_large_type_2_bfd61b74d3a149d0b65684e884f864ce.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "チビと学ぶCopilot創作教室 第22回4コマ漫画のキャラクターを同じ顔で描き続ける方法",
+    "hashtags": [
+      "Copilot",
+      "イラスト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "7f41179b6d07a7e5d299d8b6539a2878a74e5f43",
+    "title": "ChatGPT や Gemini から人が来るブログにするためにやったこと｜AI からの訪問は約2か月で173回",
+    "url": "https://note.com/m602dev_sns/n/n15a46e0c75d8",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-20T08:58:26+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/352463821/rectangle_large_type_2_ccd29864ea1374abd0966275fd80ae94.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "ChatGPT や Gemini から人が来るブログにするためにやったこと｜AI からの訪問は約2か月で173回",
+    "hashtags": [
+      "ChatGPT",
+      "Gemini",
+      "ブログ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "3cfaf52348cc0667b7ad42aed8f953fcd9bd4a7c",
+    "title": "ChatGPTに何を聞けばいい？初心者でもすぐ使える便利な指示文5選",
+    "url": "https://note.com/riri_ai_lab/n/n086bd3b14f76",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-20T10:54:21+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/352518453/rectangle_large_type_2_c9eb37d559748aa2ded502baf6458d65.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "ChatGPTに何を聞けばいい？初心者でもすぐ使える便利な指示文5選",
+    "hashtags": [
+      "ChatGPT",
+      "プロンプト",
+      "生成AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "20a6895045defe2abaddf990c119d972e26242a7",
+    "title": "同じ質問でAIの答えが毎回ちがうときは？ 「作り直し」と「書き換え」の使い分け",
+    "url": "https://note.com/dear_ivy7943/n/n72f6d7f8c79a",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-20T10:52:36+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/342353117/rectangle_large_type_2_2b5935cf4d679791a87ddbd6f4ee2c2a.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "同じ質問でAIの答えが毎回ちがうときは？ 「作り直し」と「書き換え」の使い分け",
+    "hashtags": [
+      "ChatGPT",
+      "プロンプト",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "fe6de843873509e084bed1169fe7799ca6375378",
+    "title": "AIの会社が初めてのKindle本を出しました。人間に頼んだのは「2つだけ」です",
+    "url": "https://note.com/aishachoshitsu/n/na1ecced83c70",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-20T10:51:59+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AIの会社が初めてのKindle本を出しました。人間に頼んだのは「2つだけ」です",
+    "hashtags": [
+      "Kindle",
+      "電子書籍"
+    ],
+    "classified": true
+  },
+  {
+    "id": "b5a8357042527f6dff4d9e6a1bb13e7ddaaed185",
+    "title": "Claude Codeのプロンプトで「合格条件」を3行書かせる｜毎朝の改修で、条件そのものに穴があった5つの例と、先に書かせる依頼文",
+    "url": "https://note.com/webproductionlab/n/n5662333a11a3",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-20T10:50:16+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/352517050/rectangle_large_type_2_7364c03af0092327f44cfda1ec9ed167.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Claude Codeのプロンプトで「合格条件」を3行書かせる｜毎朝の改修で、条件そのものに穴があった5つの例と、先に書かせる依頼文",
+    "hashtags": [
+      "ClaudeCode",
+      "プログラミング"
+    ],
+    "classified": true
+  },
+  {
+    "id": "97854d595f0e7311bd994fd0db572f89dc5db72a",
+    "title": "ブックマークされない投稿は、読んで終わってる。自分の投稿を1つ貼れば、足りない一文が分かります｜診断プロンプト付き",
+    "url": "https://note.com/monyako_2/n/n365a825729bb",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-20T10:49:57+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/352513651/rectangle_large_type_2_066b60491f862349d1ef51e8926a27d3.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "ブックマークされない投稿は、読んで終わってる。自分の投稿を1つ貼れば、足りない一文が分かります｜診断プロンプト付き",
+    "hashtags": [
+      "プロンプト",
+      "AI活用",
+      "文章作成"
+    ],
+    "classified": true
+  },
+  {
+    "id": "d5c88c5fd530bf8a2480e5578d9c95a7252f6c6e",
+    "title": "AIに献立のたたき台を作ってもらうときの渡し方（コピペ可）",
+    "url": "https://note.com/yo_kawauso/n/n1b57405d52bd",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-20T10:49:29+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/352424740/rectangle_large_type_2_ed8edbdf535b458ad7976736c40594bd.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AIに献立のたたき台を作ってもらうときの渡し方（コピペ可）",
+    "hashtags": [
+      "AI",
+      "献立"
+    ],
+    "classified": true
+  },
+  {
+    "id": "fb20b85e6268081cb3de2c21693d2dfed632b62b",
+    "title": "Excel民のGoogle二刀流 #09｜同じURLを取りに行く。Power QueryとGASの動きの違い",
+    "url": "https://note.com/blue_at81/n/n0be550bc84dc",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-20T10:54:23+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/352518857/rectangle_large_type_2_940246906220699b34496bffb4abafc6.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Excel民のGoogle二刀流 #09｜同じURLを取りに行く。Power QueryとGASの動きの違い",
+    "hashtags": [
+      "Excel",
+      "PowerQuery",
+      "GAS"
+    ],
+    "classified": true
+  },
+  {
+    "id": "69ef89547e860362ec78d2966a70892c2b403a72",
+    "title": "【2027年】お正月にお金を使いすぎないために。年末にやっておきたい家計管理5つのこと",
+    "url": "https://note.com/sirius20_/n/n307df6640a7e",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-20T10:53:08+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/352517172/rectangle_large_type_2_2165d65668f529f1988b36d9733ca0a0.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【2027年】お正月にお金を使いすぎないために。年末にやっておきたい家計管理5つのこと",
+    "hashtags": [
+      "Excel",
+      "家計簿"
+    ],
+    "classified": true
+  },
+  {
+    "id": "e6c86fdf24b0c55d78ffe129f538551c8ae55baa",
+    "title": "確定申告の売上集計が面倒な人へ。無料のExcelサンプルを作りました",
+    "url": "https://note.com/nexora_shushi/n/nc75c02b99a07",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-20T10:49:26+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "確定申告の売上集計が面倒な人へ。無料のExcelサンプルを作りました",
+    "hashtags": [
+      "Excel",
+      "確定申告",
+      "経理"
+    ],
+    "classified": true
+  },
+  {
+    "id": "0514684c7fc37eb9f6e30a6a40631624eb35392c",
+    "title": "上級編では何を学ぶ？｜エクセルで作る、ほかの人が使う表と、毎月の作業を自動にする表",
+    "url": "https://note.com/silence_lens_/n/n519013f069da",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-20T10:48:32+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/348352511/rectangle_large_type_2_3cf87b6f89d57abd775f7eaec30819fe.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "上級編では何を学ぶ？｜エクセルで作る、ほかの人が使う表と、毎月の作業を自動にする表",
+    "hashtags": [
+      "Excel",
+      "業務効率化",
+      "自動化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "96bde5d1c55f588a587dbe996585d482b5116f0c",
+    "title": "【Excel配布】扶養内パートの「年収の壁」年末チェック｜累計給与と残りシフトで、最後のシフト確定前に超過リスクを見つける",
+    "url": "https://note.com/genba_kanri_ai/n/n5f016f2b3f38",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-20T10:48:24+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/352464806/rectangle_large_type_2_08989ff95b82d51181b0eb8113688052.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "【Excel配布】扶養内パートの「年収の壁」年末チェック｜累計給与と残りシフトで、最後のシフト確定前に超過リスクを見つける",
+    "hashtags": [
+      "Excel",
+      "年収の壁",
+      "給与計算"
+    ],
+    "classified": true
+  },
+  {
+    "id": "8a0a6254b365dc36b496049531445c065c4983e5",
+    "title": "経理・事務のAI活用｜領収書16枚の転記で金額ミス1件が0件に。そのまま使える指示文とチェックリスト",
+    "url": "https://note.com/jimu_kensho_ai/n/naae936e895a3",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-20T10:47:16+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/352515038/rectangle_large_type_2_b4c8cdd6f527b4b1e574900c8a85d1f9.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "経理・事務のAI活用｜領収書16枚の転記で金額ミス1件が0件に。そのまま使える指示文とチェックリスト",
+    "hashtags": [
+      "Excel",
+      "経理",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "c691e607b45d0498944eca4ebb1055e1a484d7c9",
+    "title": "消費税の8%と10%が混ざる売上の記録、つまずく3つのポイント",
+    "url": "https://note.com/hitoribiztools/n/n1b3bcd6283e7",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-20T10:47:06+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/352513312/rectangle_large_type_2_5b928e1096207bd4c61ada9413c95d01.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "消費税の8%と10%が混ざる売上の記録、つまずく3つのポイント",
+    "hashtags": [
+      "Excel",
+      "経理",
+      "消費税"
+    ],
+    "classified": true
+  },
+  {
+    "id": "deaa4d5a6b3ef50b51e5f93457d293c7d572e13d",
+    "title": "次期WindowsではBIOSでのブートのサポートを削除　Hyper-Vの第1世代仮想マシンでは注意が必要となる",
+    "url": "https://ascii.jp/elem/000/004/462/4462562/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-20T10:00:00+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": "https://ascii.jp/img/2026/12/20/4567956/s/4090fa8edac112c7.png",
+    "excluded": false,
+    "tags": [
+      "news",
+      "windows"
+    ],
+    "howto": false,
+    "title_ja": "次期WindowsではBIOSでのブートのサポートを削除 Hyper-Vの第1世代仮想マシンでは注意が必要となる",
+    "hashtags": [
+      "Windows11",
+      "HyperV",
+      "Windows"
+    ],
+    "classified": true
+  },
+  {
+    "id": "832cf826c52c2395e7124cb08aac8ea000974f2a",
+    "title": "知識差で価値を出す仕事がAIにとって代わられ、経験や人間関係、思考力が重要になった結果、夜型やリモートが不利になってきている - きしだのHatena",
+    "url": "https://nowokay.hatenablog.com/entry/2026/12/20/003534",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-20T02:57:59+09:00",
+    "published_display": "2026/12/20 Sun",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "知識差で価値を出す仕事がAIにとって代わられ、経験や人間関係、思考力が重要になった結果、夜型やリモートが不利になってきている - きしだのHatena",
+    "hashtags": [
+      "AI",
+      "働き方"
+    ],
+    "classified": true
+  },
+  {
+    "id": "278b0c35bb3d113f5a50a8f11a29dc2bf4ab88a1",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-19T12:25:14+09:00",
+    "published_display": "2026/12/19 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "ChatGPTにおけるインテリジェントUIの構築方法",
+    "hashtags": [
+      "ChatGPT",
+      "UI"
+    ],
+    "classified": true
   }
 ]
