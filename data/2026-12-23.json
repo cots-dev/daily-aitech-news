@@ -1426,5 +1426,591 @@
       "マルウェア"
     ],
     "classified": true
+  },
+  {
+    "id": "118790f1d5d39d483a019a4a2bdf7334a0a23763",
+    "title": "「LM Studio Bionic」にiOSアプリ ～自分のローカルエージェントをiPhone/iPadから指揮／単体でも「Apple Intelligence」が使えるAIチャットアプリとして利用可能",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2167136.html",
+    "source": "窓の杜",
+    "published": "2026-12-23T10:50:00+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "「LM Studio Bionic」にiOSアプリ ～自分のローカルエージェントをiPhone/iPadから指揮／単体でも「Apple Intelligence」が使えるAIチャットアプリとして利用可能",
+    "hashtags": [
+      "AI",
+      "LMStudio",
+      "iOS"
+    ],
+    "classified": true
+  },
+  {
+    "id": "9bb5aeab873ab47ab428f576900ebc21dface955",
+    "title": "エレコムの大玉トラックボール「HUGE」が4,490円から！Amazonでセール中【本日みつけたお買い得情報】",
+    "url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2167154.html",
+    "source": "窓の杜",
+    "published": "2026-12-23T10:08:32+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "エレコムの大玉トラックボール「HUGE」が4,490円から！Amazonでセール中【本日みつけたお買い得情報】",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "c43bf4677c8a480c008e3d55058465186742eb5d",
+    "title": "年末年始は大迫力で動画を楽しもう！Ankerのプロジェクター「Nebula」がAmazonでセール中【本日みつけたお買い得情報】",
+    "url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2167149.html",
+    "source": "窓の杜",
+    "published": "2026-12-23T09:54:12+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "年末年始は大迫力で動画を楽しもう！Ankerのプロジェクター「Nebula」がAmazonでセール中【本日みつけたお買い得情報】",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "2fd14559edb781d312d9341ae93c876de5c7d24d",
+    "title": "国産ファイル暗号化ソフト「アタッシェケース5」が正式版に ～耐量子暗号、脱PPAPなどの新要素／「.NET 10」ベースでWindows/macOSの両方に対応",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2166775.html",
+    "source": "窓の杜",
+    "published": "2026-12-23T09:44:00+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news",
+      "windows"
+    ],
+    "howto": false,
+    "title_ja": "国産ファイル暗号化ソフト「アタッシェケース5」が正式版に ～耐量子暗号、脱PPAPなどの新要素／「.NET 10」ベースでWindows/macOSの両方に対応",
+    "hashtags": [
+      "アタッシェケース",
+      "セキュリティ",
+      "Windows"
+    ],
+    "classified": true
+  },
+  {
+    "id": "5a79d0dbf64cbfc7d89d4105730db5b8b4ba93b5",
+    "title": "約1.38kgでRTX 5060搭載の14型クリエイター向けノート「DAIV Z4」",
+    "url": "https://pc.watch.impress.co.jp/docs/news/2167138.html",
+    "source": "PC Watch",
+    "published": "2026-12-23T11:00:00+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "約1.38kgでRTX 5060搭載の14型クリエイター向けノート「DAIV Z4」",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "81515f13d7f50e4f9d14b5a29851fa6087c8caac",
+    "title": "Excelでバーコードが壊れる理由と、テキスト固定の.xlsxを自前で書く方法",
+    "url": "https://qiita.com/kengocardistry/items/8413c3429e0c896e54c0",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-23T10:50:53+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Excelでバーコードが壊れる理由と、テキスト固定の.xlsxを自前で書く方法",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "35e2f6137d0897d457dcc4185aa609fe9b6ec11a",
+    "title": "【特別編】軍師たちのクリスマスデート対決！！",
+    "url": "https://note.com/nakamin_sosui/n/n1308431b112d",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-23T12:06:56+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/353617085/rectangle_large_type_2_f57cab358a3a29c8cfbae8e3fc0c2ccb.jpg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【特別編】軍師たちのクリスマスデート対決！！",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "a519741b235bb3c3c6a46a1e7f6b8fc0fcb22483",
+    "title": "Copilot Chatの使い方｜会社員が仕事で使うための基本と活用例【2026年版】",
+    "url": "https://note.com/tadano_panda_ai/n/na5519594dc59",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-23T12:05:40+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/350509762/rectangle_large_type_2_f657f1c13a9221932698b0d02c223e97.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "Copilot Chatの使い方｜会社員が仕事で使うための基本と活用例【2026年版】",
+    "hashtags": [
+      "Copilot",
+      "生成AI",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "3a6c483e4322675074ec7f63e0e75ce1115a651b",
+    "title": "🌈 仕事が劇的に変わる！Microsoft 365 Copilot完全活用ガイド｜初心者でも明日から使えるAI仕事術",
+    "url": "https://note.com/itshenkikan/n/nf98f7587cf9d",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-23T11:50:44+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/354198710/rectangle_large_type_2_b82ca68bb872d0612d3af8bdc781c280.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "🌈 仕事が劇的に変わる！Microsoft 365 Copilot完全活用ガイド｜初心者でも明日から使えるAI仕事術",
+    "hashtags": [
+      "Copilot",
+      "Microsoft365",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "99055174d360fd565f85d5aac80a3c60de7ea6a6",
+    "title": "AIのレビュー、どれを信じていいか迷う方へ。CopilotとGeminiに指摘を見せ合わせるクロスレビュー",
+    "url": "https://note.com/teijidekaeritai/n/n2880b904faaa",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-23T11:49:02+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/354198076/rectangle_large_type_2_efafd98ff8c3e988d9907016229e65ef.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "AIのレビュー、どれを信じていいか迷う方へ。CopilotとGeminiに指摘を見せ合わせるクロスレビュー",
+    "hashtags": [
+      "Copilot",
+      "Gemini",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "eae088e0321e30ed038d3fed17a85b65c54e8cdb",
+    "title": "カメラバカがAIに丸投げして、写真に機材情報を合成する「Exif for Blog」を作った話",
+    "url": "https://note.com/bontarou_cat/n/n68265dacbf3d",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-23T11:36:49+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/354191421/rectangle_large_type_2_48cb635e8869977bc3cbb88b119336c4.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "カメラバカがAIに丸投げして、写真に機材情報を合成する「Exif for Blog」を作った話",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "ce9e5836102fe415dc9465d7d99ee86346a33680",
+    "title": "ソシオネット2026、締めくくり！今年もありがとうございました！",
+    "url": "https://note.com/snc_socionet/n/nacf019d406ca",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-23T11:25:27+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/354188127/rectangle_large_type_2_e4f591e0776b06330e934714aeb890d4.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "ソシオネット2026、締めくくり！今年もありがとうございました！",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "115fadfe5a32bd2a679a2d98bedc1d6855d93886",
+    "title": "朝テック新聞【12/23・第4号】｜今日のIT業界、何が変わった？ 知って得する・友だちに話したくなるニュースを毎日5分でお届け！",
+    "url": "https://note.com/chocolate111/n/n80dcf3f30ccf",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-23T11:14:08+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/354183446/rectangle_large_type_2_19d2627e7735d14a2726f41ec7053bfa.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "朝テック新聞【12/23・第4号】｜今日のIT業界、何が変わった？ 知って得する・友だちに話したくなるニュースを毎日5分でお届け！",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "cbd3362aa2d69fc95a6ce8d4611d247e801c8b29",
+    "title": "Copilot Researcherの調査をPowerPointに。年初の業界動向スライド",
+    "url": "https://note.com/eigo_rabbit285/n/n8ed0374144a0",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-23T11:08:54+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Copilot Researcherの調査をPowerPointに。年初の業界動向スライド",
+    "hashtags": [
+      "Copilot",
+      "PowerPoint",
+      "資料作成"
+    ],
+    "classified": true
+  },
+  {
+    "id": "b9bc05a7a9d0427018abf0a81459a9c576593abc",
+    "title": "見せてもらおうか　Google Flowの性能とやらを",
+    "url": "https://note.com/magic_guppy4264/n/na6d9b9b14812",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-23T10:44:01+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/354128043/rectangle_large_type_2_6a8218d45286d3fa74492e8676032472.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "見せてもらおうか　Google Flowの性能とやらを",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "0fffee0442c0df6d88dfa3fc03982b7da88ad7d3",
+    "title": "生成AIのセキュリティ対策、社員がCopilotに何を聞いたか会社は分かるか。3つの確認",
+    "url": "https://note.com/firm_heron5527/n/n6b3908a421c2",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-23T10:19:01+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/354160106/rectangle_large_type_2_ba52f6a005d589858cccdacd61eca5bb.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "生成AIのセキュリティ対策、社員がCopilotに何を聞いたか会社は分かるか。3つの確認",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "1cf0a82455390580667d89ef0c9ccad80d0cfc5e",
+    "title": "Claudeへの指示は会話の最初に1回だけ｜AIに同じ説明をくり返さない、決まり5行の作り方【貼れる文つき】",
+    "url": "https://note.com/barumskit/n/n2d21fba339f2",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-23T12:17:54+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/354212056/rectangle_large_type_2_2e2039ad0371615ea693e10261fc88f4.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "Claudeへの指示は会話の最初に1回だけ｜AIに同じ説明をくり返さない、決まり5行の作り方【貼れる文つき】",
+    "hashtags": [
+      "Claude",
+      "プロンプト",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "d99175b7717040e56c901312ebfdeb6472dbb3bc",
+    "title": "ネタ切れしたときのAI指示テンプレート15選｜1つのテーマを10投稿に広げる型",
+    "url": "https://note.com/rei_sekai/n/n6cd779d3dec0",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-23T12:16:05+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "ネタ切れしたときのAI指示テンプレート15選｜1つのテーマを10投稿に広げる型",
+    "hashtags": [
+      "プロンプト",
+      "生成AI",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "4c9a2774e676c564bff3e0d38660ce933af4a9ea",
+    "title": "【AIの「できました」が不安な人へ】信じたら できていなかった話｜Claude Codeに証拠を出してもらう頼み方",
+    "url": "https://note.com/ai_arare/n/na1c3f3b79703",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-23T12:15:47+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/354211176/rectangle_large_type_2_d2ac7af332b501f01b7af1b70a5bf9e9.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【AIの「できました」が不安な人へ】信じたら できていなかった話｜Claude Codeに証拠を出してもらう頼み方",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "8300735787f178824b3bd575242db741ed69d8b6",
+    "title": "AIで「新年の挨拶メール」を仕事納め前に下書きする｜相手別3パターン＋プロンプト5選",
+    "url": "https://note.com/ritsuing/n/n45e493b08d86",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-23T12:14:38+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/354210757/rectangle_large_type_2_176e0c8f8ba1d698e316bd4718a89763.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "AIで「新年の挨拶メール」を仕事納め前に下書きする｜相手別3パターン＋プロンプト5選",
+    "hashtags": [
+      "プロンプト",
+      "生成AI",
+      "メール作成"
+    ],
+    "classified": true
+  },
+  {
+    "id": "7ac3e7a156bd2272274099e65ea9a7eee50b5b20",
+    "title": "AIに『調べて』って頼むと失敗する。条件を渡したら一発で使えた話｜まりものAI副業メモ",
+    "url": "https://note.com/marimo_no_noten/n/n05bcf3c5c170",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-23T12:14:06+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AIに『調べて』って頼むと失敗する。条件を渡したら一発で使えた話｜まりものAI副業メモ",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "ac9643a94618552dd7722e5152f0b51523a1545c",
+    "title": "【管理職】休み中の連絡体制を整えるプロンプト4選",
+    "url": "https://note.com/gaku_lab/n/ncbc65321d668",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-23T12:11:10+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/354209217/rectangle_large_type_2_3a49c7f6d7c41cf3e0e4459e89053b5d.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "【管理職】休み中の連絡体制を整えるプロンプト4選",
+    "hashtags": [
+      "プロンプト",
+      "生成AI",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "ffc99abfd9fc11df6f11eaacc27f9cedb09e427f",
+    "title": "係決めで毎月もめていませんか。感覚を数字にすると、誰が決めても同じになります",
+    "url": "https://note.com/yukimi_dai_huku/n/nba50a828aa4d",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-23T11:43:50+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/354196274/rectangle_large_type_2_94448ad6ee4265b15a843d0a5977ec7d.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "係決めで毎月もめていませんか。感覚を数字にすると、誰が決めても同じになります",
+    "hashtags": [
+      "Excel",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "ba26428eea4a483f800cc6e3a0cf682b50a17285",
+    "title": "AIが使えない職場でもできる会議の業務効率化",
+    "url": "https://note.com/sheetcraftlab/n/n654f8a67a114",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-23T11:42:04+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351837829/rectangle_large_type_2_1926b49db679e6ae8509879d91b3b308.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "AIが使えない職場でもできる会議の業務効率化",
+    "hashtags": [
+      "Excel",
+      "業務効率化",
+      "会議"
+    ],
+    "classified": true
+  },
+  {
+    "id": "10a173224f7ddd137cee9df49ff98e67720b2fb7",
+    "title": "〖無料〗出欠簿テンプレート｜出席・欠席・遅刻・早退Excel",
+    "url": "https://note.com/templatehubfree/n/nbb9e13eab167",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-23T11:38:26+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/354193627/rectangle_large_type_2_3b173bc3a21666d61da37cfa08d9213c.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "〖無料〗出欠簿テンプレート｜出席・欠席・遅刻・早退Excel",
+    "hashtags": [
+      "Excel",
+      "テンプレート"
+    ],
+    "classified": true
+  },
+  {
+    "id": "5605e482a81d2c29d79b1bdb1d94ecdedc2546a3",
+    "title": "【無料・Excel】受験直前の勉強管理テンプレート4選｜記録ノート・学習計画表・公式まとめ",
+    "url": "https://note.com/freetemplate/n/neb0c699893d8",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-23T11:34:14+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/353669065/rectangle_large_type_2_d9077db6551faad41780bff0ff4092c6.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【無料・Excel】受験直前の勉強管理テンプレート4選｜記録ノート・学習計画表・公式まとめ",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "57fda7fe1623d03d2eb5b110c71c23669ca4005d",
+    "title": "AIで作ったExcel、10年後も使えるんやろか？｜Codexで業務ツールを点検してみた",
+    "url": "https://note.com/yakkyoku_anauma/n/n877bb64c1f07",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-23T11:34:14+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/346010418/rectangle_large_type_2_16b555cf613a20d59db02551c965f980.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AIで作ったExcel、10年後も使えるんやろか？｜Codexで業務ツールを点検してみた",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "8e732ab062f2eb2c3003243bd5355d327d232720",
+    "title": "METR、AnthropicのAI監視体制を独立評価　AIが開発を妨害する恐れ",
+    "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-23T11:16:25+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "METR、AnthropicのAI監視体制を独立評価　AIが開発を妨害する恐れ",
+    "hashtags": [
+      "AI",
+      "Anthropic",
+      "ニュース"
+    ],
+    "classified": true
+  },
+  {
+    "id": "3e1a525dc9ed6135afb746be2c8b2eed63ba3404",
+    "title": "「AIによる投票禁止」音楽ナタリーが注意喚起　背景に「Museで懸賞大量応募」の動き？",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004321/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-23T10:55:30+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「AIによる投票禁止」音楽ナタリーが注意喚起　背景に「Museで懸賞大量応募」の動き？",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "98461a0611907e3fa13c16f33e1e9c6c2d884f77",
+    "title": "AIが脆弱性を掘り起こす？　CVE年10万件超、即日対応が必要なのは何件だったか",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news036.html",
+    "source": "ITmedia エンタープライズ",
+    "published": "2026-12-23T11:30:00+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AIが脆弱性を掘り起こす？　CVE年10万件超、即日対応が必要なのは何件だったか",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "77913f327c739f72ee9f165f7f17c83827cd16a1",
+    "title": "「出先でも複数画面で作業したい！」目前に最大100インチが出現する6万円切りのスマートグラスはいかが？",
+    "url": "https://ascii.jp/elem/000/004/463/4463240/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-23T12:00:00+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": "https://ascii.jp/img/2026/12/22/4569205/s/a0d26a1cde43a542.png",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「出先でも複数画面で作業したい！」目前に最大100インチが出現する6万円切りのスマートグラスはいかが？",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "ae59b49c3627ab5b30bf9a13f509d6e5460939b4",
+    "title": "2026年にセキュリティを“自分ごと化”した情シスへ、OPSWAT×ネットワールドが届ける処方箋",
+    "url": "https://ascii.jp/elem/000/004/461/4461574/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-23T12:00:00+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": "https://ascii.jp/img/2026/12/16/4566140/s/71daaa05dafa1162.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "2026年にセキュリティを“自分ごと化”した情シスへ、OPSWAT×ネットワールドが届ける処方箋",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "ad05b9f7e24fb1e9f157bbb184dc4bc63e0e724f",
+    "title": "「エッジAI」って何？ IoTの現場でAIを動かすメリットとクラウドとの使い分け",
+    "url": "https://ascii.jp/elem/000/004/459/4459591/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-23T12:00:00+09:00",
+    "published_display": "2026/12/23 Wed",
+    "thumbnail": "https://ascii.jp/img/2026/12/10/4563253/s/f6e5d52481043ac7.png",
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "「エッジAI」って何？ IoTの現場でAIを動かすメリットとクラウドとの使い分け",
+    "hashtags": [
+      "AI",
+      "エッジAI",
+      "IoT"
+    ],
+    "classified": true
   }
 ]
