@@ -912,5 +912,505 @@
     "title_ja": "6年かけて学んだ「コンテンツづくりの常識」がまったく通用しなくなった話｜とよふく／編集者",
     "hashtags": [],
     "classified": true
+  },
+  {
+    "id": "1d5c57d7ebeaef2357aa8ce46f67b9b2b546572b",
+    "title": "私は単なる現場の事務員なんで、ようやくVBAターボエンジンの本質がわかってきた話",
+    "url": "https://qiita.com/shu15511551/items/dd9d85d17b901a17d4f9",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-26T11:18:20+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": false,
+    "title_ja": "私は単なる現場の事務員なんで、ようやくVBAターボエンジンの本質がわかってきた話",
+    "hashtags": [
+      "Excel",
+      "VBA",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "3742a15f07e0151cff847d910c5e79462b06449a",
+    "title": "大学に「独自AI」は要るのか ― 文系大学の現場で考えたこと",
+    "url": "https://note.com/susumu_kawano/n/nb904e8877052",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-26T11:54:53+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/355888227/rectangle_large_type_2_046e875fe43cfacf0a82be3f9acb8395.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "大学に「独自AI」は要るのか ― 文系大学の現場で考えたこと",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "be9921b4731027abaa5bfd814ab915f03f4d5918",
+    "title": "Collapse Map ―ある哲学の帰結 12 ーオデッサ・ホライズンの漂流―12",
+    "url": "https://note.com/tilfing00/n/n35d16a1bbb5c",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-26T11:18:48+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/355874366/rectangle_large_type_2_dd7c1e7d8e7d58ad5270e949f23652f2.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Collapse Map ―ある哲学の帰結 12 ーオデッサ・ホライズンの漂流―12",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "cda5d690bde90621c8ae360de03f8fbb7889e30c",
+    "title": "AI利用率が上がっても、格差は広がる。現場で気づいた「浸透する組織」の共通点。",
+    "url": "https://note.com/gao_sun/n/n191356e1d0b6",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-26T11:13:04+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/355660389/rectangle_large_type_2_a65ba42f9a6322c0bbca1ea663bf7adc.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AI利用率が上がっても、格差は広がる。現場で気づいた「浸透する組織」の共通点。",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "2bb5443b266f32e41ec7b9276630ae3e3283ce94",
+    "title": "CopilotとEdgeでパスワードを同期？1月中旬からの新機能、できること3つと“オンにする前”のチェック【2026年12月】",
+    "url": "https://note.com/shieru_56/n/n86a1f60580ee",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-26T11:00:21+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/355867499/rectangle_large_type_2_1bb3c193e63afe590a4959a31937b602.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "news",
+      "ai",
+      "windows"
+    ],
+    "howto": true,
+    "title_ja": "CopilotとEdgeでパスワードを同期？1月中旬からの新機能、できること3つと“オンにする前”のチェック【2026年12月】",
+    "hashtags": [
+      "Copilot",
+      "Edge",
+      "パスワード同期"
+    ],
+    "classified": true
+  },
+  {
+    "id": "acb117e0c43c4768ca56b3b2ff64b82cf6abd556",
+    "title": "Microsoft公式のCopilotプロンプト156本、型は9つだけだった",
+    "url": "https://note.com/taku_ai_case/n/n6a736174cfdd",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-26T10:59:14+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/355864428/rectangle_large_type_2_218ce1550c2c03d42c05bffe6e5d75b9.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "Microsoft公式のCopilotプロンプト156本、型は9つだけだった",
+    "hashtags": [
+      "Copilot",
+      "プロンプト",
+      "Microsoft"
+    ],
+    "classified": true
+  },
+  {
+    "id": "afd7347c9759e3318b35e7b99f00a299176ec855",
+    "title": "時間をつくる道具なのに、使い始める時間がない。Copilotの定着について公式資料を読んだ所感",
+    "url": "https://note.com/shinri_kudo/n/nc727aa2fdda6",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-26T10:59:08+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "時間をつくる道具なのに、使い始める時間がない。Copilotの定着について公式資料を読んだ所感",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "edb23515cd91a8379119e1fffe63ee42bd056bbf",
+    "title": "53歳での行政書士試験学習記録～4つのAIに過去問を解かせてみた編～",
+    "url": "https://note.com/haku1120coco0325/n/n1d7b926572b7",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-26T10:55:18+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/355414143/rectangle_large_type_2_2096c5e456b7b267c28400016bc17d3e.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "53歳での行政書士試験学習記録～4つのAIに過去問を解かせてみた編～",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "62bbf60fc839560f9d4be886d840d8be034601ac",
+    "title": "AI六人衆 第24話｜期限は、次の一手で切る",
+    "url": "https://note.com/poc3380/n/n98cb26561e89",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-26T10:26:52+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/355851046/rectangle_large_type_2_21191105b47b6cfffbfbffe4282b282e.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AI六人衆 第24話｜期限は、次の一手で切る",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "b272c10ed824e5db8506923ef7c03ea05d39f530",
+    "title": "ChatGPTに「昨日の続き」を頼んだら、ボツ案が復活した。副業を再開するための3行メモ【全文無料】",
+    "url": "https://note.com/ai_fukugyo_lab55/n/n9efdd9e8c684",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-26T11:55:46+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/355302848/rectangle_large_type_2_3df2023c68e8228f07cc2d6eeeb247e4.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "ChatGPTに「昨日の続き」を頼んだら、ボツ案が復活した。副業を再開するための3行メモ【全文無料】",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "0e2e6b93d684b4cd92d63aedefb60df28c1b5522",
+    "title": "今年も大活躍だったAI。メモリーの掃除、してますか？",
+    "url": "https://note.com/tools_yoshino/n/n5f328379a9a7",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-26T11:53:12+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/355817594/rectangle_large_type_2_009de6e1b8946d6fd0023928c5b327d1.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "今年も大活躍だったAI。メモリーの掃除、してますか？",
+    "hashtags": [
+      "ChatGPT",
+      "AI",
+      "メモリ機能"
+    ],
+    "classified": true
+  },
+  {
+    "id": "b34caf5c8954f071ec7c273ac7e500a4067b14fc",
+    "title": "生成AIで小テストの類題を作る方法｜プロンプト3選付き",
+    "url": "https://note.com/koumuworks/n/nff760322a094",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-26T11:52:24+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/353629100/rectangle_large_type_2_dc234ab463d8830e393fd04d95daa54b.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "生成AIで小テストの類題を作る方法｜プロンプト3選付き",
+    "hashtags": [
+      "生成AI",
+      "プロンプト",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "5b31b8d5d08ed9b6f3c5b69a3705e8924c346de7",
+    "title": "AIに、また最初から説明するの？｜調停の書類づくりで会話が長くなった私が作ってもらった「引き継ぎまとめ」",
+    "url": "https://note.com/tsumugi_shorui/n/nfd0d3840bf14",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-26T11:51:59+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/355389397/rectangle_large_type_2_fccca39665f594530171146161d01903.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "AIに、また最初から説明するの？｜調停の書類づくりで会話が長くなった私が作ってもらった「引き継ぎまとめ」",
+    "hashtags": [
+      "AI",
+      "プロンプト",
+      "要約"
+    ],
+    "classified": true
+  },
+  {
+    "id": "d2be19c7e0578562051177e0c5e83d1dcb1dc86d",
+    "title": "AIの提案は、言葉で聞いても決められない。",
+    "url": "https://note.com/deep_sui41/n/n5e8db3c117ae",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-26T11:51:58+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/355891587/rectangle_large_type_2_9c61270a786f58e4b5b76d5f8f121e80.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AIの提案は、言葉で聞いても決められない。",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "14a63a6546a173a809badf9e7e3d23005515d7e3",
+    "title": "AIは「試した記録」と「採用率」で見る｜入門10本と画像生成、棚卸しの型2つ",
+    "url": "https://note.com/mans_toolbox/n/nfa761c6db39d",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-26T11:51:33+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "AIは「試した記録」と「採用率」で見る｜入門10本と画像生成、棚卸しの型2つ",
+    "hashtags": [
+      "生成AI",
+      "プロンプト",
+      "画像生成"
+    ],
+    "classified": true
+  },
+  {
+    "id": "da9ab0ac59b682ee69009baa196a518777b9ec7b",
+    "title": "プリン1個で、父がうめぼしに裁かれた話。",
+    "url": "https://note.com/ai_katsuyo_book/n/n735f150ed7a6",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-26T11:50:54+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/355652134/rectangle_large_type_2_b728226e6c2afc99061a8bee8ccb9085.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "プリン1個で、父がうめぼしに裁かれた話。",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "b1e50affba0dbe1642b29e79ff8e3d377094b743",
+    "title": "入力シートの内容をボタン1つで一覧表に転記するExcelマクロ（コード付き）",
+    "url": "https://note.com/suyax/n/nac48d3027e4c",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-26T11:53:54+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/355850143/rectangle_large_type_2_2c30411353b6d11f1fff88c8342363ba.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "入力シートの内容をボタン1つで一覧表に転記するExcelマクロ（コード付き）",
+    "hashtags": [
+      "Excel",
+      "VBA",
+      "マクロ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "72f86f9f34fc3075c67b8e46941d901ea5c1c6ca",
+    "title": "Excelの名前を一括置換するとき、失敗しやすい3つ",
+    "url": "https://note.com/chiisa_shikumi/n/nc4ef97f018f1",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-26T11:42:48+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/355887182/rectangle_large_type_2_3e97fc3d496fe29ffe68b6c672656c8d.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Excelの名前を一括置換するとき、失敗しやすい3つ",
+    "hashtags": [
+      "Excel",
+      "置換",
+      "時短テク"
+    ],
+    "classified": true
+  },
+  {
+    "id": "0cbcf496d8efafd082130d1a97b81fda901145c5",
+    "title": "知らないと損する入金差額｜−7,470円でも、損は470円かもしれない",
+    "url": "https://note.com/nekotachi_lab/n/nec22fa4d9718",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-26T11:38:21+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/355885118/rectangle_large_type_2_396a111c8e095910b770a5a175a71739.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "知らないと損する入金差額｜−7,470円でも、損は470円かもしれない",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "7887d4fc023d0a7366bb1cbb9de3c2604f1fa55b",
+    "title": "ExcelのSUMIFが合わないとき、最後の1行を確かめる｜分納5行の練習問題",
+    "url": "https://note.com/rin1327/n/n4b552f73604e",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-26T11:33:56+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/355883567/rectangle_large_type_2_b787e765af08e402aff11938e158cc88.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "ExcelのSUMIFが合わないとき、最後の1行を確かめる｜分納5行の練習問題",
+    "hashtags": [
+      "Excel",
+      "SUMIF",
+      "関数"
+    ],
+    "classified": true
+  },
+  {
+    "id": "d8411a36b4be2395fdbf80482347309e1415cc74",
+    "title": "毎月同じ表、また一から作ってない？Excelの「型」を先に決める話",
+    "url": "https://note.com/juicy_drake4094/n/nc817151dfceb",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-26T11:33:35+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/355883231/rectangle_large_type_2_f53fa8d4786833ba676ee4157f8618bb.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "毎月同じ表、また一から作ってない？Excelの「型」を先に決める話",
+    "hashtags": [
+      "Excel",
+      "テンプレート",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "6b138727e710a9846145332f604521f2d1972241",
+    "title": "株式会社HelloCloud、プロンプトを保存しないLLM推論API「ZDR router」で、日本語の思考モデル「LLM-jp-4.2 8B Thinking」を国内最速で提供開始",
+    "url": "https://ascii.jp/elem/000/004/464/4464644/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-26T09:04:28+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "株式会社HelloCloud、プロンプトを保存しないLLM推論API「ZDR router」で、日本語の思考モデル「LLM-jp-4.2 8B Thinking」を国内最速で提供開始",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "5cf7e0243272de338f248e35ed4ab851c9432ee8",
+    "title": "【フィジカルAI】【次世代ロボット】医療画像・産業検査・ロボットの「リアルタイムAI処理」を実現！ホストからセンサー入力まで一貫して支える製品群、「NVIDIA Holoscanエコシステム」",
+    "url": "https://ascii.jp/elem/000/004/464/4464648/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-26T08:50:00+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【フィジカルAI】【次世代ロボット】医療画像・産業検査・ロボットの「リアルタイムAI処理」を実現！ホストからセンサー入力まで一貫して支える製品群、「NVIDIA Holoscanエコシステム」",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "df5256060961781d74a338b241bf99fd69d4687c",
+    "title": "支援者の一票で、次に届ける機能を決めるAI伴走アプリ「TimeBridge」、CAMPFIREでクラウドファンディングへ",
+    "url": "https://ascii.jp/elem/000/004/464/4464635/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-25T21:28:34+09:00",
+    "published_display": "2026/12/25 Fri",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "支援者の一票で、次に届ける機能を決めるAI伴走アプリ「TimeBridge」、CAMPFIREでクラウドファンディングへ",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "4b9c323e44197f99b6a9c96deb5ee6cdf40f7541",
+    "title": "中国の新しいご飯の食べ方（ひき肉あんかけ卵蒸しご飯） - 黒色中国BLOG",
+    "url": "https://bci.hatenablog.com/entry/roumozhengdanfan",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-25T19:12:30+09:00",
+    "published_display": "2026/12/25 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "中国の新しいご飯の食べ方（ひき肉あんかけ卵蒸しご飯） - 黒色中国BLOG",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "ba56aa508a41a7173573a2c15272b2f0a5d6ca06",
+    "title": "Exner 日本語入力",
+    "url": "https://exner.jp/",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-25T11:43:37+09:00",
+    "published_display": "2026/12/25 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "windows"
+    ],
+    "howto": false,
+    "title_ja": "Exner 日本語入力",
+    "hashtags": [
+      "Windows",
+      "日本語入力",
+      "便利ツール"
+    ],
+    "classified": true
+  },
+  {
+    "id": "7f6e1d4ebbb7f21e907530d5e2634193da619e22",
+    "title": "神はChatGPT Plusユーザーだった",
+    "url": "https://anond.hatelabo.jp/20261225184750",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-25T19:04:40+09:00",
+    "published_display": "2026/12/25 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "神はChatGPT Plusユーザーだった",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "95513720cbd2b6fa7617d7b7508979cc94f693c6",
+    "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
+    "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-26T02:30:31+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
+    "hashtags": [
+      "Claude",
+      "AI活用",
+      "デザインシステム"
+    ],
+    "classified": true
   }
 ]
