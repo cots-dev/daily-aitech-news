@@ -1,0 +1,812 @@
+[
+  {
+    "id": "b61c33644847c255266211843464d48614187926",
+    "title": "AnthropicがAIモデル「Claude Opus 5.6」「Claude Sonnet 5.6」を発表／MetaがAIエージェント「Muse」同士が連携する「Muse Network」を提供開始",
+    "url": "https://www.itmedia.co.jp/pcuser/articles/2612/27/news007.html",
+    "source": "ITmedia PC USER",
+    "published": "2026-12-27T06:00:00+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "AnthropicがAIモデル「Claude Opus 5.6」「Claude Sonnet 5.6」を発表／MetaがAIエージェント「Muse」同士が連携する「Muse Network」を提供開始",
+    "hashtags": [
+      "Claude",
+      "Anthropic",
+      "Meta"
+    ],
+    "classified": true
+  },
+  {
+    "id": "ea02599e8e2cf7482b9d8d22b0aca2bfc00c9fec",
+    "title": "CSV・Excel の取り込みをサーバーで受け持つ作りにした: 解析・検査・確定を分け、確認なしで入れてよいかは行ロックの下で判定し直す",
+    "url": "https://qiita.com/hasegawa--2025/items/3d8f6b675b91345cd486",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-27T10:32:18+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "CSV・Excel の取り込みをサーバーで受け持つ作りにした: 解析・検査・確定を分け、確認なしで入れてよいかは行ロックの下で判定し直す",
+    "hashtags": [
+      "CSV",
+      "Excel",
+      "サーバー開発"
+    ],
+    "classified": true
+  },
+  {
+    "id": "15394a40fa69de936ca600d2a5249b7fbef1ba81",
+    "title": "1.2秒でシフトを組むExcelの中身を開けてみたら、ただのVBAだった話 ── VBAは親方、JavaScriptは職人",
+    "url": "https://qiita.com/shu15511551/items/accd65ed640e7e7b7d68",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-27T09:56:21+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "1.2秒でシフトを組むExcelの中身を開けてみたら、ただのVBAだった話 ── VBAは親方、JavaScriptは職人",
+    "hashtags": [
+      "Excel",
+      "VBA",
+      "JavaScript"
+    ],
+    "classified": true
+  },
+  {
+    "id": "840cd50ecad1dae8b06785286ecdd2f55e35f03f",
+    "title": "Excelで作る家計簿（kakeibo）ガイド：4つの柱・SUMIFS/XLOOKUP・CSV取込の実践手順",
+    "url": "https://qiita.com/bordersinnovativetech/items/e4c18dfa68d0cc38c047",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-27T09:47:05+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Excelで作る家計簿（kakeibo）ガイド：4つの柱・SUMIFS/XLOOKUP・CSV取込の実践手順",
+    "hashtags": [
+      "Excel",
+      "SUMIFS",
+      "XLOOKUP"
+    ],
+    "classified": true
+  },
+  {
+    "id": "152d52101cd13a34fe15ec9f1a508feb6e99de51",
+    "title": "2026年に作ったSE確認表まとめ｜要件定義・テスト・SQL・QA・CSV・Excel集計",
+    "url": "https://qiita.com/nasubi_se_tools/items/569ddc6d166304785209",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-27T09:25:07+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "2026年に作ったSE確認表まとめ｜要件定義・テスト・SQL・QA・CSV・Excel集計",
+    "hashtags": [
+      "SE",
+      "要件定義",
+      "Excel集計"
+    ],
+    "classified": true
+  },
+  {
+    "id": "b6cbc74607ab5d97735063baf4c13e300a142ae2",
+    "title": "Copilotクレジットの消費をPower Automateで毎日記録してPower BIで見える化する",
+    "url": "https://qiita.com/DaddyDaddy/items/427812264b8d718a9c93",
+    "source": "Qiita（タグ: powerautomate）",
+    "published": "2026-12-26T13:12:01+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office",
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "Copilotクレジットの消費をPower Automateで毎日記録してPower BIで見える化する",
+    "hashtags": [
+      "PowerAutomate",
+      "PowerBI",
+      "Copilot"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f5fc8375614ae156b32b258789081ed5728a6eb9",
+    "title": "47歳の私に、優秀なコーチができました。しかも、その正体はAIです♡",
+    "url": "https://note.com/doi_chie8137/n/n90238fb30ca6",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-27T11:23:59+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356446575/rectangle_large_type_2_cbb2aabfcd31a243fe79302bc5de4569.jpg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "47歳の私に、優秀なコーチができました。しかも、その正体はAIです♡",
+    "hashtags": [
+      "Copilot",
+      "AIコーチ",
+      "日記"
+    ],
+    "classified": true
+  },
+  {
+    "id": "4a588c6bf1860ff3adaf53565600e623d8b76dc7",
+    "title": "面接で落ち続けた僕が、AIと音声で練習したら本命企業から一発で内定をもらえた話",
+    "url": "https://note.com/gifted_eel494/n/n87aa8fca891f",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-27T11:06:06+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356440907/rectangle_large_type_2_5230b0c231c626d15edec085fefb3197.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "面接で落ち続けた僕が、AIと音声で練習したら本命企業から一発で内定をもらえた話",
+    "hashtags": [
+      "Copilot",
+      "面接対策",
+      "転職"
+    ],
+    "classified": true
+  },
+  {
+    "id": "94692def749814533b888eecfb99293629894dbb",
+    "title": "チビと学ぶCopilot創作教室 第29回AI漫画制作で「修正地獄」に陥らない方法",
+    "url": "https://note.com/yukio_ohba/n/n1203c25a63dd",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-27T11:04:03+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356445757/rectangle_large_type_2_8e9d3d7d725980af226e013799aa5076.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "チビと学ぶCopilot創作教室 第29回AI漫画制作で「修正地獄」に陥らない方法",
+    "hashtags": [
+      "Copilot",
+      "AI漫画",
+      "創作"
+    ],
+    "classified": true
+  },
+  {
+    "id": "3f9348d3fe6d6e46b67b724214a0668ee74bd4af",
+    "title": "CopilotやGeminiを入れたのに、なぜ仕事が減らないのか？",
+    "url": "https://note.com/miki_work_ai/n/n9ece1cc06d30",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-27T10:55:54+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356440813/rectangle_large_type_2_e88c0e0730e9b512d6fd78551b88a814.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "CopilotやGeminiを入れたのに、なぜ仕事が減らないのか？",
+    "hashtags": [
+      "Copilot",
+      "Gemini",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "5176db3a1c90834a92c93e3c50daf73f3a0cda1a",
+    "title": "Copilot Workspaces完全ガイド2026──Notebooksから変わった5つの点と、チームの情報を1か所にまとめる使い方",
+    "url": "https://note.com/cons_ai_x/n/n4f049fd52eb5",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-27T10:50:21+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356438641/rectangle_large_type_2_fa0224733118f8f10dc7b3195c32a309.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "Copilot Workspaces完全ガイド2026──Notebooksから変わった5つの点と、チームの情報を1か所にまとめる使い方",
+    "hashtags": [
+      "Copilot",
+      "CopilotWorkspaces",
+      "情報共有"
+    ],
+    "classified": true
+  },
+  {
+    "id": "1f499eee67e61723b232cad96214b3ee3d2182b3",
+    "title": "AI六人衆 第25話｜質は、手元に宿る",
+    "url": "https://note.com/poc3380/n/n8e5ebb4cf4bf",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-27T10:48:19+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356437727/rectangle_large_type_2_cd26d72ae905b263cb2d4d20ede550e5.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AI六人衆 第25話｜質は、手元に宿る",
+    "hashtags": [
+      "AI",
+      "エッセイ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "ad3c260d78dd18ac8204b8099a60cc764e6c96ce",
+    "title": "職場や道具が変わったらAIの使い方は消える？｜自分の型を手元のテキストで持つ",
+    "url": "https://note.com/togemouse/n/n8562dc553656",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-27T10:43:21+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/335310022/rectangle_large_type_2_9ba2320bb241bb979aed973760551276.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "職場や道具が変わったらAIの使い方は消える？｜自分の型を手元のテキストで持つ",
+    "hashtags": [
+      "AI活用",
+      "プロンプト",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "a4b1ecb8e8dcf7f57c24f43ca63b363349181df5",
+    "title": "思った絵にならなくてモヤッとした日に｜Copilotの画像づくりと写真の直し方を公式で調べた",
+    "url": "https://note.com/fancy_jaguar1170/n/n9154d75b90fc",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-27T10:21:42+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356423399/rectangle_large_type_2_f814e61194cc58a2385bffc0f430bd6a.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "思った絵にならなくてモヤッとした日に｜Copilotの画像づくりと写真の直し方を公式で調べた",
+    "hashtags": [
+      "Copilot",
+      "画像生成",
+      "写真編集"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f5f1e56e4a6be1a24c37f1f73d09103e83fefd6b",
+    "title": "【AI入門】Copilotとは何か、初心者にもやさしく解説",
+    "url": "https://note.com/teachershu/n/ne323e4150c63",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-27T10:15:06+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/354186134/rectangle_large_type_2_bcd484803f7e9ca9034c7da71e107dc7.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "【AI入門】Copilotとは何か、初心者にもやさしく解説",
+    "hashtags": [
+      "Copilot",
+      "AI入門",
+      "初心者向け"
+    ],
+    "classified": true
+  },
+  {
+    "id": "50969be88835ac083c64ead4691aa56f5349ac3a",
+    "title": "【顎男】走れ、チャッピー！ 畳一枚に懸けた激闘！！",
+    "url": "https://note.com/bii_tanoshisoude/n/n3131cf483060",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-27T11:30:41+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356383585/rectangle_large_type_2_509e315a08b8271957e679ea3cd329d3.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【顎男】走れ、チャッピー！ 畳一枚に懸けた激闘！！",
+    "hashtags": [
+      "創作",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "ee1536b5bfd47913c170840b6dba8d6d274d8375",
+    "title": "Bobが来た ClaudeCodeに寸法を伝えると3Dプリントの部品ができる 強いのは操作より採寸ができる人だ",
+    "url": "https://note.com/unikoukokun/n/na6463c4df184",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-27T11:28:11+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356458846/rectangle_large_type_2_a9acc2996fd446af539f825d268c36dc.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Bobが来た ClaudeCodeに寸法を伝えると3Dプリントの部品ができる 強いのは操作より採寸ができる人だ",
+    "hashtags": [
+      "ClaudeCode",
+      "3Dプリント",
+      "モノづくり"
+    ],
+    "classified": true
+  },
+  {
+    "id": "1fca027b1c225d0a0a28d217a3ccfe2607728900",
+    "title": "【#AIで広がった2026】「おいしいビジネス」から始まって、自分だけの「いい感じ」を探す1年へ。",
+    "url": "https://note.com/lblt_labo/n/n5c61080d5e35",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-27T11:25:13+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/353707733/rectangle_large_type_2_f28589f95877f3b73529af0731db8932.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【#AIで広がった2026】「おいしいビジネス」から始まって、自分だけの「いい感じ」を探す1年へ。",
+    "hashtags": [
+      "AI",
+      "エッセイ",
+      "キャリア"
+    ],
+    "classified": true
+  },
+  {
+    "id": "01878fba9d31d88f6a6ed2abcfc0bc939a979541",
+    "title": "AIの答えがイマイチなときの聞き直し方｜一発で決めなくていい追加質問5つ（コピペで使える）",
+    "url": "https://note.com/oliver8199/n/ne2b72ec1fb3c",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-27T11:22:49+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356456122/rectangle_large_type_2_0355d81ef45dd284a09a4b9f57cf7502.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "AIの答えがイマイチなときの聞き直し方｜一発で決めなくていい追加質問5つ（コピペで使える）",
+    "hashtags": [
+      "プロンプト",
+      "AI活用",
+      "ChatGPT"
+    ],
+    "classified": true
+  },
+  {
+    "id": "48bd99dd659fae05ee7233764b0b11de00cd6140",
+    "title": "【AI仕事術・テーマ別】家庭向け｜年末の大掃除は、場所ごとに30分で区切る｜段取りメモの型｜段取りプロンプト3本付き",
+    "url": "https://note.com/shokushu_aijutsu/n/n876713616d20",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-27T11:20:07+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356267827/rectangle_large_type_2_892ee0d82ca2e1510f05265af49a8e20.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【AI仕事術・テーマ別】家庭向け｜年末の大掃除は、場所ごとに30分で区切る｜段取りメモの型｜段取りプロンプト3本付き",
+    "hashtags": [
+      "プロンプト",
+      "大掃除",
+      "生活術"
+    ],
+    "classified": true
+  },
+  {
+    "id": "efd9198aca42b5c73df72bef9035c71b30774249",
+    "title": "【Claude Code】Opus 5.6になったら賢さが急低下？手順の抜けが5%から32%に——最初に見直す3か所",
+    "url": "https://note.com/marumaru_blog/n/nb14b75a16bf1",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-27T11:19:08+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356448118/rectangle_large_type_2_8670005fc2e141063a8db4497c5342f5.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【Claude Code】Opus 5.6になったら賢さが急低下？手順の抜けが5%から32%に——最初に見直す3か所",
+    "hashtags": [
+      "ClaudeCode",
+      "Opus",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f83162cccda03a5bbda293c62b687c92c8dbca62",
+    "title": "「AIの能力に上限」って、現場では何の上限のことだろう",
+    "url": "https://note.com/newtat/n/nb5bc511fb9db",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-27T11:28:50+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356459327/rectangle_large_type_2_c9d9f995761431562af948f424d36307.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "「AIの能力に上限」って、現場では何の上限のことだろう",
+    "hashtags": [
+      "AI活用",
+      "ビジネス",
+      "考察"
+    ],
+    "classified": true
+  },
+  {
+    "id": "6cf5dbf4991228be022bbfc6662f9899123e3981",
+    "title": "Excelの予算差異を「説明できる数字」に変えるChatGPT活用術",
+    "url": "https://note.com/nightai/n/n9c36a9fe5578",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-27T11:28:10+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office",
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "Excelの予算差異を「説明できる数字」に変えるChatGPT活用術",
+    "hashtags": [
+      "Excel",
+      "ChatGPT",
+      "予算管理"
+    ],
+    "classified": true
+  },
+  {
+    "id": "45f56232635577280d63414383b31a49cef1b175",
+    "title": "教室経営で生徒60人・月商82万円でも赤字コースが混ざる理由｜コース別利益の見方",
+    "url": "https://note.com/modern_minnow381/n/n728048ff757f",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-27T11:24:31+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356456820/rectangle_large_type_2_4afb40d190008e10a679b48e9ab40a80.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "教室経営で生徒60人・月商82万円でも赤字コースが混ざる理由｜コース別利益の見方",
+    "hashtags": [
+      "店舗経営",
+      "利益分析",
+      "会計"
+    ],
+    "classified": true
+  },
+  {
+    "id": "3d09c8675b87bda7268ecb463d0aec0133d8d6c1",
+    "title": "3D円グラフだと同じ25%が「40%」と「22%」の面積になる｜横棒グラフに直したビフォーアフター【ゼミ資料】",
+    "url": "https://note.com/juicy_eider9453/n/ncc9de0836252",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-27T11:23:10+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/352903309/rectangle_large_type_2_5cb708acf3372ab9a80fcd06ca70f4b9.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "3D円グラフだと同じ25%が「40%」と「22%」の面積になる｜横棒グラフに直したビフォーアフター【ゼミ資料】",
+    "hashtags": [
+      "Excel",
+      "グラフ",
+      "資料作成"
+    ],
+    "classified": true
+  },
+  {
+    "id": "2b6bfb55790924aa516644a6646fd4ee664c26cb",
+    "title": "【無料配布】Excel有休管理台帳｜付与ごとの残日数・繰越・失効を自動計算",
+    "url": "https://note.com/hayagaeribu/n/n1c89fb1b7b3d",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-27T11:19:22+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356446907/rectangle_large_type_2_81e7b6b06722b4e071d79f69cb91f0e4.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "【無料配布】Excel有休管理台帳｜付与ごとの残日数・繰越・失効を自動計算",
+    "hashtags": [
+      "Excel",
+      "有休管理",
+      "労務管理"
+    ],
+    "classified": true
+  },
+  {
+    "id": "949265f0031e144a825301e99c9102280853d408",
+    "title": "Excelで0001が1になるときの直し方3つ",
+    "url": "https://note.com/yoshimiiso/n/n8701bf828767",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-27T11:14:23+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356446559/rectangle_large_type_2_03517e7a3dcf59e3e58de8537604ffc2.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Excelで0001が1になるときの直し方3つ",
+    "hashtags": [
+      "Excel",
+      "書式設定",
+      "時短ワザ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "61fc0b2b682b68fbc2d3388d0a655d57c92d7148",
+    "title": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+    "source": "ITmedia AI+",
+    "published": "2026-12-27T08:00:00+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news",
+      "ai",
+      "office"
+    ],
+    "howto": false,
+    "title_ja": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
+    "hashtags": [
+      "Teams",
+      "AI導入",
+      "事例"
+    ],
+    "classified": true
+  },
+  {
+    "id": "5897e25a10b5f6bd2af11c97523e741a242d72b7",
+    "title": "日立・阿部副社長に聞くフィジカルAIの展望　20兆円市場と「暗黙知の継承」",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+    "source": "ITmedia AI+",
+    "published": "2026-12-27T08:00:00+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "日立・阿部副社長に聞くフィジカルAIの展望　20兆円市場と「暗黙知の継承」",
+    "hashtags": [
+      "フィジカルAI",
+      "日立",
+      "業界動向"
+    ],
+    "classified": true
+  },
+  {
+    "id": "99fe445705fd5640f24ef1b46e98312840f6a065",
+    "title": "今から分かる「キオクシア」　旧東芝メモリの半導体大手、なぜ話題？　“爆益”の理由は？　【取材記事まとめ】",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
+    "source": "ITmedia AI+",
+    "published": "2026-12-27T08:00:00+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "今から分かる「キオクシア」　旧東芝メモリの半導体大手、なぜ話題？　“爆益”の理由は？　【取材記事まとめ】",
+    "hashtags": [
+      "キオクシア",
+      "半導体",
+      "企業ニュース"
+    ],
+    "classified": true
+  },
+  {
+    "id": "4a6264417ff4dbf9c7c0b4ffbfcae4b1ea3192a8",
+    "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」　NVIDIAと挑む“脳”の開発",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+    "source": "ITmedia AI+",
+    "published": "2026-12-27T08:00:00+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "富士通社長「フィジカルAIこそ日本の勝ち筋」　NVIDIAと挑む“脳”の開発",
+    "hashtags": [
+      "フィジカルAI",
+      "富士通",
+      "NVIDIA"
+    ],
+    "classified": true
+  },
+  {
+    "id": "ec86c47a98cce76efff7f1cd0c2df8d24cf21cd7",
+    "title": "「誰が一度に全部動かせと言ったのか」　AIエージェントに振り回される攻撃者たち",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news093.html",
+    "source": "ITmedia エンタープライズ",
+    "published": "2026-12-27T07:00:00+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「誰が一度に全部動かせと言ったのか」　AIエージェントに振り回される攻撃者たち",
+    "hashtags": [
+      "セキュリティ",
+      "AIエージェント",
+      "サイバー攻撃"
+    ],
+    "classified": true
+  },
+  {
+    "id": "7908d4879da34ac8667c8a4d46e4ac6455265955",
+    "title": "Microsoftがソフトウェア開発者向けのWindowsに本腰を入れる「Project Zenith」",
+    "url": "https://ascii.jp/elem/000/004/464/4464681/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-27T10:00:00+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": "https://ascii.jp/img/2026/12/27/4571778/s/5e5e93fdb5899d40.png",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Microsoftがソフトウェア開発者向けのWindowsに本腰を入れる「Project Zenith」",
+    "hashtags": [
+      "Microsoft",
+      "Windows",
+      "開発者向け"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f043cd716e92207a394c6ae495e61175ef9cc066",
+    "title": "障害福祉現場向けDXアプリ「AI支援さん」、クレジットカード決済に対応！月ごとの利用内訳や請求書もアプリ画面内で完結・確認可能に",
+    "url": "https://ascii.jp/elem/000/004/464/4464687/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-27T09:00:00+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "障害福祉現場向けDXアプリ「AI支援さん」、クレジットカード決済に対応！月ごとの利用内訳や請求書もアプリ画面内で完結・確認可能に",
+    "hashtags": [
+      "AI支援さん",
+      "DX",
+      "決済"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f45f5d8280a596f37decec13ece91b827e787cb9",
+    "title": "日本コロムビアグループ、魔暦28（2026）年12月17日（木）配信シングル聖飢魔II『押忍-Os-』の全編生成AI活用MVを制作",
+    "url": "https://ascii.jp/elem/000/004/464/4464685/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-26T18:00:00+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "日本コロムビアグループ、魔暦28（2026）年12月17日（木）配信シングル聖飢魔II『押忍-Os-』の全編生成AI活用MVを制作",
+    "hashtags": [
+      "聖飢魔II",
+      "生成AI",
+      "MV"
+    ],
+    "classified": true
+  },
+  {
+    "id": "9322d12293ca72c6cd4c3376c013061578c6b02c",
+    "title": "さよならローカルCLI、Claude Projectsへようこそ",
+    "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-26T19:29:39+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "さよならローカルCLI、Claude Projectsへようこそ",
+    "hashtags": [
+      "Claude",
+      "CLI",
+      "開発ツール"
+    ],
+    "classified": true
+  },
+  {
+    "id": "d0d1b03425cc867992c3fc99c08080479332fa5f",
+    "title": "「もしこのゲームをパクったら？」人気ストリーマーが配信中にAIでインディゲームを複製。開発者の不安広がる | テクノエッジ TechnoEdge",
+    "url": "https://www.techno-edge.net/article/2026/12/26/6177.html",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-26T19:11:30+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「もしこのゲームをパクったら？」人気ストリーマーが配信中にAIでインディゲームを複製。開発者の不安広がる",
+    "hashtags": [
+      "インディゲーム",
+      "生成AI",
+      "ゲーム開発"
+    ],
+    "classified": true
+  },
+  {
+    "id": "60cda6f1fcb2d2f39dfa0a8eb8555aa933aac328",
+    "title": "私はMuseと生きていく",
+    "url": "https://zenn.dev/k1ch/articles/muse-life-2026",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-25T07:07:15+09:00",
+    "published_display": "2026/12/25 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "私はMuseと生きていく",
+    "hashtags": [
+      "Muse",
+      "AIエッセイ",
+      "日記"
+    ],
+    "classified": true
+  },
+  {
+    "id": "a4a76a331dbf3af7751ce71303985b497e2c7dc1",
+    "title": "WindowsのSSD、実は「HDD時代の命令」を変換して動かしていた。本来の速さを引き出す新ドライバー、Windows 11にも導入へ - すまほん!!",
+    "url": "https://smhn.info/202612-windows-11-native-nvme-driver-scsi-translation",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-26T10:25:00+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "windows",
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "WindowsのSSD、実は「HDD時代の命令」を変換して動かしていた。本来の速さを引き出す新ドライバー、Windows 11にも導入へ",
+    "hashtags": [
+      "Windows11",
+      "SSD",
+      "ドライバー"
+    ],
+    "classified": true
+  },
+  {
+    "id": "e2bea0ece511834c9f6da21b9b88fc8114c22fe6",
+    "title": "CI/CD をコツコツ改善したら、半分の時間になった",
+    "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-25T20:12:19+09:00",
+    "published_display": "2026/12/25 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "CI/CD をコツコツ改善したら、半分の時間になった",
+    "hashtags": [
+      "CICD",
+      "開発効率化",
+      "インフラ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "40822163a358ca84284e0c2034ee7ef052929517",
+    "title": "ビル・ゲイツが警鐘「AIで仕事は永久に失われる」　リスキリングが無意味になる時代の生存戦略 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+    "url": "https://forbesjapan.com/articles/detail/109990",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-26T16:39:03+09:00",
+    "published_display": "2026/12/26 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "ビル・ゲイツが警鐘「AIで仕事は永久に失われる」　リスキリングが無意味になる時代の生存戦略",
+    "hashtags": [],
+    "classified": true
+  }
+]
