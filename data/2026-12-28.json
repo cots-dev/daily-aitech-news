@@ -1095,5 +1095,507 @@
     "title_ja": "DeepSeekなどの格安オープンモデルに脅かされるAnthropicがロビー活動によるAI規制で競争を封じようとしているとの指摘",
     "hashtags": [],
     "classified": true
+  },
+  {
+    "id": "5aa5dcf6936f44ffbbb93603b01f2a65aa0974d3",
+    "title": "最近の脆弱性通知の増加に対してPMとして出来る対策を検討してみた - 脆弱性の影響確認ってどう対応する？ -",
+    "url": "https://qiita.com/t-ishimaru-oss/items/f39cc2de562c47b3293d",
+    "source": "Qiita（タグ: powerautomate）",
+    "published": "2026-12-28T10:51:26+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "最近の脆弱性通知の増加に対してPMとして出来る対策を検討してみた - 脆弱性の影響確認ってどう対応する？ -",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "3701dd98d1998ffafc1166b4bd4a1795339370b4",
+    "title": "Excel Copilot の interactive-canvasで、データの見方を広げる",
+    "url": "https://note.com/hima2b4/n/n3e075ca80c40",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-28T11:44:02+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356620169/rectangle_large_type_2_734b6d8387458e5544cfe1c33a299ff5.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Excel Copilot の interactive-canvasで、データの見方を広げる",
+    "hashtags": [
+      "Excel",
+      "Copilot"
+    ],
+    "classified": true
+  },
+  {
+    "id": "e1dbb1f61ea57cf85dc95b8bebf75fd8ebe1a9dd",
+    "title": "MS OfficeのCopilotで便利だったこと。",
+    "url": "https://note.com/n2_taki/n/n0b6fdabfefad",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-28T11:37:50+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "MS OfficeのCopilotで便利だったこと。",
+    "hashtags": [
+      "Copilot",
+      "Office"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f039d41d947067e5e44ef2aca928085b25134264",
+    "title": "僕とAIで決める2026年写真グランプリ！",
+    "url": "https://note.com/nachtigall55/n/n25107548ebc6",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-28T11:27:00+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356801860/rectangle_large_type_2_89009912fffdc940e9345bf92908a6e7.jpg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "僕とAIで決める2026年写真グランプリ！",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "648395d8f3d9420fcc26e22751fda8b336f093a0",
+    "title": "Perplexityが作った資料をOfficeやGoogle Workspaceで直し、同じ作業へ戻せるように｜AIサービスニュース",
+    "url": "https://note.com/ai_tamaki/n/na520e4f2e8b6",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-28T11:21:10+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356999113/rectangle_large_type_2_3281a9007ec6e8f6f23288b34ae24306.png?width=800",
+    "excluded": false,
+    "tags": [
+      "news",
+      "ai",
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Perplexityが作った資料をOfficeやGoogle Workspaceで直し、同じ作業へ戻せるように",
+    "hashtags": [
+      "Perplexity",
+      "Office"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f2df56d73e2a52395efc2ba0ce02fd41fd145088",
+    "title": "現場で使えるAI①｜「あの規定、どこにありますか」が減る。Copilotノートブックで作る、社内資料に聞ける場所",
+    "url": "https://note.com/kino_ih0914/n/nc71f79d5e72a",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-28T11:16:32+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356541331/rectangle_large_type_2_74d2364e14fb479599c8e61fae48df98.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "現場で使えるAI①｜「あの規定、どこにありますか」が減る。Copilotノートブックで作る、社内資料に聞ける場所",
+    "hashtags": [
+      "Copilot",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "895da0f6707d2127164ffd796bc37e3129d7cd06",
+    "title": "承認待ちの通知が1日に正の字1つを超えたら、AIに任せる作業を増やさない",
+    "url": "https://note.com/clownfish_0823/n/nfbf3c3e66455",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-28T11:14:26+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357044541/rectangle_large_type_2_7f3d738a6fb378b4ca6ce58c7fb87dcc.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "承認待ちの通知が1日に正の字1つを超えたら、AIに任せる作業を増やさない",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "e5d5370417df17884e6128086e612aa9c30967cc",
+    "title": "Microsoft 365 Copilotでできること・できないこと｜無料のCopilot Chatとの違い",
+    "url": "https://note.com/kouhei0121/n/n5846ee82e320",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-28T11:05:32+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/351454317/rectangle_large_type_2_d74bb768c1d44236b657a64652704cae.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": false,
+    "title_ja": "Microsoft 365 Copilotでできること・できないこと｜無料のCopilot Chatとの違い",
+    "hashtags": [
+      "Copilot",
+      "Microsoft365"
+    ],
+    "classified": true
+  },
+  {
+    "id": "34c5223de6cabf152f31ec1bd1f22d011e5565a6",
+    "title": "AI六人衆 第26話｜全体を、一枚で見る",
+    "url": "https://note.com/poc3380/n/nc9d5fb14a9f2",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-28T10:53:18+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357033576/rectangle_large_type_2_8882f5e806b41562c273d9297a604d3a.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AI六人衆 第26話｜全体を、一枚で見る",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "492bbe2d961fb75b5f3e5cfb7ee039d9b8767770",
+    "title": "AIは、もう指示を待たない——2027年、私たちの生活にどこまで入ってくるのか？",
+    "url": "https://note.com/lucky_rhino967/n/n0da3eb033661",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-28T10:40:43+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357027273/rectangle_large_type_2_164c0d1aaf75085b6556d5ecd70303ac.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AIは、もう指示を待たない——2027年、私たちの生活にどこまで入ってくるのか？",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "ef07b108ac3a330c6eba1a258923cd630d27615b",
+    "title": "AIに作らせる前に聞くのは、作り方ではなく「いつまで使うか」",
+    "url": "https://note.com/yorimichi_prompt/n/n3ec7ef64a017",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-28T11:51:11+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "AIに作らせる前に聞くのは、作り方ではなく「いつまで使うか」",
+    "hashtags": [
+      "AI",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "149b6ff116e9ac50e0f70ee85432e79f1f30d478",
+    "title": "無料レシピ「成人式の振袖」をタグごとに｜袖に手を入れるタグの作例は、Tシャツ姿だった",
+    "url": "https://note.com/pochi91616/n/n92ea4f37e28a",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-28T11:50:33+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357062122/rectangle_large_type_2_2f77032886a2b71ac9fbe068394be44d.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "無料レシピ「成人式の振袖」をタグごとに｜袖に手を入れるタグの作例は、Tシャツ姿だった",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "8b8d874ad5f79c261466dd9d84325c898ab30068",
+    "title": "Mischievous Embrace~悪戯な抱擁~",
+    "url": "https://note.com/yana_aict/n/n8e78cca6f1c3",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-28T11:50:03+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356335146/rectangle_large_type_2_b06fd1aab170e3964ad981c5f59b8de5.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Mischievous Embrace~悪戯な抱擁~",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "c651eadb5ad2796a36d24394ff8fb0cd1acdfcd9",
+    "title": "年末年始の献立と買い物をAIにまとめてもらったら、買い忘れが減った話",
+    "url": "https://note.com/kf74/n/nb50f3338527c",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-28T11:49:00+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357060618/rectangle_large_type_2_f5d225411f061ef83eda59545f0ab9f7.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "年末年始の献立と買い物をAIにまとめてもらったら、買い忘れが減った話",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "fcc117b6e814c315aa81da62773a899fc3e2eb82",
+    "title": "ChatGPTの答えがイマイチな人へ。「3行」足すだけで使いやすくなる頼み方",
+    "url": "https://note.com/tender_bear1135/n/nbd086724e756",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-28T11:48:52+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "ChatGPTの答えがイマイチな人へ。「3行」足すだけで使いやすくなる頼み方",
+    "hashtags": [
+      "ChatGPT",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "da1909e06cb274549f768eaa689262a553e2ee58",
+    "title": "フィギュア箱入り｜コピペで全部できる",
+    "url": "https://note.com/prompt_museum/n/nd7a96c398675",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-28T11:43:15+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357058060/rectangle_large_type_2_3874cb64d66c4a801ce4e7e2ee554f6c.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "フィギュア箱入り｜コピペで全部できる",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "69691ac9d4e727b2b5e85011c95ac60d17eb8068",
+    "title": "〖無料〗共通テスト・受験直前の勉強管理テンプレート5選｜週間計画・問題集記録・ガントチャート",
+    "url": "https://note.com/templatehubfree/n/n257c195d1606",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-28T11:50:37+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356229125/rectangle_large_type_2_f8cfba6503bb90ef060ddbe0271e4f21.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "〖無料〗共通テスト・受験直前の勉強管理テンプレート5選｜週間計画・問題集記録・ガントチャート",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "b4e131a6192c483b5a55ee3a436f2321ce5d345d",
+    "title": "月末のコピペ作業が減る「区切り位置」と基本関数3選",
+    "url": "https://note.com/calm_mango7688/n/ne189c3e56388",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-28T11:50:03+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356196544/rectangle_large_type_2_4a01cb4ce352849a4e7a0efdaf0ab570.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "月末のコピペ作業が減る「区切り位置」と基本関数3選",
+    "hashtags": [
+      "Excel",
+      "関数"
+    ],
+    "classified": true
+  },
+  {
+    "id": "989ef4aadbe880c0c0263778b6f205e326af784b",
+    "title": "ExcelのXLOOKUP、数字が合っていても安心できない理由｜同じIDが2件あったら？",
+    "url": "https://note.com/ao_kaiteki_life/n/n84ad3418dc9a",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-28T11:45:24+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "ExcelのXLOOKUP、数字が合っていても安心できない理由｜同じIDが2件あったら？",
+    "hashtags": [
+      "Excel",
+      "XLOOKUP"
+    ],
+    "classified": true
+  },
+  {
+    "id": "051e0f5b6e01d350d2314c051b48961236c89c88",
+    "title": "紙の日報をChatGPTでExcel化したら、どこまで正確に読み取れる？",
+    "url": "https://note.com/kabaji/n/n7753334fc90e",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-28T11:40:04+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357025511/rectangle_large_type_2_534fe01b162ab842dd3034586c78521b.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "紙の日報をChatGPTでExcel化したら、どこまで正確に読み取れる？",
+    "hashtags": [
+      "ChatGPT",
+      "Excel"
+    ],
+    "classified": true
+  },
+  {
+    "id": "6abdb1db451ca6fe70cf89591e238a3112e4e6ec",
+    "title": "利益計算シート（Excel）のダウンロードと使い方",
+    "url": "https://note.com/nori_planner/n/na81ce6207ce4",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-28T11:36:28+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357051709/rectangle_large_type_2_d02f96f1225fc06c5a9d31449490e505.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "利益計算シート（Excel）のダウンロードと使い方",
+    "hashtags": [
+      "Excel",
+      "テンプレート"
+    ],
+    "classified": true
+  },
+  {
+    "id": "973e68fca4abb50feedcf6a7dbc9e0ce790c853b",
+    "title": "“官僚の徹夜”はなくなるか？　政府職員が使う「国会答弁AI」の実力",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html",
+    "source": "ITmedia AI+",
+    "published": "2026-12-28T11:00:00+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "“官僚の徹夜”はなくなるか？　政府職員が使う「国会答弁AI」の実力",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "b44cc5a7effbc3c2becbf95a8bde898c47da345a",
+    "title": "「Claude 3D Builds」β版公開　自然言語で3D設計から動作検証まで",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
+    "source": "ITmedia AI+",
+    "published": "2026-12-28T11:00:00+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news",
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "「Claude 3D Builds」β版公開　自然言語で3D設計から動作検証まで",
+    "hashtags": [
+      "Claude",
+      "Anthropic"
+    ],
+    "classified": true
+  },
+  {
+    "id": "4491deba0ffcf9a929ab8b35410375394a92fe18",
+    "title": "私のMuseが勝手に“恥ずかしいメモ”まで漏らした……Muse同士の“公式SNS”「Network」、Metaの狙いはどこに",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-28T10:26:55+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "私のMuseが勝手に“恥ずかしいメモ”まで漏らした……Muse同士の“公式SNS”「Network」、Metaの狙いはどこに",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "59adc6c7917ddffe3c22d9afccb54f1573422e18",
+    "title": "建設コンサルタント・設計事務所向けのAI導入支援「建設コンサルタントAI（KENCON AI）」の提供を開始",
+    "url": "https://ascii.jp/elem/000/004/464/4464773/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-28T10:00:00+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "建設コンサルタント・設計事務所向けのAI導入支援「建設コンサルタントAI（KENCON AI）」の提供を開始",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "33888d88c9e53dfb060df0471ee60aee38953fdf",
+    "title": "AI広告は、普段使うSNSで受け止め方が大きく分かれる。12種類の広告すべてで「嫌」の割合はX・Threads利用者が最も高く、TikTok利用者が最も低い",
+    "url": "https://ascii.jp/elem/000/004/464/4464767/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-28T10:00:00+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AI広告は、普段使うSNSで受け止め方が大きく分かれる。12種類の広告すべてで「嫌」の割合はX・Threads利用者が最も高く、TikTok利用者が最も低い",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "21f527f311ab076a147c0d5ce5361642b53e0964",
+    "title": "VirtualHatch、ユニバーサルロボットの協力を得て、汎用AIによるロボット制御基盤「AGEHA」の実機検証を開始",
+    "url": "https://ascii.jp/elem/000/004/464/4464764/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-28T10:00:00+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "VirtualHatch、ユニバーサルロボットの協力を得て、汎用AIによるロボット制御基盤「AGEHA」の実機検証を開始",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "d24746a5dc6b56805f81ac9bb9eb99e00701f714",
+    "title": "【AIの資格ランキング1位は生成AIパスポートで37％】横浜市でAIの資格を持つ人と学ぶ人79人に調査！教室は片道30分までが72％",
+    "url": "https://ascii.jp/elem/000/004/464/4464762/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-28T10:00:00+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【AIの資格ランキング1位は生成AIパスポートで37％】横浜市でAIの資格を持つ人と学ぶ人79人に調査！教室は片道30分までが72％",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "733a10c498c8775bf164019c10d9f9c61e725786",
+    "title": "仕入先からの値上げの妥当性を検証するAIサービス「newji price」、事前登録を開始",
+    "url": "https://ascii.jp/elem/000/004/464/4464777/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-28T09:50:00+09:00",
+    "published_display": "2026/12/28 Mon",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "仕入先からの値上げの妥当性を検証するAIサービス「newji price」、事前登録を開始",
+    "hashtags": [],
+    "classified": true
   }
 ]
