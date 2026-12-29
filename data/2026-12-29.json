@@ -1184,5 +1184,468 @@
     "title_ja": "What peer review missed",
     "hashtags": [],
     "classified": true
+  },
+  {
+    "id": "7dd5b48c04bf27c785309ea7e608b229472256a4",
+    "title": "92万円超で「Mac Studio」を2台購入、8カ月後に1台を売却　それでもローカルLLM用に“残してよかった”理由",
+    "url": "https://www.itmedia.co.jp/pcuser/articles/2612/29/news018.html",
+    "source": "ITmedia PC USER",
+    "published": "2026-12-29T12:00:00+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "92万円超で「Mac Studio」を2台購入、8カ月後に1台を売却　それでもローカルLLM用に“残してよかった”理由",
+    "hashtags": [
+      "MacStudio",
+      "ローカルLLM"
+    ],
+    "classified": true
+  },
+  {
+    "id": "471175ce000466281380a0dd8574af4d2fdebe6c",
+    "title": "kintoneのCSVで取引先名が見つからないときに見る先頭3バイト",
+    "url": "https://qiita.com/eiri_ai/items/18eb05d3ac4144e8968c",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-29T12:24:14+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "kintoneのCSVで取引先名が見つからないときに見る先頭3バイト",
+    "hashtags": [
+      "kintone",
+      "CSV",
+      "文字コード"
+    ],
+    "classified": true
+  },
+  {
+    "id": "116b8559f0a1a721e607ff4c9dfd75dab9b4088d",
+    "title": "会社ではCopilotしか使えない。と思っていたら、私より私の仕事を覚えていた。",
+    "url": "https://note.com/joyful_hyssop847/n/nc30050856145",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-29T13:38:34+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357693720/rectangle_large_type_2_6a4b922edaab06d4161ec17b60b9cf0a.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "会社ではCopilotしか使えない。と思っていたら、私より私の仕事を覚えていた。",
+    "hashtags": [
+      "Copilot",
+      "業務活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "b2401e28d2aa0bb5fef61dc724f49dba63e12417",
+    "title": "Copilotのおすすめ機能5選。無料で試せることと、12月31日までの「サインイン」",
+    "url": "https://note.com/ata_ai1112/n/n2627d30ea76b",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-29T12:50:06+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357667602/rectangle_large_type_2_6b27bfc89ac7964203f4c83c76c5747d.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "Copilotのおすすめ機能5選。無料で試せることと、12月31日までの「サインイン」",
+    "hashtags": [
+      "Copilot",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "28dde6722b00bf4beeb79a4b5a96f20f1756afa2",
+    "title": "要件定義書の「要検討」の行は、Claude Codeに渡さない",
+    "url": "https://note.com/clownfish_0823/n/n2274dd65736c",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-29T13:16:47+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357696685/rectangle_large_type_2_481579c384245a0b9ab67a069fbfea13.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "要件定義書の「要検討」の行は、Claude Codeに渡さない",
+    "hashtags": [
+      "ClaudeCode",
+      "要件定義"
+    ],
+    "classified": true
+  },
+  {
+    "id": "706474aa3f8578d916773ee4cafb806a805f9f21",
+    "title": "献立をAIに考えてもらうプロンプト｜冷蔵庫の食材から1週間分まで",
+    "url": "https://note.com/masabee00001/n/n0da00b72a5d5",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-29T13:16:30+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357696291/rectangle_large_type_2_f8d31e0ea6eaff2afd931660c4e22175.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "献立をAIに考えてもらうプロンプト｜冷蔵庫の食材から1週間分まで",
+    "hashtags": [
+      "AI活用",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "888369f36e33169074274d7c3cdfe338993d2dd2",
+    "title": "ChatGPTでアジェンダ作成｜時間配分に悩む初心者へ。メモの順番のまま表にするプロンプト",
+    "url": "https://note.com/teiji_shigoto_ai/n/n8e3461920554",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-29T13:15:07+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357318948/rectangle_large_type_2_1cce7939ef14d941389b39c3fb5bb3d8.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "ChatGPTでアジェンダ作成｜時間配分に悩む初心者へ。メモの順番のまま表にするプロンプト",
+    "hashtags": [
+      "ChatGPT",
+      "プロンプト",
+      "アジェンダ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "9acfb58e9a0c84eca2ff031f627c318903470470",
+    "title": "休み明けのメール地獄を30分で終わらせる。私がAIでやっている「優先順位付け→返信下書き」の手順",
+    "url": "https://note.com/just_abelia5696/n/nf8aaab9213ea",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-29T13:11:11+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "休み明けのメール地獄を30分で終わらせる。私がAIでやっている「優先順位付け→返信下書き」の手順",
+    "hashtags": [
+      "AI活用",
+      "メール作成",
+      "時短ワザ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "acf6f939868c2369006570c4ee8c3a2f299b78c7",
+    "title": "【比較あり】82点→68点。同じAIでもここまで変わる「プロンプトの差」",
+    "url": "https://note.com/limber_takin8126/n/nd9a8c6f2ae1a",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-29T13:10:22+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357695570/rectangle_large_type_2_f0452ab0180e749236a4287ce3b73715.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "【比較あり】82点→68点。同じAIでもここまで変わる「プロンプトの差」",
+    "hashtags": [
+      "プロンプト",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "4a411e8b1618d916edb705c85481e158f33956fe",
+    "title": "ChatGPTに金融データが入った12月22日｜家庭で真似できる文書比較の3つの型",
+    "url": "https://note.com/rei_ailab/n/nb1ea5fa9edc1",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-29T13:09:35+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "ChatGPTに金融データが入った12月22日｜家庭で真似できる文書比較の3つの型",
+    "hashtags": [
+      "ChatGPT",
+      "文書比較"
+    ],
+    "classified": true
+  },
+  {
+    "id": "2ce5b3b56cafbda10dd08a54f8860319f303abe9",
+    "title": "SkydiveがWindowsにも来た12月18日｜自宅PCで試す3つの作業と止め方",
+    "url": "https://note.com/rei_ailab/n/n62b32c8053b7",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-29T13:06:26+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "SkydiveがWindowsにも来た12月18日｜自宅PCで試す3つの作業と止め方",
+    "hashtags": [
+      "Windows",
+      "フリーソフト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "e68f17b070484be17d92fe6a636ed21b5997d3df",
+    "title": "AI初心者が気になる本3冊を比べてみた【価格・ページ数・対象読者】",
+    "url": "https://note.com/rkun_ai_note/n/nf0ec314b50ea",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-29T13:06:11+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357688647/rectangle_large_type_2_8559cd3a8181243d7a2feaaf25d84f2b.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AI初心者が気になる本3冊を比べてみた【価格・ページ数・対象読者】",
+    "hashtags": [
+      "AI本",
+      "書籍比較"
+    ],
+    "classified": true
+  },
+  {
+    "id": "2d747959a7d33a4f2ea0ebae4599955b04c43b55",
+    "title": "【AI仕事術・テーマ別】家庭向け｜年末の大掃除は、場所別に分けてから始める｜段取りメモの型｜段取りプロンプト3本付き",
+    "url": "https://note.com/shokushu_aijutsu/n/n0a7e53a2e39c",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-29T13:02:08+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357444585/rectangle_large_type_2_22aa2f144857495cf65ab414b5efcbc6.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【AI仕事術・テーマ別】家庭向け｜年末の大掃除は、場所別に分けてから始める｜段取りメモの型｜段取りプロンプト3本付き",
+    "hashtags": [
+      "プロンプト",
+      "家事活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "ad06280f13a1ed88706e3cae6b0fa7b55807b128",
+    "title": "【仕事始めの準備】ChatGPTに年末のメモを渡して「最初の30分」を決める方法",
+    "url": "https://note.com/aiuse/n/n3265b2d79fee",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-29T13:01:53+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "【仕事始めの準備】ChatGPTに年末のメモを渡して「最初の30分」を決める方法",
+    "hashtags": [
+      "ChatGPT",
+      "仕事術",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "38e6f90bb208f46d9c850beae7c8d08a3084f71d",
+    "title": "協力会社の請求書チェックをExcelで自動化する方法｜人工集計との突合で支払いミスを防ぐ",
+    "url": "https://note.com/foda_tools/n/n9375c5b7be5f",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-29T13:36:15+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357705169/rectangle_large_type_2_efed151960d915c074f245f6bc609bc5.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "協力会社の請求書チェックをExcelで自動化する方法｜人工集計との突合で支払いミスを防ぐ",
+    "hashtags": [
+      "Excel",
+      "請求書チェック",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "fc5f6669534a48cde9ac2ac8e15f7e038cdc396a",
+    "title": "【初心者向け】Excelチュートリアル｜16分で全部わかる",
+    "url": "https://note.com/job_jitan/n/n6752d4147cc5",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-29T13:34:14+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357704183/rectangle_large_type_2_fdf56254a5327ecd7957f224310d583a.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "【初心者向け】Excelチュートリアル｜16分で全部わかる",
+    "hashtags": [
+      "Excel",
+      "チュートリアル"
+    ],
+    "classified": true
+  },
+  {
+    "id": "208595b63012fa89378e23914c2e7a2fc74b3084",
+    "title": "「重複の削除」で消えないダブりは、表記ゆれが犯人",
+    "url": "https://note.com/hiiro052794/n/n428fcdfa8acf",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-29T13:32:16+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "「重複の削除」で消えないダブりは、表記ゆれが犯人",
+    "hashtags": [
+      "Excel",
+      "重複削除",
+      "データ整理"
+    ],
+    "classified": true
+  },
+  {
+    "id": "432ab21828bdf037c11a8f53ddc98785262a5e45",
+    "title": "Excelで週ごとの支出合計を一度に出す｜BYROWの行単位の計算を確かめよう",
+    "url": "https://note.com/juicy_iguana4653/n/n2ab373b3be68",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-29T13:29:31+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357702596/rectangle_large_type_2_de4622e1b5f576990f77f017c36c69cd.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Excelで週ごとの支出合計を一度に出す｜BYROWの行単位の計算を確かめよう",
+    "hashtags": [
+      "Excel",
+      "BYROW関数",
+      "集計"
+    ],
+    "classified": true
+  },
+  {
+    "id": "1201b0f18ddad100d32af61444daf3463cc412a7",
+    "title": "手書きの数字、まだ1つずつ打ち込んでいませんか？スマホで撮って、これ試してみて！",
+    "url": "https://note.com/hitori_sanbou/n/n5154044e5775",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-29T13:28:19+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357701960/rectangle_large_type_2_a863f63d8118e442d9dc2927af97fcba.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "手書きの数字、まだ1つずつ打ち込んでいませんか？スマホで撮って、これ試してみて！",
+    "hashtags": [
+      "Excel",
+      "データ入力",
+      "時短ワザ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "2b3811098af591525e7488cd7fa5f77668e875a8",
+    "title": "内見2件はどちらの部屋？ 賃貸の募集報告に使える無料CSVと記入例",
+    "url": "https://note.com/just_crab8187/n/n7389b30bd0af",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-29T13:26:15+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357701042/rectangle_large_type_2_a4c1448aa19af0cbaefc8a41fb23499e.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "内見2件はどちらの部屋？ 賃貸の募集報告に使える無料CSVと記入例",
+    "hashtags": [
+      "Excel",
+      "CSV"
+    ],
+    "classified": true
+  },
+  {
+    "id": "6af56f5c656c17b045524c0eb46800d45602eb5e",
+    "title": "家計簿の分類ルールは「1店舗＝1カテゴリ」で作ると続く",
+    "url": "https://note.com/anko_kakeibo/n/nfb9b0d1d61c1",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-29T13:20:38+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357697377/rectangle_large_type_2_7dfb04699153ca9236e59373c9cdae36.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "家計簿の分類ルールは「1店舗＝1カテゴリ」で作ると続く",
+    "hashtags": [
+      "家計簿",
+      "Excel"
+    ],
+    "classified": true
+  },
+  {
+    "id": "6a5be7cdbc7128a8c1c84a56bcfe863abab589d8",
+    "title": "【開発記録#2】Excel集計の汎用化は「それ、作れるの？」から。欲張ったら自滅した話",
+    "url": "https://note.com/aoiaishigoto/n/n47af747c41cc",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-29T13:14:32+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357693393/rectangle_large_type_2_26ab84ac63dbe5a0b0c16388a1f9af9c.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【開発記録#2】Excel集計の汎用化は「それ、作れるの？」から。欲張ったら自滅した話",
+    "hashtags": [
+      "Excel",
+      "開発記録"
+    ],
+    "classified": true
+  },
+  {
+    "id": "1b6fa5b0a3e0de415b0bb0d6fd8fc9c4cce1f158",
+    "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
+    "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-29T12:00:00+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
+    "hashtags": [
+      "AIニュース",
+      "シミュレーション",
+      "Alibaba"
+    ],
+    "classified": true
+  },
+  {
+    "id": "44ab84104b86ba145f332b2ac9649b127d08cf1c",
+    "title": "【不動産活用・宿泊事業のAIO事例】ハウスバード株式会社様｜AI推奨率3.0%→10.5%・調査対象38社中2位、AI経由のサイト流入も約1.5倍に｜アムール株式会社",
+    "url": "https://ascii.jp/elem/000/004/465/4465073/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-29T10:10:00+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【不動産活用・宿泊事業のAIO事例】ハウスバード株式会社様｜AI推奨率3.0%→10.5%・調査対象38社中2位、AI経由のサイト流入も約1.5倍に｜アムール株式会社",
+    "hashtags": [
+      "AI事例",
+      "マーケティング"
+    ],
+    "classified": true
   }
 ]
