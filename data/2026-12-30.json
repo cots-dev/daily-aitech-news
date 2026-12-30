@@ -954,5 +954,626 @@
     "title_ja": "北朝鮮IT技術者、AIで身分偽り帯広企業に潜入　核開発の外貨稼ぎか",
     "hashtags": [],
     "classified": true
+  },
+  {
+    "id": "1aeb6e18bb508359b858d161a673a43e4b8653cf",
+    "title": "窓の杜が選ぶ！ 2026年注目のニュースは「Excel」の「=COPILOT()」関数廃止 ～今年はLhaplusの首位陥落も／年間アクセスランキングTOP25【やじうまの杜】",
+    "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2168227.html",
+    "source": "窓の杜",
+    "published": "2026-12-30T11:05:00+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "窓の杜が選ぶ！ 2026年注目のニュースは「Excel」の「=COPILOT()」関数廃止 ～今年はLhaplusの首位陥落も／年間アクセスランキングTOP25【やじうまの杜】",
+    "hashtags": [
+      "Excel",
+      "Copilot",
+      "ニュース"
+    ],
+    "classified": true
+  },
+  {
+    "id": "a2f82dcc10cc92e7fa61b8a9fd42719fcba410af",
+    "title": "Excel マクロでエラーバー付きトレンドグラフを作ってみた",
+    "url": "https://qiita.com/secondcupstudies/items/ec2dd66300212e359847",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-30T11:10:00+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Excel マクロでエラーバー付きトレンドグラフを作ってみた",
+    "hashtags": [
+      "Excel",
+      "マクロ",
+      "VBA"
+    ],
+    "classified": true
+  },
+  {
+    "id": "18573b2c23bddec66154a107039d19bf5d89bd4b",
+    "title": "Excel マクロでエラーバー付きトレンドグラフを作ってみた　作成コード",
+    "url": "https://qiita.com/secondcupstudies/items/cfebb202707ffa005f4a",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-30T11:07:18+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Excel マクロでエラーバー付きトレンドグラフを作ってみた　作成コード",
+    "hashtags": [
+      "Excel",
+      "マクロ",
+      "VBA"
+    ],
+    "classified": true
+  },
+  {
+    "id": "96f16b1d759309043de405fb60ca039131dd2821",
+    "title": "第7話　煩悩だらけの除夜の鐘 制作秘話（失敗談メイン）",
+    "url": "https://note.com/lithe_prawn7129/n/n7f3c8340b524",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-30T12:28:24+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358280928/rectangle_large_type_2_3935ce4cdd7f947d2b6e0a50c67573b3.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "第7話　煩悩だらけの除夜の鐘 制作秘話（失敗談メイン）",
+    "hashtags": [
+      "Copilot",
+      "エッセイ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "15963c3138fb4f197260c2c68a739d4a467f7cd9",
+    "title": "【年越し企画】　振り返らない年末 ── 3つのAIに「今年の自分」を観測させてみた。",
+    "url": "https://note.com/frame0918/n/n430113b81cd0",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-30T12:18:40+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358274419/rectangle_large_type_2_0a0ffe3107bb2f51a87cdc80a6e5cfe9.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【年越し企画】　振り返らない年末 ── 3つのAIに「今年の自分」を観測させてみた。",
+    "hashtags": [
+      "AI",
+      "Copilot"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f734ab35cbc126cee2fcc86544e9ae52334c62de",
+    "title": "部長に「何を決めるの？」と言われない週報には、一番上に〇〇の欄がある⁉",
+    "url": "https://note.com/copilot_otaku/n/nb4f8bc2df330",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-30T12:13:04+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358275961/rectangle_large_type_2_f0311b8d78fdb99906c39108d0c44fdb.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "部長に「何を決めるの？」と言われない週報には、一番上に〇〇の欄がある⁉",
+    "hashtags": [
+      "週報",
+      "ビジネススキル",
+      "Copilot"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f4c52df57d0416646f3088eb5bb4431504791aa2",
+    "title": "Copilotに定期作業を任せる前の3つの確認",
+    "url": "https://note.com/oyakudachi_hompo/n/n1ab439c34c54",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-30T12:03:35+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/353211674/rectangle_large_type_2_ebce7f6ff163f12a8dbdfa9da39c3fcd.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "Copilotに定期作業を任せる前の3つの確認",
+    "hashtags": [
+      "Copilot",
+      "業務効率化",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f8dd802d3a97a33c66aa0d1c2d6f2710015a6133",
+    "title": "AIに四苦八苦",
+    "url": "https://note.com/m_8738/n/n5575b12b8828",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-30T11:56:02+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358156336/rectangle_large_type_2_bd36675a62e2ca1b8fbd1d0880edade6.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AIに四苦八苦",
+    "hashtags": [
+      "AI",
+      "雑記"
+    ],
+    "classified": true
+  },
+  {
+    "id": "fd94c06d94e25cef3ce38643d43c3a4182c8a838",
+    "title": "TeamsのCopilotで何ができる？ 10機能と無料・有料の違い",
+    "url": "https://note.com/maru_aiwork/n/n041287f6d554",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-30T11:53:34+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358248664/rectangle_large_type_2_75283d01fa2e1dbfb6d631cbf4bce1f0.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": false,
+    "title_ja": "TeamsのCopilotで何ができる？ 10機能と無料・有料の違い",
+    "hashtags": [
+      "Teams",
+      "Copilot",
+      "Microsoft365"
+    ],
+    "classified": true
+  },
+  {
+    "id": "6587951bd9de8cf6f7b8a6d459116196d9b5fb93",
+    "title": "少し悩む。",
+    "url": "https://note.com/ccdd08/n/n1421f769d713",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-30T11:48:27+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358247996/rectangle_large_type_2_f6e082cdf08499dc94033a9193a796b0.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "少し悩む。",
+    "hashtags": [
+      "つぶやき"
+    ],
+    "classified": true
+  },
+  {
+    "id": "4c8a34b6e30c9e54a385fa9ad7d8612b71fc823e",
+    "title": "Excel Copilot 研修アンケート集計｜自由記述をテーマ別件数表と代表意見リストにする手順書テンプレート",
+    "url": "https://note.com/ai_shigoto216/n/n7716c5f611a5",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-30T11:40:53+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358248928/rectangle_large_type_2_ef7621352e81e81d6f024764216e8744.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Excel Copilot 研修アンケート集計｜自由記述をテーマ別件数表と代表意見リストにする手順書テンプレート",
+    "hashtags": [
+      "Excel",
+      "Copilot",
+      "アンケート集計"
+    ],
+    "classified": true
+  },
+  {
+    "id": "372772fb9918ac5fb30886b17315880f52eb7e2b",
+    "title": "断るメールで悩む時間が減る。OutlookのCopilotで返信の下書きを作る3つの手順",
+    "url": "https://note.com/yoshiaki_ai_/n/n3681d44a6b35",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-30T11:22:38+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358248389/rectangle_large_type_2_6a714a746bdd83e2eddfe169ffca6a55.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "断るメールで悩む時間が減る。OutlookのCopilotで返信の下書きを作る3つの手順",
+    "hashtags": [
+      "Outlook",
+      "Copilot",
+      "メール作成"
+    ],
+    "classified": true
+  },
+  {
+    "id": "89992a8c9d45e7a7202177dc7f254606c47b7a6f",
+    "title": "【AI動画の雪や白い息が不自然になる人へ】雪と息の見直し方3つ",
+    "url": "https://note.com/great_finch5195/n/na58a604dc4b3",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-30T12:14:37+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358275644/rectangle_large_type_2_5a8b98278d05fff888f11553c188c1f5.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【AI動画の雪や白い息が不自然になる人へ】雪と息の見直し方3つ",
+    "hashtags": [
+      "AI動画",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "7307abb632f51cbae440dc7cceaad7767d31cba5",
+    "title": "年末の挨拶文がかたすぎる問題。Claudeで「相手別3パターン」に整える方法",
+    "url": "https://note.com/ai_skill_lab55/n/n61d714093bd6",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-30T12:14:12+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358276642/rectangle_large_type_2_a00f4197fc9b46b864cac11064122469.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "年末の挨拶文がかたすぎる問題。Claudeで「相手別3パターン」に整える方法",
+    "hashtags": [
+      "Claude",
+      "プロンプト",
+      "メール作成"
+    ],
+    "classified": true
+  },
+  {
+    "id": "81ad9792be56481615442246af7313b094c0064f",
+    "title": "ポイント完全放置の仕組み。Museに裏方を任せて、自分は押すだけ",
+    "url": "https://note.com/oshimarusakamoto/n/na4cf7b462bf1",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-30T12:13:17+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358241833/rectangle_large_type_2_e3380d5713a176b8a307212f886a63b2.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "ポイント完全放置の仕組み。Museに裏方を任せて、自分は押すだけ",
+    "hashtags": [
+      "ポイ活",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "c05156153cd394ef008af7f82ba73fc0afd1ed7a",
+    "title": "仕事始めに保存したい、ChatGPTの指示文テンプレ5つ【コピペ可】",
+    "url": "https://note.com/diaby/n/n0b7ab1386511",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-30T12:11:42+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/356713044/rectangle_large_type_2_9bdc94df291d4ac51fd2f92ec5bc07fb.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "仕事始めに保存したい、ChatGPTの指示文テンプレ5つ【コピペ可】",
+    "hashtags": [
+      "ChatGPT",
+      "プロンプト",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "6c7b20090c509d94d02f49ed18ad57ce8c1018ab",
+    "title": "【管理職】年明けの進捗確認と声かけで使うプロンプト4選",
+    "url": "https://note.com/gaku_lab/n/n08bf8daa6ddb",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-30T12:10:55+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358274839/rectangle_large_type_2_6a147e59a23dd3cc894330c8d3a20902.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "【管理職】年明けの進捗確認と声かけで使うプロンプト4選",
+    "hashtags": [
+      "プロンプト",
+      "管理職",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "739a6b393833181e35f42d8f1299146c6e3eb9b5",
+    "title": "AIに数字の記録を手伝ってもらう方法",
+    "url": "https://note.com/koumei1919/n/n5c4d1e47a95f",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-30T12:04:46+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358270923/rectangle_large_type_2_3549efc5e8e07a0b6f7ebc1c710a1225.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "AIに数字の記録を手伝ってもらう方法",
+    "hashtags": [
+      "AI活用",
+      "プロンプト",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "52c686da920532d0a66afdcd93698b062391bb62",
+    "title": "Imp57,953・PV3,743・購入0件｜有料noteが売れない原因は価格の前に「購入意図流入38PV」で止まっていた",
+    "url": "https://note.com/ai_lab11100/n/nf920776881bc",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-30T12:04:28+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358267452/rectangle_large_type_2_a44b13a69a4a71ae3e45381d3ee51a8c.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Imp57,953・PV3,743・購入0件｜有料noteが売れない原因は価格の前に「購入意図流入38PV」で止まっていた",
+    "hashtags": [
+      "note販売",
+      "マーケティング"
+    ],
+    "classified": true
+  },
+  {
+    "id": "bcfda56b345aa19a2a5213b49d4a76f9cababc70",
+    "title": "会話履歴から、あなたをRPGキャラにしたら？コピペで使えるプロンプト",
+    "url": "https://note.com/kit_ai_create/n/n552aa4ad00d4",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-30T12:04:22+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357114230/rectangle_large_type_2_1adee4ce3025827e9b706f8f396c008b.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "会話履歴から、あなたをRPGキャラにしたら？コピペで使えるプロンプト",
+    "hashtags": [
+      "プロンプト",
+      "エンタメ",
+      "RPG"
+    ],
+    "classified": true
+  },
+  {
+    "id": "e2233857c1c68ad29bd5840c1beba2c10c4677e0",
+    "title": "2027年1月15日からのAmazon手数料改定｜自分の商品は1個いくら変わるか、Excelで出す",
+    "url": "https://note.com/hmy_data_lab/n/nc861de39b1a2",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-30T12:20:43+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "2027年1月15日からのAmazon手数料改定｜自分の商品は1個いくら変わるか、Excelで出す",
+    "hashtags": [
+      "Excel",
+      "Amazon",
+      "計算"
+    ],
+    "classified": true
+  },
+  {
+    "id": "69719930d4d11ae73a0153494ed8aeb0649b9802",
+    "title": "#16 【年2,400円の差を見逃さない】サブスクの年間費用を3ステップで棚卸しする",
+    "url": "https://note.com/calm_magpie1159/n/ne28cf7d916a6",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-30T12:20:26+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358279571/rectangle_large_type_2_99529cc093bc3418fc0ad3b10729bf03.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "#16 【年2,400円の差を見逃さない】サブスクの年間費用を3ステップで棚卸しする",
+    "hashtags": [
+      "Excel",
+      "サブスク",
+      "棚卸し"
+    ],
+    "classified": true
+  },
+  {
+    "id": "dc51e91090011cf19c673961c95964257a85bc35",
+    "title": "年末のExcelチェック。AIに「この数式、合ってる？」と聞く前に伝えたい3つのこと",
+    "url": "https://note.com/okada_sheetlog/n/nd4aa8005122f",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-30T12:19:43+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358278757/rectangle_large_type_2_76bd6c65df471b5b92bb7ec44cf17418.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "年末のExcelチェック。AIに「この数式、合ってる？」と聞く前に伝えたい3つのこと",
+    "hashtags": [
+      "Excel",
+      "AI活用",
+      "数式"
+    ],
+    "classified": true
+  },
+  {
+    "id": "e43ee39af10a394e96c6e75dc2c8afa4fa243073",
+    "title": "Googleスプレッドシート、絞り込んだのに売上が13,700円のまま？｜SUBTOTALで検算 #01",
+    "url": "https://note.com/ao_kaiteki_life/n/n614e567cfaae",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-30T12:16:40+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Googleスプレッドシート、絞り込んだのに売上が13,700円のまま？｜SUBTOTALで検算 #01",
+    "hashtags": [
+      "スプレッドシート",
+      "SUBTOTAL関数",
+      "Excel"
+    ],
+    "classified": true
+  },
+  {
+    "id": "e5d612e2d0bbe97dc0dd4b413f989d661efde7dd",
+    "title": "「脱Excel」の前に考えたいこと｜今までの資産を無駄にしない！Excel×ノーコード×生成AIで業務改善するという選択",
+    "url": "https://note.com/syuho/n/nd8c5d62eedb6",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-30T12:12:10+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358255145/rectangle_large_type_2_e5798683606cad27aec6373186df2b1e.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": false,
+    "title_ja": "「脱Excel」の前に考えたいこと｜今までの資産を無駄にしない！Excel×ノーコード×生成AIで業務改善するという選択",
+    "hashtags": [
+      "Excel",
+      "生成AI",
+      "業務改善"
+    ],
+    "classified": true
+  },
+  {
+    "id": "2adef88b20cda87e2e3dcaa64ddce62e2b9e9c56",
+    "title": "イベントの夜、500円足りない。全部数え直す前に見る3つ",
+    "url": "https://note.com/notespidy/n/nd75975cd4c4c",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-30T12:12:10+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358275484/rectangle_large_type_2_8d41c38ed3c7f744b08a94d8da69b74e.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "イベントの夜、500円足りない。全部数え直す前に見る3つ",
+    "hashtags": [
+      "Excel",
+      "会計",
+      "トラブル対処"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f30be157e97ab0111a8f88f633b741348566cbf6",
+    "title": "信頼度50%の赤保留が、10回中3回しか当らない。作り間違いか偶然か、Excelで試してみた",
+    "url": "https://note.com/akahoryu_dev/n/n5f14f3375d08",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-30T12:09:40+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357387730/rectangle_large_type_2_ea519a82b4045bcd6d52759ae5541841.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "信頼度50%の赤保留が、10回中3回しか当らない。作り間違いか偶然か、Excelで試してみた",
+    "hashtags": [
+      "Excel",
+      "ギャンブル",
+      "確率"
+    ],
+    "classified": true
+  },
+  {
+    "id": "ad0d22c934f018c5b6f64b123dd5eaddcb9e1e51",
+    "title": "【2027年1月開催】AI導入をPoCで終わらせない。「AI時代のFDE人材活用ワークショップ」をオンラインで開催",
+    "url": "https://ascii.jp/elem/000/004/465/4465148/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-30T09:00:00+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【2027年1月開催】AI導入をPoCで終わらせない。「AI時代のFDE人材活用ワークショップ」をオンラインで開催",
+    "hashtags": [
+      "AI",
+      "ワークショップ",
+      "イベント"
+    ],
+    "classified": true
+  },
+  {
+    "id": "8250e487c572c846d1f43bb30f97589f702a9d8f",
+    "title": "AI検索での言及を計測する「ワンコインAEO計測ツール」の提供を開始",
+    "url": "https://ascii.jp/elem/000/004/465/4465147/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-30T09:00:00+09:00",
+    "published_display": "2026/12/30 Wed",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "AI検索での言及を計測する「ワンコインAEO計測ツール」の提供を開始",
+    "hashtags": [
+      "AI",
+      "AEO",
+      "新サービス"
+    ],
+    "classified": true
+  },
+  {
+    "id": "7c0ab19e155e12e7297bc2924cb0553ad444db0f",
+    "title": "Microsoftのエンジニアが普段から使っているWindows 11の便利な設定10選",
+    "url": "https://news.mynavi.jp/techplus/article/20261229-5520300/",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-29T12:07:05+09:00",
+    "published_display": "2026/12/29 Tue",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "windows"
+    ],
+    "howto": true,
+    "title_ja": "Microsoftのエンジニアが普段から使っているWindows 11の便利な設定10選",
+    "hashtags": [
+      "Windows11",
+      "設定",
+      "時短"
+    ],
+    "classified": true
+  },
+  {
+    "id": "767bdd9e507889c51d3e0f8523dfc8c3d1ec0e60",
+    "title": "落穂拾い２｜ミレーの農婦が落穂を拾いまくるゲーム",
+    "url": "https://game.nishiibe.com/ochibo2/",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-27T13:08:12+09:00",
+    "published_display": "2026/12/27 Sun",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "落穂拾い２｜ミレーの農婦が落穂を拾いまくるゲーム",
+    "hashtags": [
+      "ゲーム",
+      "落穂拾い"
+    ],
+    "classified": true
   }
 ]
