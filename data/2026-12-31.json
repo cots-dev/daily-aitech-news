@@ -884,5 +884,576 @@
     "title_ja": "2026年解散・活動休止のこと - WASTE OF POPS 80s-90s",
     "hashtags": [],
     "classified": true
+  },
+  {
+    "id": "3d28673a286526167bd508351ffafca13f316577",
+    "title": "Excelの条件付き書式で赤くした行をCOUNTIFで数えると0になる理由",
+    "url": "https://qiita.com/actorlee007/items/7da2698d1b3e835f2955",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-31T11:50:34+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Excelの条件付き書式で赤くした行をCOUNTIFで数えると0になる理由",
+    "hashtags": [
+      "Excel",
+      "条件付き書式",
+      "関数"
+    ],
+    "classified": true
+  },
+  {
+    "id": "4bad0893af6f276a8b73b6c0fbcdbbffdc1d25ed",
+    "title": "Excelで三角循環するLET関数",
+    "url": "https://qiita.com/punte/items/9ab98470684c9a8478cc",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-31T10:41:15+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Excelで三角循環するLET関数",
+    "hashtags": [
+      "Excel",
+      "LET関数",
+      "関数"
+    ],
+    "classified": true
+  },
+  {
+    "id": "ac992a29aa0cc0fe0dca841ff67ff66f3ea7c96c",
+    "title": "Excel VBAでブラウザ操作を自動化：表のデータをWebフォームに入力する【SeleniumVBA】",
+    "url": "https://qiita.com/sele_chan/items/7463f7b6f1d02c2bfa4f",
+    "source": "Qiita（タグ: excel）",
+    "published": "2026-12-31T10:35:34+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Excel VBAでブラウザ操作を自動化：表のデータをWebフォームに入力する【SeleniumVBA】",
+    "hashtags": [
+      "ExcelVBA",
+      "Selenium",
+      "自動化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "1a4446382ad75ee708f5715ca09c9b5949016d82",
+    "title": "架空株式会社おまじーも普通の会社に倣い、人事評価を付けてみた件 ～なお実態は通信簿です～",
+    "url": "https://note.com/mahalo3939/n/n012b00497940",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-31T12:40:56+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357302148/rectangle_large_type_2_202738f3aa2e5c3d05bbd0fcad5a7424.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "架空株式会社おまじーも普通の会社に倣い、人事評価を付けてみた件 ～なお実態は通信簿です～",
+    "hashtags": [
+      "コラム",
+      "創作"
+    ],
+    "classified": true
+  },
+  {
+    "id": "05bada7da3934c2c49bbffae35c9b0989d289d3e",
+    "title": "恋愛感情は未実装です 第一話｜仕様書の空白",
+    "url": "https://note.com/runarunaday/n/n741a96e15bdc",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-31T12:30:03+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358952600/rectangle_large_type_2_be6566f5844d1f92de6ac21de03b72e6.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "恋愛感情は未実装です 第一話｜仕様書の空白",
+    "hashtags": [
+      "小説",
+      "創作"
+    ],
+    "classified": true
+  },
+  {
+    "id": "c7170f663ae07c4c547f8b58fea084da8f6cd566",
+    "title": "Gemini様さま",
+    "url": "https://note.com/tyuko/n/n4c274f517027",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-31T12:13:15+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358933699/rectangle_large_type_2_b3d1fda6683b731f8efc4ad1932adae8.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Gemini様さま",
+    "hashtags": [
+      "Gemini",
+      "日記"
+    ],
+    "classified": true
+  },
+  {
+    "id": "9c3da0001e32a69bb75f496e6edad3cf84f26536",
+    "title": "見積がまだ来ない…稟議書の費用の欄、Copilotなら何て書く？",
+    "url": "https://note.com/copilot_otaku/n/n954d265eb547",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-31T12:09:10+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358939654/rectangle_large_type_2_3defd6626085a3a8c5d76be3710f194e.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "見積がまだ来ない…稟議書の費用の欄、Copilotなら何て書く？",
+    "hashtags": [
+      "Copilot",
+      "稟議書",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "c02feb0480df601b888f3bf5a55dc9df1711bea7",
+    "title": "Copilotの履歴を残したい人へ｜12月31日までに確認することと、Excelの質問を来年も使える保存術",
+    "url": "https://note.com/nobu_ai_team/n/n28095b2e7467",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-31T12:01:28+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358928019/rectangle_large_type_2_9dca26b67589eb28ea9a673c0bd3efa2.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Copilotの履歴を残したい人へ｜12月31日までに確認することと、Excelの質問を来年も使える保存術",
+    "hashtags": [
+      "Copilot",
+      "Excel",
+      "履歴保存"
+    ],
+    "classified": true
+  },
+  {
+    "id": "fd82c32f29f6d2e729c7e3c99f09921c9dca7750",
+    "title": "答えを出さないAIチューターを大学の授業に作ってみた",
+    "url": "https://note.com/susumu_kawano/n/n686d690ad8a8",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-31T11:58:23+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358780743/rectangle_large_type_2_27b1318e0d9bccc343f1efc37a6bbfdc.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "答えを出さないAIチューターを大学の授業に作ってみた",
+    "hashtags": [
+      "AI",
+      "教育"
+    ],
+    "classified": true
+  },
+  {
+    "id": "d672954c4ae534e94aeaab067891fc16d073d92c",
+    "title": "AIの出力を毎回直したくなるのはなぜ？｜指摘57件を分けたら多いのは「伝わらない」",
+    "url": "https://note.com/togemouse/n/nf40b1da90838",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-31T11:57:09+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/341177470/rectangle_large_type_2_204dfda4e70ef8e2a58bbc295ae6c5e0.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "AIの出力を毎回直したくなるのはなぜ？｜指摘57件を分けたら多いのは「伝わらない」",
+    "hashtags": [
+      "生成AI",
+      "プロンプト",
+      "文章術"
+    ],
+    "classified": true
+  },
+  {
+    "id": "60c15d9912965c7b5999dd3858f57644de7984dc",
+    "title": "Copilotのモデル自動選択、事務・営業は「御中」の1行で線を引く",
+    "url": "https://note.com/clownfish_0823/n/nbdd2deb947d1",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-31T11:51:00+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358927647/rectangle_large_type_2_2de3f7e31ed98204064aa42952d14e07.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "Copilotのモデル自動選択、事務・営業は「御中」の1行で線を引く",
+    "hashtags": [
+      "Copilot",
+      "業務効率化",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "4b8a7458a98a1feb18810d84ad107763ce8f3f2e",
+    "title": "Copilotは2026年の1年で何ができるようになったのか ― 年始と12月を並べて整理します",
+    "url": "https://note.com/gita_edioff0014/n/nd8624a990f44",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-31T11:27:40+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358910386/rectangle_large_type_2_34a1aad62e2872881f7dc8080f25dcc1.png?width=800",
+    "excluded": false,
+    "tags": [
+      "news",
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "Copilotは2026年の1年で何ができるようになったのか ― 年始と12月を並べて整理します",
+    "hashtags": [
+      "Copilot",
+      "新機能",
+      "アップデート"
+    ],
+    "classified": true
+  },
+  {
+    "id": "3a4044b37d3b4da5cd2cbacc1b2e1a87c310b881",
+    "title": "はじめまして。資料作成をCopilotに任せている会社員です",
+    "url": "https://note.com/yuzu_ai_katsuyo/n/n0ab545e41d06",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2026-12-31T11:23:31+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358908603/rectangle_large_type_2_09f1ab8b373f0adabe7bef2413a43ae4.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "はじめまして。資料作成をCopilotに任せている会社員です",
+    "hashtags": [
+      "自己紹介",
+      "Copilot"
+    ],
+    "classified": true
+  },
+  {
+    "id": "16e55e4c699bb62a4481deaf080267a13e3fb233",
+    "title": "昨日まで使えた営業AIプロンプトが急に崩れたら｜OpenAIの評価手法を「10ケースの回帰テスト」にする",
+    "url": "https://note.com/eigyo_ai_memo/n/n20370f8b7a97",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-31T12:16:58+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358945320/rectangle_large_type_2_229048f38d30a956d7fb4f5577cbd640.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "昨日まで使えた営業AIプロンプトが急に崩れたら｜OpenAIの評価手法を「10ケースの回帰テスト」にする",
+    "hashtags": [
+      "プロンプト",
+      "AI開発"
+    ],
+    "classified": true
+  },
+  {
+    "id": "3705067254a8ce2eaf516b0480093ea0eb362eb1",
+    "title": "AIで「音声メモ」を10分でタスク化する｜やること・連絡・保留の3分類＋プロンプト5選",
+    "url": "https://note.com/ritsuing/n/na9ab4933e013",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-31T12:16:36+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358943833/rectangle_large_type_2_758834d74bad481da203c68078e67bfb.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "AIで「音声メモ」を10分でタスク化する｜やること・連絡・保留の3分類＋プロンプト5選",
+    "hashtags": [
+      "生成AI",
+      "プロンプト",
+      "タスク管理"
+    ],
+    "classified": true
+  },
+  {
+    "id": "13d7dca5ccc68b941d08bef978cdd28e42f30558",
+    "title": "【AI動画の湯気が不自然に出たり消えたりする人へ】湯気の見直し方3つ",
+    "url": "https://note.com/great_finch5195/n/nf27fd0614f43",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-31T12:12:33+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358940719/rectangle_large_type_2_5045620cf62f35ca4a34a02151c20126.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【AI動画の湯気が不自然に出たり消えたりする人へ】湯気の見直し方3つ",
+    "hashtags": [
+      "AI動画",
+      "動画生成"
+    ],
+    "classified": true
+  },
+  {
+    "id": "4ae0b607723a52f803a55e828cb3ce996f824416",
+    "title": "ChatGPTで新年の目標を「週1回の行動」に落とす手順【無料・コピペプロンプト付き】",
+    "url": "https://note.com/aipromptlab_jp/n/n6a18a48d0067",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2026-12-31T12:11:56+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358939447/rectangle_large_type_2_d964de2a00790d7fb1e4d5e240ac88b3.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "ChatGPTで新年の目標を「週1回の行動」に落とす手順【無料・コピペプロンプト付き】",
+    "hashtags": [
+      "ChatGPT",
+      "プロンプト",
+      "目標設定"
+    ],
+    "classified": true
+  },
+  {
+    "id": "6d10b38afb5be1baaf0f2a995c45eb22dc031073",
+    "title": "毎回の商品CSVチェックを、次から繰り返さない。小規模ECの定型業務を買切りで自動化します",
+    "url": "https://note.com/yugrace_nissy/n/n8f8e3423fb6d",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-31T12:38:03+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "毎回の商品CSVチェックを、次から繰り返さない。小規模ECの定型業務を買切りで自動化します",
+    "hashtags": [
+      "Excel",
+      "業務自動化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "4c90a7a07fa79025c823077722ddff95181c4011",
+    "title": "Excelで0を表示しない3つの方法。ChatGPTで非表示を頼む伝え方",
+    "url": "https://note.com/shikix13/n/n098fac132e47",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-31T12:36:14+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358956621/rectangle_large_type_2_dae0d87a601caabbce1585263c143e5e.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Excelで0を表示しない3つの方法。ChatGPTで非表示を頼む伝え方",
+    "hashtags": [
+      "Excel",
+      "ChatGPT",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "4f0edb562b399ff5b09d9b7707c7bd649a5a3c97",
+    "title": "エクセルの転記を自動化するには？手段は転記元の形で選び分ける",
+    "url": "https://note.com/smart_eight/n/n1ed4f1b42cdf",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-31T12:35:38+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358062414/rectangle_large_type_2_fc58fcea87ba2ac1075c79cb6b6f9cb7.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "エクセルの転記を自動化するには？手段は転記元の形で選び分ける",
+    "hashtags": [
+      "Excel",
+      "自動化",
+      "データ転記"
+    ],
+    "classified": true
+  },
+  {
+    "id": "079072aa3531d9dd11ebea1fb3bf6bc2844fa399",
+    "title": "CSVの「00123」を壊さない整形術｜5行で重複と欠損を見分ける",
+    "url": "https://note.com/tool_kobo_lab/n/n923d30ff588e",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-31T12:33:21+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "CSVの「00123」を壊さない整形術｜5行で重複と欠損を見分ける",
+    "hashtags": [
+      "Excel",
+      "CSV",
+      "データ整形"
+    ],
+    "classified": true
+  },
+  {
+    "id": "34cc86f1764eafe4bbbf3c2ea8b041b178343631",
+    "title": "さらば、ソフトウェアベンダー？ それとも「令和のExcelマクロ」の誕生か。",
+    "url": "https://note.com/oliver_nak3330/n/ndb62ad1c0f7e",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-31T12:32:35+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358954666/rectangle_large_type_2_0fc3d034708d6b5a7728ec4df2d238e3.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "さらば、ソフトウェアベンダー？ それとも「令和のExcelマクロ」の誕生か。",
+    "hashtags": [
+      "Excel",
+      "ITトレンド"
+    ],
+    "classified": true
+  },
+  {
+    "id": "18dba88acb20dcf2e49dcf660ad24ae18ca96d84",
+    "title": "VBA実務シリーズ第26回｜条件付き書式——「赤く塗る」を目視から自動へ",
+    "url": "https://note.com/witty_sable6530/n/n17ca1b74b2c1",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2026-12-31T12:32:15+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358952401/rectangle_large_type_2_658f00dd524293deec866e7e9c3020c3.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "VBA実務シリーズ第26回｜条件付き書式——「赤く塗る」を目視から自動へ",
+    "hashtags": [
+      "ExcelVBA",
+      "条件付き書式"
+    ],
+    "classified": true
+  },
+  {
+    "id": "e74fe69e3f95fea730e512c1a06b44863b16ea04",
+    "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？　8日間の実験で検証した研究",
+    "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-31T12:00:00+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news",
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
+    "hashtags": [
+      "ChatGPT",
+      "Google検索",
+      "研究報告"
+    ],
+    "classified": true
+  },
+  {
+    "id": "1387ab14254298b0278a4f6035ac612436dc1a30",
+    "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか　Gensparkの新デバイスを試す",
+    "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+    "source": "ITmedia AI+",
+    "published": "2026-12-31T10:00:00+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す",
+    "hashtags": [
+      "AIデバイス",
+      "ガジェット"
+    ],
+    "classified": true
+  },
+  {
+    "id": "39779a4231fc9bfb54d2520abfff467ae205eed0",
+    "title": "パソコン仕事の98%は、AIが案を作れる。では、人間は何をする？　256職業・3,902作業を調べた報告書を無料公開",
+    "url": "https://ascii.jp/elem/000/004/465/4465222/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-31T11:00:00+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": false,
+    "tags": [
+      "news",
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "パソコン仕事の98%は、AIが案を作れる。では、人間は何をする？ 256職業・3,902作業を調べた報告書を無料公開",
+    "hashtags": [
+      "生成AI",
+      "業務効率化",
+      "調査レポート"
+    ],
+    "classified": true
+  },
+  {
+    "id": "308dfd54b10c1dd71beab744ac8e50d9fdbceb71",
+    "title": "安いイヤホン＝妥協、はもう古い！ 欲しい機能が全部詰まったコスパ機「SOUNDPEATS Air6 Pro」を試してみた",
+    "url": "https://ascii.jp/elem/000/004/465/4465201/?rss",
+    "source": "ASCII.jp",
+    "published": "2026-12-31T10:30:00+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": "https://ascii.jp/img/2026/11/06/4548582/s/cd1087c75d80d528.png",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "安いイヤホン＝妥協、はもう古い！ 欲しい機能が全部詰まったコスパ機「SOUNDPEATS Air6 Pro」を試してみた",
+    "hashtags": [
+      "イヤホン",
+      "レビュー"
+    ],
+    "classified": true
+  },
+  {
+    "id": "3b7d4aeffdb1eec0eed4ad39b6be42a235a0a98e",
+    "title": "プログラマ廃業へのカウントダウン",
+    "url": "https://anond.hatelabo.jp/20261230233652",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-31T00:04:17+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "プログラマ廃業へのカウントダウン",
+    "hashtags": [
+      "プログラミング",
+      "エンジニア"
+    ],
+    "classified": true
+  },
+  {
+    "id": "64895cf21187308f3ad618fa7cd06f6169c93f1e",
+    "title": "vol.013 今、AI開発で起こっていること──Anthropic内部モデルのMETR調査レポート解説 - kazeto.jp",
+    "url": "https://kazeto.jp/2026/12/30/vol-013-%E4%BB%8A%E3%80%81ai%E9%96%8B%E7%99%BA%E3%81%A7%E8%B5%B7%E3%81%93%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8%E2%94%80%E2%94%80anthropic%E5%86%85%E9%83%A8%E3%83%A2%E3%83%87%E3%83%AB/",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2026-12-31T01:40:49+09:00",
+    "published_display": "2026/12/31 Thu",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "vol.013 今、AI開発で起こっていること──Anthropic内部モデルのMETR調査レポート解説",
+    "hashtags": [
+      "Anthropic",
+      "AI開発",
+      "調査レポート"
+    ],
+    "classified": true
   }
 ]
