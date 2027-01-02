@@ -889,5 +889,495 @@
       "AI"
     ],
     "classified": true
+  },
+  {
+    "id": "d3180b9a0d4be396ea6fe33e592f50b9d86f67f2",
+    "title": "AIに有給休暇の付与対象を出させたら、1年未満の14人すべてが0日になった — 基準日を1つの式で決め、件数と総日数の2行で検算する3手順",
+    "url": "https://qiita.com/yoshitokinosita/items/2c868c60bf56a135a00a",
+    "source": "Qiita（タグ: excel）",
+    "published": "2027-01-02T12:00:55+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office",
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "AIに有給休暇の付与対象を出させたら、1年未満の14人すべてが0日になった — 基準日を1つの式で決め、件数と総日数の2行で検算する3手順",
+    "hashtags": [
+      "Excel",
+      "AI",
+      "有給休暇"
+    ],
+    "classified": true
+  },
+  {
+    "id": "e75d3124f68c65f0c03b054f3ef22805d5b16a5d",
+    "title": "Excel マクロで散布図行列（Scatter Plot Matrix）を作ってみた　作成コード",
+    "url": "https://qiita.com/secondcupstudies/items/0fad06d9fae9cb47af98",
+    "source": "Qiita（タグ: excel）",
+    "published": "2027-01-02T11:37:08+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Excel マクロで散布図行列（Scatter Plot Matrix）を作ってみた　作成コード",
+    "hashtags": [
+      "Excel",
+      "マクロ",
+      "VBA"
+    ],
+    "classified": true
+  },
+  {
+    "id": "b3e5ddee02a4948972566d0ccecef654d845a0ae",
+    "title": "Excel マクロで散布図行列（Scatter Plot Matrix）を作ってみた",
+    "url": "https://qiita.com/secondcupstudies/items/ee1e3adf177fe12ed55d",
+    "source": "Qiita（タグ: excel）",
+    "published": "2027-01-02T11:36:53+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Excel マクロで散布図行列（Scatter Plot Matrix）を作ってみた",
+    "hashtags": [
+      "Excel",
+      "マクロ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "2f0c5e613eb72252ec57bac5fa569c96090ae8a0",
+    "title": "Excelのシート分割・ブック結合をブラウザで実装する——ExcelJSで書式を保ち#REF!を防ぐ",
+    "url": "https://qiita.com/sakutto-panda/items/e0eb2d043404db37abb4",
+    "source": "Qiita（タグ: excel）",
+    "published": "2027-01-02T11:17:30+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "Excelのシート分割・ブック結合をブラウザで実装する——ExcelJSで書式を保ち#REF!を防ぐ",
+    "hashtags": [
+      "ExcelJS",
+      "JavaScript",
+      "Excel"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f0902760cce8c781de0ea977735410d813e5463b",
+    "title": "「全社でやれば、月に何時間減るのか」。担当者は、その場で掛け算をした。40件の結果しか、持っていなかった。｜上司の質問に備える補足スライド",
+    "url": "https://note.com/firm_gerbil2689/n/n7db3d4c9b686",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2027-01-02T12:26:30+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360294970/rectangle_large_type_2_070e4c90089241ec2c83c8bf0d1c0ba4.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "「全社でやれば、月に何時間減るのか」。担当者は、その場で掛け算をした。40件の結果しか、持っていなかった。｜上司の質問に備える補足スライド",
+    "hashtags": [
+      "Copilot",
+      "AI活用",
+      "資料作成"
+    ],
+    "classified": true
+  },
+  {
+    "id": "e628b7f59754024c55232f259e2eb45734990549",
+    "title": "グラフは、右肩上がりに見えた。縦の軸は、90%から始まっていた。｜表をグラフにしても、根拠を残す",
+    "url": "https://note.com/firm_gerbil2689/n/n50b916eb8e8d",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2027-01-02T12:21:15+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360291805/rectangle_large_type_2_fcb9f3692abe6f8579dddaef2f6f481d.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": false,
+    "title_ja": "グラフは、右肩上がりに見えた。縦の軸は、90%から始まっていた。｜表をグラフにしても、根拠を残す",
+    "hashtags": [
+      "Copilot",
+      "Excel",
+      "グラフ作成"
+    ],
+    "classified": true
+  },
+  {
+    "id": "2fadc34d3890ba6df80e28613a106441159ca868",
+    "title": "「納期を守れた件数は、先月より7件増えました」。報告は、うそではなかった。守れた割合は、下がっていた。｜月次報告の5枚を、作る前に整える",
+    "url": "https://note.com/firm_gerbil2689/n/n32de052f92a1",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2027-01-02T12:15:59+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360290090/rectangle_large_type_2_2dc203192474b3d17132ef5e3bbaa85e.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "「納期を守れた件数は、先月より7件増えました」。報告は、うそではなかった。守れた割合は、下がっていた。｜月次報告の5枚を、作る前に整える",
+    "hashtags": [
+      "Copilot",
+      "月次報告",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "2b9c879393f9c30b52d4db31aa02db1c9376b75b",
+    "title": "あなたのCopilot、記憶をオフにしても消えていないかも｜新アプリで見直す設定4つと消し方",
+    "url": "https://note.com/mono_notes/n/n69d2787a71e9",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2027-01-02T12:15:11+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360290229/rectangle_large_type_2_956439be72e29892a4c335a35f8e3e17.jpg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "あなたのCopilot、記憶をオフにしても消えていないかも｜新アプリで見直す設定4つと消し方",
+    "hashtags": [
+      "Copilot",
+      "設定",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "81daee5f5da20ff0875ef0875b4ae793cd63e154",
+    "title": "【第3回】納期管理とスケジュール設定を、AIの叩き台から始める｜「計算はAI、確定は人」で炎上を防ぐPMの実務術",
+    "url": "https://note.com/tibeans_pm/n/n0804893e6506",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2027-01-02T12:13:18+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/358405012/rectangle_large_type_2_199d725ac67f3ce12191739bb62227d0.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "【第3回】納期管理とスケジュール設定を、AIの叩き台から始める｜「計算はAI、確定は人」で炎上を防ぐPMの実務術",
+    "hashtags": [
+      "Copilot",
+      "納期管理",
+      "プロジェクト管理"
+    ],
+    "classified": true
+  },
+  {
+    "id": "04576d7f3169e0455640cd3b9ff7d0369712387f",
+    "title": "AIとのやり取りが長くなるほど、答えがずれていく人へ ― 掛け違えたボタンは、裾を引っ張っても直りません",
+    "url": "https://note.com/gita_edioff0014/n/n564ac364d37a",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2027-01-02T12:10:16+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360285673/rectangle_large_type_2_df02e8fba9bcf5e18f6c07511686a8b9.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "AIとのやり取りが長くなるほど、答えがずれていく人へ ― 掛け違えたボタンは、裾を引っ張っても直りません",
+    "hashtags": [
+      "AI",
+      "Copilot",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "6ff451e162cf2d709ccc0bcf5341ba17ef4ca266",
+    "title": "Copilotで敬語にしたメール、どこが変わったのか分からない",
+    "url": "https://note.com/copilot_otaku/n/na962cae702ec",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2027-01-02T12:03:46+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360282652/rectangle_large_type_2_8283011c22cf2ad81a85fefae2fcf414.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "Copilotで敬語にしたメール、どこが変わったのか分からない",
+    "hashtags": [
+      "Copilot",
+      "メール作成",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "15c278f498b3626d8e83ccf559f1ddba754fe3b8",
+    "title": "週次報告で「終わったこと」と「終わりそうなこと」が混ざる。AIに3欄へ分けさせる依頼文",
+    "url": "https://note.com/shoop_chinasho/n/n310571bc76a7",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2027-01-02T11:38:12+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360267788/rectangle_large_type_2_dc8820a3d44de462f25b5714364688db.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "週次報告で「終わったこと」と「終わりそうなこと」が混ざる。AIに3欄へ分けさせる依頼文",
+    "hashtags": [
+      "Copilot",
+      "プロンプト",
+      "週次報告"
+    ],
+    "classified": true
+  },
+  {
+    "id": "c8e85a665c351424f738802e921cdf6f16fd72a0",
+    "title": "AIで四柱推命したら、計算ミスっているのになぜか当たっていた",
+    "url": "https://note.com/sawa_dttd/n/n0ca5f4336b3a",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2027-01-02T12:27:09+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360295984/rectangle_large_type_2_f4b6b13cabff7b273b40fc5c1a804c87.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AIで四柱推命したら、計算ミスっているのになぜか当たっていた",
+    "hashtags": [
+      "AI",
+      "占い"
+    ],
+    "classified": true
+  },
+  {
+    "id": "a6f17766a5fa5d3512e2ac67233f9e0295bc98f4",
+    "title": "AI美女に「彼女感」を出すには？｜自然な実写風写真を作る5つの工夫",
+    "url": "https://note.com/ideal_boar2480/n/nde18d5fb49b3",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2027-01-02T12:24:50+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360273386/rectangle_large_type_2_8d15325c84f2778395e3849ea6fcb7f2.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AI美女に「彼女感」を出すには？｜自然な実写風写真を作る5つの工夫",
+    "hashtags": [
+      "画像生成AI",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "1177e707de54d571c90eccfdac7ddc2a519a66a7",
+    "title": "【2027年保存版】AI初心者から「自分専用AIチーム」まで｜全30記事の歩き方＆コピペ厳選プロンプト3選",
+    "url": "https://note.com/take_ai_000/n/ncf1dac9c9c44",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2027-01-02T12:23:46+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360294422/rectangle_large_type_2_ff76c6d84437b90e8882f339a85ba615.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "【2027年保存版】AI初心者から「自分専用AIチーム」まで｜全30記事の歩き方＆コピペ厳選プロンプト3選",
+    "hashtags": [
+      "AI",
+      "プロンプト",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "29b78d10a496fcf4f227fd31a0aab7be0472b355",
+    "title": "AI中級者は、新年に「聞き方」を一つだけ変える",
+    "url": "https://note.com/100166/n/n2502d4530d12",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2027-01-02T12:18:16+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/359862065/rectangle_large_type_2_310b8a8d10e9cd6e20a7d682e743e6e1.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": false,
+    "title_ja": "AI中級者は、新年に「聞き方」を一つだけ変える",
+    "hashtags": [
+      "AI",
+      "プロンプト",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "a138c68356307109e8f619766e84d814b9d3ac39",
+    "title": "施設基準の「次はいつ見直し？」を探し回らないために、管理表を作りました",
+    "url": "https://note.com/hot_ixia5769/n/n0e5a6cfa9b56",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2027-01-02T12:26:35+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "施設基準の「次はいつ見直し？」を探し回らないために、管理表を作りました",
+    "hashtags": [
+      "Excel",
+      "管理表",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "342baf41f868291a626533c243990835253ce6be",
+    "title": "同じExcelを「Excel→PDF」で比べてみた。iLovePDFは3ページ（最後の1行だけ別ページ）、無料変換所は元と同じ2ページ",
+    "url": "https://note.com/cuo_app/n/n5fad8b57d86b",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2027-01-02T12:24:22+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360294937/rectangle_large_type_2_485a6cbb20656372299add43a204f7bc.jpeg?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": false,
+    "title_ja": "同じExcelを「Excel→PDF」で比べてみた。iLovePDFは3ページ（最後の1行だけ別ページ）、無料変換所は元と同じ2ページ",
+    "hashtags": [
+      "Excel",
+      "PDF変換",
+      "iLovePDF"
+    ],
+    "classified": true
+  },
+  {
+    "id": "19aac2571d23821ce75e6035c5cec0952625a979",
+    "title": "Excelの2つのファイル、変わったところだけChatGPTに探してもらう。",
+    "url": "https://note.com/washi_workspace/n/nac036223d618",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2027-01-02T12:23:52+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360294008/rectangle_large_type_2_ae9b3825020b2f0635c23c1365e10611.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office",
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "Excelの2つのファイル、変わったところだけChatGPTに探してもらう。",
+    "hashtags": [
+      "Excel",
+      "ChatGPT",
+      "差分抽出"
+    ],
+    "classified": true
+  },
+  {
+    "id": "97d10090dc6ac28709afff8de0fc2be324bbc95c",
+    "title": "ExcelのXOR関数で二つのチェック欄を照合｜片方だけ完了した行を見つけよう",
+    "url": "https://note.com/juicy_iguana4653/n/n87073fae5e81",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2027-01-02T12:21:00+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360293087/rectangle_large_type_2_eaa68dda5b9ce1743fbc5e0eba296391.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "ExcelのXOR関数で二つのチェック欄を照合｜片方だけ完了した行を見つけよう",
+    "hashtags": [
+      "Excel",
+      "XOR関数",
+      "関数"
+    ],
+    "classified": true
+  },
+  {
+    "id": "19e86df682d703c77e40274bd3a48100781357a1",
+    "title": "写真を撮った順にExcelへまとめて貼るマクロ｜工事・点検の報告書に",
+    "url": "https://note.com/hmy_data_lab/n/nf72a44faa3d8",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2027-01-02T12:20:41+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "写真を撮った順にExcelへまとめて貼るマクロ｜工事・点検の報告書に",
+    "hashtags": [
+      "Excel",
+      "マクロ",
+      "報告書"
+    ],
+    "classified": true
+  },
+  {
+    "id": "b10834b32a368db3836d093060512d84607f076a",
+    "title": "Outlookで古いPDFを添付しないために｜最新版の確認方法と送信前の3点チェック",
+    "url": "https://note.com/vivid_abelia8829/n/n03b5350a5d63",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2027-01-02T12:16:52+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360290721/rectangle_large_type_2_e94d83b58801921f32589dd9f8815f1d.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Outlookで古いPDFを添付しないために｜最新版の確認方法と送信前の3点チェック",
+    "hashtags": [
+      "Outlook",
+      "メール",
+      "添付ファイル"
+    ],
+    "classified": true
+  },
+  {
+    "id": "3051e53f102e9b03b1fb22880dd7791029ac71ec",
+    "title": "将来、日の丸を背負って活躍を目指す、若きスポーツ選手へ。弥栄AION、動画でフォームと球の速さの目安を確かめるWindows 11用ソフト「フォームノート」を無償公開　野球など4競技に対応。",
+    "url": "https://ascii.jp/elem/000/004/465/4465378/?rss",
+    "source": "ASCII.jp",
+    "published": "2027-01-02T09:20:00+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "将来、日の丸を背負って活躍を目指す、若きスポーツ選手へ。弥栄AION、動画でフォームと球の速さの目安を確かめるWindows 11用ソフト「フォームノート」を無償公開　野球など4競技に対応。",
+    "hashtags": [
+      "Windows11",
+      "フリーソフト",
+      "スポーツ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "6d3bf5f2b1d3ffd0f27332bc36480df1aa159e1c",
+    "title": "トップ営業の提案力を、営業組織全体に。顧客ごとに最適な提案内容を導出するAIエージェントをリリース",
+    "url": "https://ascii.jp/elem/000/004/465/4465366/?rss",
+    "source": "ASCII.jp",
+    "published": "2027-01-01T23:11:46+09:00",
+    "published_display": "2027/1/1 Fri",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "トップ営業の提案力を、営業組織全体に。顧客ごとに最適な提案内容を導出するAIエージェントをリリース",
+    "hashtags": [
+      "AIエージェント",
+      "営業",
+      "AIニュース"
+    ],
+    "classified": true
   }
 ]
