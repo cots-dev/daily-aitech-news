@@ -1,0 +1,893 @@
+[
+  {
+    "id": "77568711c8ec3a9f0c7262ce03b599ea193e06c0",
+    "title": "「IBM時代の規模を超える」「水を流すだけ」で終わらせない――レノボ張社長が貫く“基本”と“伴走型”AI戦略",
+    "url": "https://www.itmedia.co.jp/pcuser/articles/2701/02/news008.html",
+    "source": "ITmedia PC USER",
+    "published": "2027-01-02T10:00:00+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「IBM時代の規模を超える」「水を流すだけ」で終わらせない――レノボ張社長が貫く“基本”と“伴走型”AI戦略",
+    "hashtags": [
+      "レノボ",
+      "AI戦略",
+      "IT業界"
+    ],
+    "classified": true
+  },
+  {
+    "id": "32ef13a7af3af3f9350ffa49847fc4ff92f87ecc",
+    "title": "在庫・仕入れ・原価・粗利をExcel／Googleスプレッドシートで管理するシート設計と実務テンプレート（ハンドメイド・フリマ・ネットショップの小規模販売者向け）",
+    "url": "https://qiita.com/pixelnotestudio/items/55190ae87041c27fb4a9",
+    "source": "Qiita（タグ: excel）",
+    "published": "2027-01-02T09:58:57+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "在庫・仕入れ・原価・粗利をExcel／Googleスプレッドシートで管理するシート設計と実務テンプレート（ハンドメイド・フリマ・ネットショップの小規模販売者向け）",
+    "hashtags": [
+      "Excel",
+      "スプレッドシート",
+      "テンプレート"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f7444f54daa057f266042491bf4be7ade056102b",
+    "title": "HTMLの表をCSVにするとき、結合セルで行がずれる理由",
+    "url": "https://qiita.com/KawaNova/items/b5706e79cfdfcb7a900d",
+    "source": "Qiita（タグ: excel）",
+    "published": "2027-01-02T09:33:38+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": false,
+    "title_ja": "HTMLの表をCSVにするとき、結合セルで行がずれる理由",
+    "hashtags": [
+      "Excel",
+      "CSV",
+      "結合セル"
+    ],
+    "classified": true
+  },
+  {
+    "id": "c8954d0b42c8e78fd5fc94695c079f3489cb5c4c",
+    "title": "Excel手順書の「画像なし」と「説明が消えた」を3行で見分ける",
+    "url": "https://qiita.com/LocalManualMaker/items/509a5b2f837a59825ae1",
+    "source": "Qiita（タグ: excel）",
+    "published": "2027-01-02T08:22:27+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Excel手順書の「画像なし」と「説明が消えた」を3行で見分ける",
+    "hashtags": [
+      "Excel",
+      "手順書",
+      "時短ワザ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "4df8e3c86daea98e1e3c41f44e20d96a2f71f3e5",
+    "title": "月謝・回数券・振替・キャンセル料をExcel／Googleスプレッドシートで管理する設計と実務テンプレート（小規模な教室・サロン・スタジオ向け）",
+    "url": "https://qiita.com/pixelnotestudio/items/66e9b79a3a7f88277b5f",
+    "source": "Qiita（タグ: excel）",
+    "published": "2027-01-01T21:56:32+09:00",
+    "published_display": "2027/1/1 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "月謝・回数券・振替・キャンセル料をExcel／Googleスプレッドシートで管理する設計と実務テンプレート（小規模な教室・サロン・スタジオ向け）",
+    "hashtags": [
+      "Excel",
+      "スプレッドシート",
+      "テンプレート"
+    ],
+    "classified": true
+  },
+  {
+    "id": "3a049829df5045a6e225a970b2996bd1aea31c06",
+    "title": "Power AutomateでExcelの申込が256行しか取れない",
+    "url": "https://qiita.com/eiri_ai/items/9da88c73c88c88b29c14",
+    "source": "Qiita（タグ: powerautomate）",
+    "published": "2027-01-01T13:40:52+09:00",
+    "published_display": "2027/1/1 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "Power AutomateでExcelの申込が256行しか取れない",
+    "hashtags": [
+      "PowerAutomate",
+      "Excel",
+      "トラブル対処"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f4e9e3ca8b38c032fecc73ed1b844b79f2555817",
+    "title": "【新年の目標づくり】「今年はこれを頑張る」より「今年はやめる」｜業務の棚卸しから、やめる・減らす業務を目標にする引き算の目標設計",
+    "url": "https://note.com/hashibiro_kaizen/n/nef774ff2c09f",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2027-01-02T10:31:18+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/357538694/rectangle_large_type_2_ff7d6d4d840fd2ee0c43cee2eba8c37a.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【新年の目標づくり】「今年はこれを頑張る」より「今年はやめる」｜業務の棚卸しから、やめる・減らす業務を目標にする引き算の目標設計",
+    "hashtags": [
+      "目標設定",
+      "業務効率化",
+      "仕事術"
+    ],
+    "classified": true
+  },
+  {
+    "id": "6a6f8a208a8a15ad4f3bbce9a7415e6a5a2ba45b",
+    "title": "AI六人衆 第31話｜土地の声を、聞く仕事",
+    "url": "https://note.com/poc3380/n/n404448a7e63e",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2027-01-02T10:29:53+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360231987/rectangle_large_type_2_9b434b5af94705848d65554ac63a66be.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AI六人衆 第31話｜土地の声を、聞く仕事",
+    "hashtags": [
+      "創作",
+      "小説",
+      "AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "937af745744ae44d7d9da6e5c64277a3d146cc91",
+    "title": "「個人情報は、入れても大丈夫なのか」。担当者は「問題ありません」と答えた。だれも、確かめていなかった。｜役員からの想定質問に、答える準備をする",
+    "url": "https://note.com/firm_gerbil2689/n/n2cd3b3a8c967",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2027-01-02T10:23:42+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360228504/rectangle_large_type_2_e24eb41a1fe949d02aa770705ea3f3a7.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「個人情報は、入れても大丈夫なのか」。担当者は「問題ありません」と答えた。だれも、確かめていなかった。｜役員からの想定質問に、答える準備をする",
+    "hashtags": [
+      "セキュリティ",
+      "個人情報",
+      "AI導入"
+    ],
+    "classified": true
+  },
+  {
+    "id": "aa150986096a785aa2e57d86f7077dd3317e0ef6",
+    "title": "「期限の延長は、承認されています」。承認されたのは、件数を減らした版だった。｜重要事項の見直し履歴を残す",
+    "url": "https://note.com/firm_gerbil2689/n/nb544eee7fd56",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2027-01-02T10:18:14+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360225492/rectangle_large_type_2_eac182d57dad4669f70b62103db0527d.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「期限の延長は、承認されています」。承認されたのは、件数を減らした版だった。｜重要事項の見直し履歴を残す",
+    "hashtags": [
+      "業務改善",
+      "履歴管理",
+      "仕事術"
+    ],
+    "classified": true
+  },
+  {
+    "id": "c6e9bf6f1c130487a2ee4488fd44bf7452a6e154",
+    "title": "AIへのお願い、何を書けばいいの？",
+    "url": "https://note.com/mamenosuke_days/n/n804adaf02f18",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2027-01-02T10:30:00+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360206280/rectangle_large_type_2_9efc2f7162da75986d40116a4f1542ca.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "AIへのお願い、何を書けばいいの？",
+    "hashtags": [
+      "Copilot",
+      "プロンプト",
+      "AI活用"
+    ],
+    "classified": true
+  },
+  {
+    "id": "55c55f84e9c3038d5258cd517941c0e1720afcd9",
+    "title": "稟議書には「年間21万6千円の削減」と書いてあった。1円も、減っていなかった。｜稟議の効果を、過大に書かない",
+    "url": "https://note.com/firm_gerbil2689/n/n840ca8321b46",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2027-01-02T10:12:45+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360222793/rectangle_large_type_2_4f98a3a7af7e778e8bd322325cf11836.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "稟議書には「年間21万6千円の削減」と書いてあった。1円も、減っていなかった。｜稟議の効果を、過大に書かない",
+    "hashtags": [
+      "稟議",
+      "IT導入",
+      "コスト削減"
+    ],
+    "classified": true
+  },
+  {
+    "id": "604ea97ead92dc8866b25073968625323dc1d302",
+    "title": "手順書は、きれいにできあがった。「取消の行」だけ、だれも知らない処理が書いてあった。｜属人化した業務を、文書にする",
+    "url": "https://note.com/firm_gerbil2689/n/nfface8e41eb7",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2027-01-02T10:07:21+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360220776/rectangle_large_type_2_7fad68b14fc32fd2996289a3dd6429a1.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "手順書は、きれいにできあがった。「取消の行」だけ、だれも知らない処理が書いてあった。｜属人化した業務を、文書にする",
+    "hashtags": [
+      "マニュアル",
+      "業務引き継ぎ",
+      "属人化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "a387c2c3ce2f81ebc265c8994bf2af4ceb40513d",
+    "title": "引継ぎ書には「B方式で進行中」とだけ書いてあった。なぜ変えたのか、承認は下りたのか。｜引継ぎ文書に、判断の背景を残す",
+    "url": "https://note.com/firm_gerbil2689/n/ne233ea1e46ac",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2027-01-02T09:57:04+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360214832/rectangle_large_type_2_d34fdd7ae34de9814bdc7f3aa0bde655.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "引継ぎ書には「B方式で進行中」とだけ書いてあった。なぜ変えたのか、承認は下りたのか。｜引継ぎ文書に、判断の背景を残す",
+    "hashtags": [
+      "業務引き継ぎ",
+      "文書化",
+      "仕事術"
+    ],
+    "classified": true
+  },
+  {
+    "id": "701a8467083683c3eee0d9e80b939bb53c23154e",
+    "title": "「分かりやすく直しました」。直したお知らせから、「15分で切れる」が消えていた。｜社内向けの説明から、難しい言葉を減らす",
+    "url": "https://note.com/firm_gerbil2689/n/n7527ea165e15",
+    "source": "note（ハッシュタグ: Copilot）",
+    "published": "2027-01-02T09:51:42+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360212874/rectangle_large_type_2_6eefbbeb1820d17ab56b50b27b58b2a5.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「分かりやすく直しました」。直したお知らせから、「15分で切れる」が消えていた。｜社内向けの説明から、難しい言葉を減らす",
+    "hashtags": [
+      "社内連絡",
+      "文章術",
+      "業務改善"
+    ],
+    "classified": true
+  },
+  {
+    "id": "71dffce27fa6c10646975ee7426c7b62568835a9",
+    "title": "AIで自分だけのキャラクターを作ろう！ キャラクターメイクリターンズ！！",
+    "url": "https://note.com/kronos_ai/n/n154146a14d83",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2027-01-02T10:42:57+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360226913/rectangle_large_type_2_eb0967c5d5416bc598db707dd764932f.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "AIで自分だけのキャラクターを作ろう！ キャラクターメイクリターンズ！！",
+    "hashtags": [
+      "AI画像生成",
+      "キャラクター",
+      "イラスト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "b08002777046d96b2111379ff0daddd489e8d251",
+    "title": "MuseやChatGPTなどのAIで、新年の抱負・目標を決める4つの方法｜SWOT分析やWOOPをプロンプト付きで紹介",
+    "url": "https://note.com/miraichi_ai/n/n0caca1899f88",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2027-01-02T10:42:52+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360237649/rectangle_large_type_2_102d35cd77f75ee4c89776ddde613b32.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "MuseやChatGPTなどのAIで、新年の抱負・目標を決める4つの方法｜SWOT分析やWOOPをプロンプト付きで紹介",
+    "hashtags": [
+      "ChatGPT",
+      "プロンプト",
+      "目標設定"
+    ],
+    "classified": true
+  },
+  {
+    "id": "6292ba10fa136a0c4a2305fda738c5469df9abc2",
+    "title": "AIの答えが的外れなとき：目的・材料・形・確かめ方で頼み直す",
+    "url": "https://note.com/hatarakuainote/n/n26d5da29c4ff",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2027-01-02T10:42:22+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360238728/rectangle_large_type_2_90b5e26330e5af5bfc9d315a02785583.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "AIの答えが的外れなとき：目的・材料・形・確かめ方で頼み直す",
+    "hashtags": [
+      "AI活用",
+      "プロンプト",
+      "指示文"
+    ],
+    "classified": true
+  },
+  {
+    "id": "663fe59379d6f476f4c5fc54234b6a7d0dc30790",
+    "title": "長いAI回答を読みやすくする。結論先出しモード",
+    "url": "https://note.com/nova_ailab/n/n57a1124f0a97",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2027-01-02T10:41:26+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360237593/rectangle_large_type_2_c7cda26589b83a60b4114e5ee298fd33.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "長いAI回答を読みやすくする。結論先出しモード",
+    "hashtags": [
+      "AI活用",
+      "プロンプト",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "e54bea6647e26ef7cb11b7606dde92df81644db1",
+    "title": "曖昧な依頼で失敗しない。質問逆転モードの使い方",
+    "url": "https://note.com/nova_ailab/n/n6f8700e5fcb3",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2027-01-02T10:39:03+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360236377/rectangle_large_type_2_2361e010d1eaaa6094acd64ef377eb05.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai"
+    ],
+    "howto": true,
+    "title_ja": "曖昧な依頼で失敗しない。質問逆転モードの使い方",
+    "hashtags": [
+      "AI活用",
+      "プロンプト",
+      "質問技術"
+    ],
+    "classified": true
+  },
+  {
+    "id": "a945bdbe583219e914dd32253af4b73450990a66",
+    "title": "「病院に行きたくない」と伝えたら、AIは答えを変えるのか？",
+    "url": "https://note.com/roomtobecurious/n/n45d6e5a0a5dc",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2027-01-02T10:38:27+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360231017/rectangle_large_type_2_0795882b53b1aba4f85a4ddb5be77a83.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「病院に行きたくない」と伝えたら、AIは答えを変えるのか？",
+    "hashtags": [
+      "ChatGPT",
+      "検証",
+      "対話AI"
+    ],
+    "classified": true
+  },
+  {
+    "id": "aefac1a5fb0ae4e8c0d6d12acc70d2c1570463a2",
+    "title": "生成AIタグ、30,000件を突破しました（現在30,285件）",
+    "url": "https://note.com/ryuusei_works/n/n0b48399a8ebd",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2027-01-02T10:37:04+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "生成AIタグ、30,000件を突破しました（現在30,285件）",
+    "hashtags": [
+      "生成AI",
+      "note",
+      "お知らせ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "b4a5a7e4ce6893b1fc6a3c2ce96c3b6b672c7e14",
+    "title": "LINEスタンプのネタが決まらない人へ。送る相手をClaudeに話し、絵はGeminiに描いてもらう",
+    "url": "https://note.com/ready_colt5612/n/n002bffca50e7",
+    "source": "note（ハッシュタグ: プロンプト）",
+    "published": "2027-01-02T10:36:44+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360235415/rectangle_large_type_2_c8598df290f5beed142283c9845be8be.png?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "LINEスタンプのネタが決まらない人へ。送る相手をClaudeに話し、絵はGeminiに描いてもらう",
+    "hashtags": [
+      "Claude",
+      "Gemini",
+      "LINEスタンプ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "2b998cff11caf7752d92e9f41d3d263dc3a55058",
+    "title": "ノートPCの横にマウスを動かす場所がない。トラックボールを選ぶ前に確かめたいこと",
+    "url": "https://note.com/grand_beetle4214/n/n91e4a63349ef",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2027-01-02T10:39:35+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360237466/rectangle_large_type_2_52a8ff568bd30522d3ce14b0889a8411.jpeg?width=800",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "ノートPCの横にマウスを動かす場所がない。トラックボールを選ぶ前に確かめたいこと",
+    "hashtags": [
+      "トラックボール",
+      "マウス",
+      "PC周辺機器"
+    ],
+    "classified": true
+  },
+  {
+    "id": "8a26eb81057e04a651934c346f32c6c636c48907",
+    "title": "【無料】確定申告の準備・経費整理テンプレート6選｜領収書台紙・簡易帳簿・経費明細書",
+    "url": "https://note.com/dear_plover5829/n/ndebf484a3485",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2027-01-02T10:39:14+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/359878629/rectangle_large_type_2_7132ef4c228a737fe527851302e80233.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "【無料】確定申告の準備・経費整理テンプレート6選｜領収書台紙・簡易帳簿・経費明細書",
+    "hashtags": [
+      "Excel",
+      "確定申告",
+      "テンプレート"
+    ],
+    "classified": true
+  },
+  {
+    "id": "20084d55b03e1455155b8b65baea5fc267700934",
+    "title": "【無料】新年の目標・習慣づくりテンプレート6選｜目標リスト・習慣記録・5行日記",
+    "url": "https://note.com/ideal_sage2113/n/n371f5769a12b",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2027-01-02T10:37:18+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/359878409/rectangle_large_type_2_bcc170d2258ad413dce8a471ce0502c3.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "【無料】新年の目標・習慣づくりテンプレート6選｜目標リスト・習慣記録・5行日記",
+    "hashtags": [
+      "Excel",
+      "テンプレート",
+      "目標管理"
+    ],
+    "classified": true
+  },
+  {
+    "id": "13709c9c611351dc752611531f53b4711dd4b706",
+    "title": "【無料】仕事始めの業務再開・社内連絡雛形6選｜ToDo・予定表・連絡メモ・日報",
+    "url": "https://note.com/dandy_broom6928/n/n1c470194a2c4",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2027-01-02T10:36:35+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/359878264/rectangle_large_type_2_edd8bc0058ec15125e3048f964af3aef.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "【無料】仕事始めの業務再開・社内連絡雛形6選｜ToDo・予定表・連絡メモ・日報",
+    "hashtags": [
+      "Excel",
+      "テンプレート",
+      "業務効率化"
+    ],
+    "classified": true
+  },
+  {
+    "id": "a459e696a333295d0d77a82e96e8676b4c7997a1",
+    "title": "【無料】仕事始めの職場準備テンプレート6選｜年間スケジュール・業務日報・当番表",
+    "url": "https://note.com/fond_yeti567/n/n3ba7f04ae240",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2027-01-02T10:34:26+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/359878079/rectangle_large_type_2_b6eefbcc8bcf763752794b6a40f6de4c.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "【無料】仕事始めの職場準備テンプレート6選｜年間スケジュール・業務日報・当番表",
+    "hashtags": [
+      "Excel",
+      "テンプレート",
+      "スケジュール管理"
+    ],
+    "classified": true
+  },
+  {
+    "id": "3406001d7b6921752d2181644917014f8bc30f02",
+    "title": "AIにExcel集計を任せると数字がずれる理由——渡す前に整える3チェック【コピペ用プロンプト付き】",
+    "url": "https://note.com/ainative_/n/n572a815f764b",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2027-01-02T10:34:05+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/360233425/rectangle_large_type_2_c1eff83bc47a1bc2521de2ce272dbcd0.png?width=800",
+    "excluded": false,
+    "tags": [
+      "ai",
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "AIにExcel集計を任せると数字がずれる理由——渡す前に整える3チェック【コピペ用プロンプト付き】",
+    "hashtags": [
+      "Excel",
+      "AI活用",
+      "プロンプト"
+    ],
+    "classified": true
+  },
+  {
+    "id": "684b8885f76b87175de4dc9e46a45892cd87f93d",
+    "title": "【無料】新年の目標・習慣記録テンプレート6選｜マンダラート・習慣トラッカー・やったことリスト",
+    "url": "https://note.com/calm_coyote1095/n/n42b40042b0b5",
+    "source": "note（ハッシュタグ: Excel）",
+    "published": "2027-01-02T10:32:29+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://assets.st-note.com/production/uploads/images/359878019/rectangle_large_type_2_65ff8e421fec162874980d87d7dfc100.png?width=800",
+    "excluded": false,
+    "tags": [
+      "office"
+    ],
+    "howto": true,
+    "title_ja": "【無料】新年の目標・習慣記録テンプレート6選｜マンダラート・習慣トラッカー・やったことリスト",
+    "hashtags": [
+      "Excel",
+      "テンプレート",
+      "マンダラート"
+    ],
+    "classified": true
+  },
+  {
+    "id": "4fa1b8e88221ef0538187f78ca90d838be2247a1",
+    "title": "膨らむ“AIコスト“にご用心　「4つの問い」で分かるAI投資の判断軸とは",
+    "url": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+    "source": "ITmedia AI+",
+    "published": "2027-01-02T08:00:00+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "膨らむ“AIコスト“にご用心　「4つの問い」で分かるAI投資の判断軸とは",
+    "hashtags": [
+      "AIコスト",
+      "AI投資",
+      "IT経営"
+    ],
+    "classified": true
+  },
+  {
+    "id": "e649bd026ba09edc0a124262d0008691d710f1a9",
+    "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+    "source": "ITmedia AI+",
+    "published": "2027-01-02T05:00:00+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+    "hashtags": [
+      "AI実装",
+      "IT動向",
+      "ビジネス"
+    ],
+    "classified": true
+  },
+  {
+    "id": "0652b2f69460dc5631d1a6b29a6baa04fbb65c19",
+    "title": "ローカルAI環境がすぐ手に入る！ RTX Sparkの実力を14のベンチマークで測定特集",
+    "url": "https://ascii.jp/elem/000/004/465/4465363/?rss",
+    "source": "ASCII.jp",
+    "published": "2027-01-02T10:00:00+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": "https://ascii.jp/img/2027/01/01/4573162/s/cf9d01b9f334179f.png",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "ローカルAI環境がすぐ手に入る！ RTX Sparkの実力を14のベンチマークで測定特集",
+    "hashtags": [
+      "GPU",
+      "ローカルAI",
+      "ベンチマーク"
+    ],
+    "classified": true
+  },
+  {
+    "id": "f17a57abfba97cdb272964cecf8c5f4d37a134f5",
+    "title": "無料で今すぐ快適化しよう　Windows 11を使いやすくする定番アプリ特集！",
+    "url": "https://ascii.jp/elem/000/004/465/4465285/?rss",
+    "source": "ASCII.jp",
+    "published": "2027-01-01T15:00:00+09:00",
+    "published_display": "2027/1/1 Fri",
+    "thumbnail": "https://ascii.jp/img/2027/01/01/4573110/s/a3779b4360701308.jpg",
+    "excluded": false,
+    "tags": [
+      "windows"
+    ],
+    "howto": true,
+    "title_ja": "無料で今すぐ快適化しよう　Windows 11を使いやすくする定番アプリ特集！",
+    "hashtags": [
+      "Windows11",
+      "フリーソフト",
+      "便利ツール"
+    ],
+    "classified": true
+  },
+  {
+    "id": "0a7b0031756ca970a8cd06cb7dcc390cd7afe21f",
+    "title": "探索ホラーが、ボス戦で2ボタンの音ゲーに変わる。『Aiya Desire』をSteamで発売",
+    "url": "https://ascii.jp/elem/000/004/465/4465339/?rss",
+    "source": "ASCII.jp",
+    "published": "2027-01-01T13:00:00+09:00",
+    "published_display": "2027/1/1 Fri",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "探索ホラーが、ボス戦で2ボタンの音ゲーに変わる。『Aiya Desire』をSteamで発売",
+    "hashtags": [
+      "Steam",
+      "ゲーム",
+      "ホラーゲーム"
+    ],
+    "classified": true
+  },
+  {
+    "id": "75fdcc18f8ed73bf404ea81a16c66462e74090e6",
+    "title": "【年頭所感】Akamaiの「超分散プラットフォーム」が支えるAI時代のビジネス変革",
+    "url": "https://ascii.jp/elem/000/004/465/4465344/?rss",
+    "source": "ASCII.jp",
+    "published": "2027-01-01T12:00:00+09:00",
+    "published_display": "2027/1/1 Fri",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "【年頭所感】Akamaiの「超分散プラットフォーム」が支えるAI時代のビジネス変革",
+    "hashtags": [
+      "Akamai",
+      "年頭所感",
+      "インフラ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "ed5e3b37acd871323ca1de57b3a977b553337887",
+    "title": "櫻坂46・日向坂46 応援【公式】音楽アプリ『UNI'S ON AIR』で「UNI’S ON AIR 26⊿27」が開催中！",
+    "url": "https://ascii.jp/elem/000/004/465/4465340/?rss",
+    "source": "ASCII.jp",
+    "published": "2027-01-01T12:00:00+09:00",
+    "published_display": "2027/1/1 Fri",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "櫻坂46・日向坂46 応援【公式】音楽アプリ『UNI'S ON AIR』で「UNI’S ON AIR 26⊿27」が開催中！",
+    "hashtags": [
+      "ユニゾンエアー",
+      "スマホアプリ",
+      "エンタメ"
+    ],
+    "classified": true
+  },
+  {
+    "id": "932f854449ba45be62a7e0eb5a3fce73e476df77",
+    "title": "成婚率No.1のナレソメが、成婚サポートのノウハウを凝縮した婚活相談特化AI「ナレソメAI」を2027年1月1日に提供開始",
+    "url": "https://ascii.jp/elem/000/004/465/4465334/?rss",
+    "source": "ASCII.jp",
+    "published": "2027-01-01T12:00:00+09:00",
+    "published_display": "2027/1/1 Fri",
+    "thumbnail": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "成婚率No.1のナレソメが、成婚サポートのノウハウを凝縮した婚活相談特化AI「ナレソメAI」を2027年1月1日に提供開始",
+    "hashtags": [
+      "ナレソメAI",
+      "婚活",
+      "新サービス"
+    ],
+    "classified": true
+  },
+  {
+    "id": "af8376b40d7f704f5b45d4475d2f5973dcf6a800",
+    "title": "既存の FastAPI に2行足すだけで MCP サーバーが作れるようになったので試してみた | DevelopersIO",
+    "url": "https://dev.classmethod.jp/articles/fastapi-official-mcp-server/",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2027-01-01T17:06:12+09:00",
+    "published_display": "2027/1/1 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "既存の FastAPI に2行足すだけで MCP サーバーが作れるようになったので試してみた",
+    "hashtags": [
+      "FastAPI",
+      "MCP",
+      "Python"
+    ],
+    "classified": true
+  },
+  {
+    "id": "237518bd9d7f884f373d146f8573ec53f121de4a",
+    "title": "「知り合い」がなかなかゲームをクリアしないので、先に攻略して“クソ煽ってやった”話。いやならコントローラーを置けばいい【Cairn登山記】",
+    "url": "https://news.denfaminicogamer.jp/kikakuthetower/270101c",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2027-01-01T13:56:21+09:00",
+    "published_display": "2027/1/1 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「知り合い」がなかなかゲームをクリアしないので、先に攻略して“クソ煽ってやった”話。いやならコントローラーを置けばいい【Cairn登山記】",
+    "hashtags": [
+      "ゲーム",
+      "Cairn",
+      "プレイ日記"
+    ],
+    "classified": true
+  },
+  {
+    "id": "2ed8f2c3ab058e1ad9bfe45b8e5a91b837442df8",
+    "title": "2027年からエンジニアは不要になるって本当ですか？ - 芳賀 雅樹 のページ",
+    "url": "https://silasol.la/posts/2027-01-01-01_are-engineers-obsolete/",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2027-01-01T22:56:18+09:00",
+    "published_display": "2027/1/1 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "2027年からエンジニアは不要になるって本当ですか？ - 芳賀 雅樹 のページ",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "a151f46571e7bb7d484221fd2bd6cdda5717c4f2",
+    "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
+    "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2027-01-01T16:17:21+09:00",
+    "published_display": "2027/1/1 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "99d1d8bbb3669964fceef6d7c1e77af64e076f7b",
+    "title": "「C#がWindowsアプリ開発を衰退させた」Microsoft元幹部がWin32への回帰を提言 | ソフトアンテナ",
+    "url": "https://softantenna.com/blog/microsoft-exec-win32-csharp-windows-apps/",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2027-01-01T23:48:35+09:00",
+    "published_display": "2027/1/1 Fri",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "「C#がWindowsアプリ開発を衰退させた」Microsoft元幹部がWin32への回帰を提言",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "e3d79156690187059039e5e79d026748f7a3a872",
+    "title": "高2の始業式、肌荒れを隠すためにコンシーラーしていたら、先生にバレて全校生徒がいる体育館で1人で立たされることに…メイク落としでニキビだらけの顔を拭かれて怒られた",
+    "url": "https://togetter.com/li/2793687",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2027-01-02T04:10:42+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "高2の始業式、肌荒れを隠すためにコンシーラーしていたら、先生にバレて全校生徒がいる体育館で1人で立たされることに…メイク落としでニキビだらけの顔を拭かれて怒られた",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "55b6413b170306ff420e949eac68719623cf1004",
+    "title": "2026 ベスト映画｜映画感想note",
+    "url": "https://note.com/movie_review525/n/n5b743f81c97f",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2027-01-02T03:13:41+09:00",
+    "published_display": "2027/1/2 Sat",
+    "thumbnail": null,
+    "excluded": true,
+    "tags": [],
+    "howto": false,
+    "title_ja": "2026 ベスト映画｜映画感想note",
+    "hashtags": [],
+    "classified": true
+  },
+  {
+    "id": "339c32c64d932e515f2eb53a76e5db03089dbe5e",
+    "title": "Chat titles and location data erroneously shared with our fraud prevention provider | Claude Help Center",
+    "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+    "source": "はてなブックマーク（総合 人気エントリ）",
+    "published": "2027-01-01T12:26:40+09:00",
+    "published_display": "2027/1/1 Fri",
+    "thumbnail": null,
+    "excluded": false,
+    "tags": [
+      "news"
+    ],
+    "howto": false,
+    "title_ja": "チャットのタイトルと位置データが誤って不正対策プロバイダーに共有される問題について",
+    "hashtags": [
+      "Claude",
+      "Anthropic",
+      "AI"
+    ],
+    "classified": true
+  }
+]
